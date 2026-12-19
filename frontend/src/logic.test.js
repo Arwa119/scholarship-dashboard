@@ -1,14 +1,15 @@
 // node src/logic.test.js — same cases as backend/test_core.py
 import assert from 'node:assert/strict'
-import { status, nextUp, daysLeft, sortItems } from './logic.js'
+import { status, nextUp, daysLeft, sortItems, matches } from './logic.js'
 
 const T = new Date(2026, 11, 19)
-const mk = (k) => ({ name: k.id || 'x', category: 'masters', fit: 'high', ...k })
+const mk = (k) => ({ name: k.id || 'x', provider: '', country: '', tags: [], category: 'masters', fit: 'high', ...k })
 
 assert.equal(status(mk({ deadline: '2026-12-01', deadline_precision: 'exact' }), T), 'closed')
 assert.equal(status(mk({ deadline: '2027-01-10', deadline_precision: 'exact' }), T), 'closing')
 assert.equal(status(mk({ deadline: '2027-03-10', deadline_precision: 'exact' }), T), 'open')
 assert.equal(status(mk({ deadline: '2027-03-10', deadline_precision: 'exact', opens: '2027-01-05' }), T), 'upcoming')
+assert.equal(status(mk({ deadline: '2027-02-20', deadline_precision: 'estimated' }), T), 'estimated')
 assert.equal(status(mk({ deadline: '2027-10-31', deadline_precision: 'estimated' }), T), 'expected')
 assert.equal(status(mk({ deadline: null, deadline_precision: 'rolling' }), T), 'rolling')
 assert.equal(daysLeft(mk({ deadline: '2026-12-19' }), T), 0)
@@ -17,12 +18,24 @@ assert.equal(daysLeft(mk({ deadline: '2027-04-01' }), T), 103) // across DST/mon
 const items = [
   mk({ id: 'late', deadline: '2027-03-01', deadline_precision: 'exact' }),
   mk({ id: 'soon', deadline: '2027-01-05', deadline_precision: 'exact' }),
+  mk({ id: 'twin', deadline: '2027-01-05', deadline_precision: 'exact', same_application_as: 'soon' }),
+  mk({ id: 'med', deadline: '2027-01-02', deadline_precision: 'exact', fit: 'medium' }),
   mk({ id: 'low', deadline: '2027-01-01', deadline_precision: 'exact', fit: 'low' }),
   mk({ id: 'past', deadline: '2026-12-01', deadline_precision: 'exact' }),
   mk({ id: 'est', deadline: '2027-02-01', deadline_precision: 'estimated' }),
+  mk({ id: 'far', deadline: '2027-10-01', deadline_precision: 'estimated' }),
   mk({ id: 'none', deadline: null, deadline_precision: 'unknown' }),
 ]
-assert.deepEqual(nextUp(items, 5, T).map((s) => s.id), ['soon', 'late'])
-assert.deepEqual(sortItems(items, 'deadline', 'asc').map((s) => s.id), ['past', 'low', 'soon', 'est', 'late', 'none'])
-assert.deepEqual(sortItems(items, 'deadline', 'desc').map((s) => s.id), ['late', 'est', 'soon', 'low', 'past', 'none'])
+assert.deepEqual(nextUp(items, 5, T).map((s) => s.id), ['med', 'soon', 'est', 'late'])
+assert.deepEqual(nextUp(items, 2, T).map((s) => s.id), ['soon', 'est'])
+
+const ids = (k, o) => sortItems(items, k, o, T).map((s) => s.id)
+assert.deepEqual(ids('deadline', 'asc'), ['low', 'med', 'soon', 'twin', 'est', 'late', 'far', 'past', 'none'])
+assert.deepEqual(ids('deadline', 'desc'), ['far', 'late', 'est', 'soon', 'twin', 'med', 'low', 'past', 'none'])
+assert.deepEqual(ids('fit', 'desc').slice(0, 2), ['low', 'med']) // low first, but…
+assert.deepEqual(ids('fit', 'asc').slice(0, 3), ['soon', 'twin', 'est']) // …deadlines stay ascending
+
+assert.ok(matches(mk({ name: 'Türkiye Bursları' }), 'turkiye'))
+assert.ok(matches(mk({ name: 'MSc in AI and Data' }), 'ai data'))
+assert.ok(!matches(mk({ name: 'Maintenance engineering' }), 'ai'))
 console.log('ok')

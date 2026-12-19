@@ -1,0 +1,23 @@
+{
+ "_comment": "Master review decisions applied on top of data/raw by backend/merge.py. Each entry: record id -> fields to replace. Reason in _why.",
+
+ "polymtl-maitrise-recherche-genie-informatique": {"verified": false, "_why": "deadline page not fetched directly"},
+ "brock-msc-computer-science-thesis": {"verified": false, "fit": "medium", "_why": "site blocks fetching, date from search snippets; funding not guaranteed"},
+ "clarendon-oxford": {"verified": false, "_why": "ox.ac.uk blocked; 6 Jan 2027 from official-domain search snippets"},
+ "weidenfeld-hoffmann-oxford": {"verified": false, "same_application_as": "clarendon-oxford", "_why": "same Oxford course application as Clarendon; ox.ac.uk blocked"},
+ "master-mind-flanders": {"verified": false, "fit": "medium", "_why": "agent note says not verified; partial grant"},
+ "em-microscom": {"verified": false, "_why": "site returned 429; date from search snippets"},
+ "great-scholarships-pakistan": {"verified": false, "_why": "British Council blocked; date from search snippets"},
+ "concordia-mcompsc-computer-science-thesis": {"verified": false, "_why": "1 Mar vs 1 Jun conflict between sources"},
+ "carleton-mcs-computer-science-thesis": {"verified": false, "_why": "official page shows no year; 2027 assumed"},
+ "trent-msc-computer-science": {"verified": false, "_why": "official page shows no year; 2027 assumed"},
+ "windsor-msc-computer-science-thesis": {"verified": false, "_why": "official page shows no year; 2027 assumed"},
+ "hec-msc-data-science-business-analytics-thesis": {"verified": false, "_why": "official page shows no year; 2027 assumed"},
+ "ets-maitrise-avec-memoire": {"verified": false, "_why": "official page shows no year; 2027 assumed"},
+ "sherbrooke-maitrise-informatique-recherche": {"verified": false, "_why": "official page shows no year; 2027 assumed"},
+ "em-deai": {"verified": false, "deadline_note_prefix": "Portal was offline after a ULB cybersecurity incident (17 Dec 2026) and the 18 Jan date could not be re-confirmed on 19 Dec; check the site. ", "_why": "QA spot-check could not re-confirm"},
+
+ "eiffel-excellence": {"fit": "medium", "fit_note": "You can't apply directly: a French master's programme must admit you and nominate you to Campus France by 6 Jan 2027. Partial funding (allowance, no tuition).", "_why": "nomination-only, partial"},
+ "em-unite-codas": {"fit": "medium", "fit_note": "Strong CS/data fit, but the English test score must be uploaded by 12 Jan 2027 and you have no IELTS yet.", "_why": "IELTS document deadline 12 Jan"},
+ "dalhousie-mcsc-computer-science-thesis": {"fit": "medium", "_why": "funding not guaranteed"}
+}

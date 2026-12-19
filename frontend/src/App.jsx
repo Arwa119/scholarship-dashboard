@@ -1,5 +1,8 @@
 import { useEffect, useMemo, useState } from 'react'
-import { daysLeft, status, nextUp, sortItems, parseDate } from './logic.js'
+import { daysLeft, status, nextUp, sortItems, parseDate, matches } from './logic.js'
+
+const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d } catch { return d } }
+const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)) } catch { /* private mode */ } }
 
 const CATS = [
   ['all', 'All'],
@@ -13,6 +16,7 @@ const STATUS_LABEL = {
   closing: 'Closing soon',
   open: 'Open',
   upcoming: 'Opens soon',
+  estimated: 'Est. date',
   expected: 'Next cycle',
   rolling: 'Rolling',
   unknown: 'Date TBA',
@@ -31,14 +35,19 @@ function DueDate({ s }) {
   return (
     <>
       <span className="date">{s.deadline_precision === 'estimated' && '~'}{text}</span>
-      <span className={`days ${d < 0 ? 'past' : d <= 7 ? 'urgent' : d <= 30 ? 'soon' : ''}`}>
-        {d < 0 ? `${-d}d ago` : d === 0 ? 'today' : `${d}d left`}
-      </span>
+      {s.deadline_precision === 'estimated' ? (
+        <span className="days past">{d < 0 ? 'past cycle' : 'estimated'}</span>
+      ) : (
+        <span className={`days ${d < 0 ? 'past' : d <= 7 ? 'urgent' : d <= 30 ? 'soon' : ''}`}>
+          {s.deadline_precision === 'rolling' && 'rolling · '}
+          {d < 0 ? `${-d}d ago` : d === 0 ? 'today' : `${d}d left`}
+        </span>
+      )}
     </>
   )
 }
 
-function Detail({ s }) {
+function Detail({ s, done, toggle }) {
   const st = status(s)
   return (
     <div className="detail">
@@ -58,11 +67,13 @@ function Detail({ s }) {
         {s.fit_note && (<><h4>Fit for you</h4><p>{s.fit_note}</p></>)}
       </div>
       <aside className="detail-side">
+        <a className="btn" href={s.official_url} target="_blank" rel="noreferrer">Official page ↗</a>
         <h4>Documents to prepare</h4>
         {s.documents.length ? (
-          <ul className="docs">{s.documents.map((d) => <li key={d}>{d}</li>)}</ul>
+          <ul className="docs">{s.documents.map((d) => (
+            <li key={d}><label><input type="checkbox" checked={!!done[`${s.id}::${d}`]} onChange={() => toggle(`${s.id}::${d}`)} /> {d}</label></li>
+          ))}</ul>
         ) : <p className="muted">Not listed on the official page.</p>}
-        <a className="btn" href={s.official_url} target="_blank" rel="noreferrer">Official page ↗</a>
         <p className="verify">
           {s.verified ? '✓ Deadline checked on the official site' : '⚠ Not confirmed on the official site — check before relying on it'}
           {st === 'expected' && '. Next cycle not yet announced.'}
@@ -91,6 +102,9 @@ export default function App() {
   const [sort, setSort] = useState('deadline')
   const [order, setOrder] = useState('asc')
   const [showClosed, setShowClosed] = useState(false)
+  const [hideLow, setHideLow] = useState(true)
+  const [done, setDone] = useState(() => load('docs-done', {}))
+  const toggle = (k) => setDone((prev) => { const n = { ...prev, [k]: !prev[k] }; save('docs-done', n); return n })
   const [open, setOpen] = useState(null)
 
   useEffect(() => {
@@ -105,50 +119,49 @@ export default function App() {
   const fundings = useMemo(() => [...new Set(all.map((s) => s.funding))].sort(), [all])
   const top = useMemo(() => nextUp(all), [all])
 
+  // skip = the one filter to ignore, so tab and month counts reflect every other active filter
+  const pass = (s, skip) => {
+    const x = status(s)
+    if (!showClosed && x === 'closed' && st !== 'closed') return false
+    if (hideLow && fit === 'all' && s.fit === 'low') return false
+    if (skip !== 'cat' && cat !== 'all' && s.category !== cat) return false
+    if (st !== 'all' && x !== st) return false
+    if (fit !== 'all' && s.fit !== fit) return false
+    if (funding !== 'all' && s.funding !== funding) return false
+    if (country !== 'all' && s.country !== country) return false
+    if (skip !== 'month' && month && (!s.deadline || monthKey(s.deadline) !== month)) return false
+    return matches(s, q)
+  }
+  const deps = [all, q, cat, st, fit, funding, country, month, showClosed, hideLow]
+
+  const rows = useMemo(() => sortItems(all.filter((s) => pass(s)), sort, order), [...deps, sort, order])
+
   const months = useMemo(() => {
     const m = {}
     for (const s of all) {
-      const x = status(s)
-      if (s.deadline && x !== 'closed') m[monthKey(s.deadline)] = (m[monthKey(s.deadline)] || 0) + 1
+      if (s.deadline && status(s) !== 'closed' && pass(s, 'month')) m[monthKey(s.deadline)] = (m[monthKey(s.deadline)] || 0) + 1
     }
     return Object.entries(m).sort().slice(0, 10)
-  }, [all])
-
-  const rows = useMemo(() => {
-    const ql = q.trim().toLowerCase()
-    const hit = all.filter((s) => {
-      const x = status(s)
-      if (!showClosed && x === 'closed' && st !== 'closed') return false
-      if (cat !== 'all' && s.category !== cat) return false
-      if (st !== 'all' && x !== st) return false
-      if (fit !== 'all' && s.fit !== fit) return false
-      if (funding !== 'all' && s.funding !== funding) return false
-      if (country !== 'all' && s.country !== country) return false
-      if (month && (!s.deadline || monthKey(s.deadline) !== month)) return false
-      if (ql && !`${s.name} ${s.provider} ${s.country} ${s.tags.join(' ')}`.toLowerCase().includes(ql)) return false
-      return true
-    })
-    return sortItems(hit, sort, order)
-  }, [all, q, cat, st, fit, funding, country, month, sort, order, showClosed])
+  }, deps)
 
   const counts = useMemo(() => {
     const c = { all: 0 }
-    for (const s of all) if (showClosed || status(s) !== 'closed') { c.all++; c[s.category] = (c[s.category] || 0) + 1 }
+    for (const s of all) if (pass(s, 'cat')) { c.all++; c[s.category] = (c[s.category] || 0) + 1 }
     return c
-  }, [all, showClosed])
+  }, deps)
 
   const stats = useMemo(() => {
     const by = (k) => all.filter((s) => status(s) === k).length
     return [
       ['Closing in 30 days', by('closing')],
       ['Open now', by('open')],
-      ['Opening soon', by('upcoming')],
-      ['Erasmus programmes', all.filter((s) => s.category === 'erasmus').length],
+      ['High fit, still open', all.filter((s) => s.fit === 'high' && ['open', 'closing', 'upcoming'].includes(status(s))).length],
+      ['Days to next deadline', top.length ? daysLeft(top[0]) : '–'],
     ]
-  }, [all])
+  }, [all, top])
 
   const reset = () => {
-    setQ(''); setCat('all'); setSt('all'); setFit('all'); setFunding('all'); setCountry('all'); setMonth(null)
+    setQ(''); setCat('all'); setSt('all'); setFit('all'); setHideLow(true); setFunding('all'); setCountry('all'); setMonth(null)
   }
 
   if (error) return <main className="wrap"><p className="empty">Couldn't load scholarships.json ({error}).</p></main>
@@ -179,7 +192,7 @@ export default function App() {
                 <span className="cat">{CAT_LABEL[s.category]}</span>
                 <span className="nm">{s.name}</span>
                 <span className="foot">
-                  <b className={d <= 7 ? 'urgent' : d <= 30 ? 'soon' : ''}>{d === 0 ? 'Today' : `${d} days`}</b>
+                  <b className={d <= 7 ? 'urgent' : d <= 30 ? 'soon' : ''}>{s.deadline_precision === 'estimated' && '~'}{d === 0 ? 'Today' : d === 1 ? '1 day' : `${d} days`}</b>
                   <span>{fmt(s.deadline, s.deadline_precision === 'month' ? { month: 'short', year: 'numeric' } : undefined)}</span>
                 </span>
               </button>
@@ -249,6 +262,7 @@ export default function App() {
             aria-label={`Sort ${order === 'asc' ? 'descending' : 'ascending'}`}>
             {order === 'asc' ? '↑ Ascending' : '↓ Descending'}
           </button>
+          <label className="check"><input type="checkbox" checked={hideLow} onChange={(e) => setHideLow(e.target.checked)} /> Hide low fit</label>
           <label className="check"><input type="checkbox" checked={showClosed} onChange={(e) => setShowClosed(e.target.checked)} /> Show closed</label>
           {month && <button className="chip" onClick={() => setMonth(null)}>{fmt(month + '-01', { month: 'long', year: 'numeric' })} ✕</button>}
         </div>
@@ -270,7 +284,7 @@ export default function App() {
                   <span className={`c-fit fit-${s.fit}`}><i />{s.fit}</span>
                   <span className={`c-st st-${x}`}>{STATUS_LABEL[x]}{!s.verified && <em title="Not confirmed on the official site"> ⚠</em>}</span>
                 </button>
-                {isOpen && <Detail s={s} />}
+                {isOpen && <Detail s={s} done={done} toggle={toggle} />}
               </div>
             )
           })}

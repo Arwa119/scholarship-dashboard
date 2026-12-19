@@ -6,6 +6,7 @@ from pathlib import Path
 
 DATA = Path(__file__).resolve().parent.parent / "data" / "scholarships.json"
 FIT_RANK = {"high": 0, "medium": 1, "low": 2}
+NEAR_ESTIMATE_DAYS = 120  # an estimated date this close is probably this cycle's, not next year's
 
 
 def load(path=DATA):
@@ -26,16 +27,19 @@ def status(s, today=None):
     if d < 0:
         return "closed"
     if s.get("deadline_precision") == "estimated":
-        return "expected"  # next cycle not announced yet
+        return "estimated" if d <= NEAR_ESTIMATE_DAYS else "expected"
     if s.get("opens") and date.fromisoformat(s["opens"]) > today:
         return "upcoming"
     return "closing" if d <= 30 else "open"
 
 
 def next_up(items, n=5, today=None):
-    """Deadlines still ahead with a confirmed date, ignoring low-fit ones, soonest first (fit breaks ties)."""
+    """Soonest live deadlines: high fit first, topped up with medium; one entry per application."""
     today = today or date.today()
     live = [s for s in items
-            if status(s, today) in ("open", "closing", "upcoming") and s.get("fit") != "low"]
-    live.sort(key=lambda s: (s["deadline"], FIT_RANK.get(s.get("fit"), 3)))
-    return live[:n]
+            if status(s, today) in ("open", "closing", "upcoming", "estimated")
+            and not s.get("same_application_as")]
+    live.sort(key=lambda s: s["deadline"])
+    high = [s for s in live if s.get("fit") == "high"][:n]
+    rest = [s for s in live if s.get("fit") == "medium"][:n - len(high)]
+    return sorted(high + rest, key=lambda s: s["deadline"])

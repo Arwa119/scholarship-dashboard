@@ -1,0 +1,416 @@
+[
+ {
+  "id": "emjm-cybersure",
+  "name": "CYBERSURE - Erasmus Mundus Master's Programme in Cybersecurity and Assurance",
+  "provider": "NTNU (coordinator) with Aalto, KTH, DTU, University of Tartu, EURECOM, TU Graz",
+  "category": "erasmus",
+  "country": "Multiple (EU)",
+  "levels": [
+   "Masters"
+  ],
+  "funding": "Full",
+  "funding_details": "Full and partial Erasmus Mundus scholarships (50+ scholarships stated) covering tuition, travel and a monthly living allowance; self-funded places also available.",
+  "deadline": "2027-01-04",
+  "deadline_precision": "exact",
+  "opens": "2026-11-16",
+  "deadline_note": "Single application deadline 4 Jan 2027 23:59 GMT+1 (applies to scholarship applicants); English test results due 18 Jan 2027; no late applications.",
+  "eligibility": "Bachelor's (180 ECTS / 3 years) in computer science, IT or related field with strong academic record (minimum GPA). Non-EU/EEA applicants must submit final degree documents by the deadline (final-year allowance only for EU/EEA graduating by 31 Jul 2027).",
+  "documents": [
+   "Bachelor degree certificate",
+   "Transcripts",
+   "Motivation letter (max 500 words)",
+   "Motivation video (max 1 min)",
+   "CV",
+   "Passport/ID",
+   "Proof of residence",
+   "English test results",
+   "2 recommendation letters (recommended)",
+   "Country-specific documents"
+  ],
+  "english_test": "IELTS Academic 6.5 (writing 6.0) / TOEFL iBT 92 (writing 22) or 4.5 on new scale / Cambridge C1 A-C; tests taken on or after 16 Nov 2024",
+  "official_url": "https://www.cybersure-master.eu/admission",
+  "source_urls": [
+   "https://www.cybersure-master.eu/admission",
+   "https://www.cybersure-master.eu/"
+  ],
+  "verified": true,
+  "fit": "low",
+  "fit_note": "Blocker: non-EU applicants must already hold their bachelor's by the 4 Jan 2027 deadline; she graduates mid-2027.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Cybersecurity",
+   "Cryptography",
+   "Software Assurance",
+   "Computer Science"
+  ]
+ },
+ {
+  "id": "emjm-ediss",
+  "name": "EDISS - Erasmus Mundus Joint Master on the Engineering of Data-intensive Intelligent Software Systems",
+  "provider": "Åbo Akademi University (coordinator) and EDISS consortium",
+  "category": "erasmus",
+  "country": "Multiple (EU)",
+  "levels": [
+   "Masters"
+  ],
+  "funding": "Full",
+  "funding_details": "EMJM scholarship: 9,000 EUR/year participation cost waived + 1,400 EUR/month for 24 months + health insurance (51,600 EUR total); also EDISS scholarships (31,320 EUR) and tuition fee waivers.",
+  "deadline": "2027-01-12",
+  "deadline_precision": "exact",
+  "opens": "2026-11-16",
+  "deadline_note": "Intake 7 (start Aug 2027). EM + EDISS scholarship round 16 Nov 2026 - 12 Jan 2027 15:00 Helsinki time; tuition-waiver round 25 Feb - 11 Mar 2027; self-funded round 6-15 Apr 2027.",
+  "eligibility": "Bachelor's degree from an accredited university in computer science, software engineering or applied mathematics; IT work experience does not substitute. Final-year students may apply with expected graduation statement and transcript.",
+  "documents": [
+   "Bachelor degree certificate (certified)",
+   "Transcript with CGPA and grading scale",
+   "Diploma supplement if available",
+   "TOEFL/IELTS report",
+   "Passport",
+   "CV (EDISS template)",
+   "2 academic recommendation letters",
+   "Motivation video (2 min)",
+   "Certificates for listed experiences"
+  ],
+  "english_test": "IELTS Academic 6.5 (min 6.0 each) / TOEFL iBT 93 (pre 21 Jan 2026) or 4.5 with no band below 4; online/home editions not accepted",
+  "official_url": "https://www.master-ediss.eu/upcoming-application-rounds-ediss-intake-7/",
+  "source_urls": [
+   "https://www.master-ediss.eu/upcoming-application-rounds-ediss-intake-7/",
+   "https://www.master-ediss.eu/scholarship/",
+   "https://www.master-ediss.eu/admission-requirements/",
+   "https://www.master-ediss.eu/application-process/"
+  ],
+  "verified": true,
+  "fit": "high",
+  "fit_note": "Software engineering + data/AI systems master that explicitly targets CS graduates; final-year applicants accepted.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Software Engineering",
+   "Data Engineering",
+   "AI",
+   "Intelligent Systems"
+  ]
+ },
+ {
+  "id": "emjm-quanteem-plus",
+  "name": "QuanTEEM Plus - Quantum Technologies and Engineering Erasmus Mundus Master Plus",
+  "provider": "Université Bourgogne Europe (coordinator), RPTU Kaiserslautern-Landau, Aarhus University",
+  "category": "erasmus",
+  "country": "Multiple (EU)",
+  "levels": [
+   "Masters"
+  ],
+  "funding": "Full",
+  "funding_details": "About 20 Erasmus Mundus scholarships of 1,400 EUR/month (net) for 2 years plus tuition and insurance waived; self-funded places also open.",
+  "deadline": "2027-04-04",
+  "deadline_precision": "exact",
+  "opens": "2027-01-25",
+  "deadline_note": "2027 intake applications open 25 Jan 2027 and close 4 Apr 2027; one closing date stated for all applicants (no separate scholarship deadline given). Start 2nd week Sep 2027.",
+  "eligibility": "Bachelor's in Science (180 ECTS) or final-year student, with a strong physics background (maths/CS cannot replace physics). At least two physical international mobilities relative to country of residence.",
+  "documents": [
+   "Passport/ID",
+   "CV",
+   "Motivation letter",
+   "Transcripts with grading scale",
+   "Certified diplomas",
+   "Official English certificate",
+   "Other supporting documents"
+  ],
+  "english_test": "Official English certificate required; minimum score not stated",
+  "official_url": "https://www.quanteem.eu/registration/",
+  "source_urls": [
+   "https://www.quanteem.eu/",
+   "https://www.quanteem.eu/registration/",
+   "https://www.quanteem.eu/studies/"
+  ],
+  "verified": true,
+  "fit": "low",
+  "fit_note": "Quantum computing track exists but admission requires a strong physics bachelor's, which a CS graduate lacks.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Quantum Computing",
+   "Quantum Technologies",
+   "Physics"
+  ]
+ },
+ {
+  "id": "emjm-ssi2",
+  "name": "SSI2 - Joint International Master in Semiconductor Chips Integration and Innovation",
+  "provider": "University of South-Eastern Norway (application portal) and SSI consortium",
+  "category": "erasmus",
+  "country": "Multiple (EU)",
+  "levels": [
+   "Masters"
+  ],
+  "funding": "Full",
+  "funding_details": "Erasmus Mundus scholarship for a share of max 30 places: 1,400 EUR/month for 2 years, no tuition, contribution to travel/visa/installation. Non-scholars pay 4,000 EUR/year (non-EU).",
+  "deadline": "2027-01-10",
+  "deadline_precision": "exact",
+  "opens": null,
+  "deadline_note": "Site lists recurring deadlines without year: 10 Jan for scholarship and all non-EU applicants, 15 Apr for self-funded EU/EEA; applications currently open for the 2027 intake, so 10 Jan 2027 inferred.",
+  "eligibility": "Bachelor's (180 ECTS) in electrical/electronics, computer engineering, physics, materials, mechanical or biomedical engineering or close field; grades B or above (none below C); evidence of basic electronics coursework required. Must not have held an EM scholarship before.",
+  "documents": [
+   "Certified Bachelor degree and transcript (English translation)",
+   "English proficiency proof",
+   "CV",
+   "2 reference letters",
+   "Passport",
+   "Description of electronics courses",
+   "Declaration of no previous EU scholarship"
+  ],
+  "english_test": "IELTS 6.5 (min 6.0 each) / TOEFL iBT 92 (min 22 each) / CEFR C1; waived for English-taught degrees in listed countries",
+  "official_url": "https://ssi-master.eu/admission/",
+  "source_urls": [
+   "https://ssi-master.eu/",
+   "https://ssi-master.eu/admission/",
+   "https://ssi-master.eu/fees-and-scholarships/"
+  ],
+  "verified": true,
+  "fit": "low",
+  "fit_note": "Chip/smart-systems hardware focus requiring electronics coursework; a pure CS degree may not meet the electronics prerequisite.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Embedded Systems",
+   "Semiconductors",
+   "Smart Systems",
+   "Electronics"
+  ]
+ },
+ {
+  "id": "emjm-eminent",
+  "name": "EMINENT - European Master on Embedded Intelligence Nanosystems Engineering",
+  "provider": "University of Siegen (admissions) and EMINENT consortium",
+  "category": "erasmus",
+  "country": "Multiple (EU)",
+  "levels": [
+   "Masters"
+  ],
+  "funding": "Full",
+  "funding_details": "EMINENT scholarship 1,400 EUR/month for up to 2 years (renewal needs German grade 2.7 average after year 1); no tuition fees beyond small ancillary fees; health insurance provided.",
+  "deadline": "2027-03-01",
+  "deadline_precision": "exact",
+  "opens": "2026-11-01",
+  "deadline_note": "Application period 1 Nov 2026 - 1 Mar 2027; every application is automatically considered for a scholarship (no separate scholarship deadline). Decisions in May.",
+  "eligibility": "Bachelor's (180+ ECTS) in electrical/electronic, mechanical or computer engineering, physics, materials science or closely related; grade at least 2.7 (German scale). Conditional admission for final-year students; final documents due 1 Aug 2027.",
+  "documents": [
+   "2 academic recommendation letters",
+   "Europass CV (template)",
+   "Passport copy",
+   "Degree/transcript or expected graduation statement",
+   "English test certificate",
+   "Optional: publications, experience, soft skills"
+  ],
+  "english_test": "IELTS Academic 6.5 (no band below 6) / TOEFL iBT 93 (min 4.5 each section) / PTE 63; MOI certificates not accepted",
+  "official_url": "https://eminent-master.eu/apply-now/",
+  "source_urls": [
+   "https://eminent-master.eu/",
+   "https://eminent-master.eu/apply-now/",
+   "https://eminent-master.eu/important-dates/",
+   "https://eminent-master.eu/scholarships/",
+   "https://eminent-master.eu/application-requirement/"
+  ],
+  "verified": true,
+  "fit": "medium",
+  "fit_note": "Embedded intelligence/IoT with ML components, but leans on nano-electronics; CS grads not explicitly listed among accepted degrees and MOI cannot replace IELTS.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Embedded Systems",
+   "IoT",
+   "Smart Sensors",
+   "Nanotechnology"
+  ]
+ },
+ {
+  "id": "emjm-ifros",
+  "name": "IFRoS - Erasmus Mundus Joint Master in Intelligent Field Robotic Systems",
+  "provider": "University of Girona (coordinator) and IFRoS consortium",
+  "category": "erasmus",
+  "country": "Multiple (EU)",
+  "levels": [
+   "Masters"
+  ],
+  "funding": "Partial",
+  "funding_details": "2027-2029 edition: 10 Consortium Tuition Fee Reduction Grants (14,500 EUR for non-EU, 8,500 EUR for EU; grantee pays remaining 500 EUR). No Erasmus Mundus monthly stipend mentioned for this edition.",
+  "deadline": "2027-04-12",
+  "deadline_precision": "exact",
+  "opens": "2027-01-11",
+  "deadline_note": "Consortium Grant applications 11 Jan - 12 Apr 2027, results 15 May 2027; self-funded opens after 12 Apr (EU deadline 31 Aug 2027, non-EU TBA).",
+  "eligibility": "BSc or equivalent (final-year students accepted with certificate). Motivation letter must describe at least three past achievements related to field robotics. Max 30 students per year.",
+  "documents": [
+   "Motivation letter (1 page, optional 30-60 s video)",
+   "CV with links",
+   "BSc certificate and transcript",
+   "English proof",
+   "Passport/ID",
+   "Proof of residence (within 12 months)",
+   "2 referees submitting letters directly"
+  ],
+  "english_test": "TOEIC, TOEFL iBT, IELTS or Cambridge accepted (minimum not stated on page), or official certificate of 100% English-taught degree",
+  "official_url": "https://ifrosmaster.org/ifros-applicants",
+  "source_urls": [
+   "https://ifrosmaster.org/ifros-applicants",
+   "https://ifrosmaster.org/ifros-applicants/fees-grants"
+  ],
+  "verified": true,
+  "fit": "medium",
+  "fit_note": "Robotics/AI master open to CS grads and accepts English-medium certificate, but only tuition reduction (no living stipend) for 2027.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Robotics",
+   "Autonomous Systems",
+   "AI",
+   "Computer Vision"
+  ]
+ },
+ {
+  "id": "emjm-jemaro",
+  "name": "JEMARO - Japan-Europe Master on Advanced Robotics",
+  "provider": "Centrale Nantes (coordinator) with Keio University, University of Genoa, Warsaw University of Technology",
+  "category": "erasmus",
+  "country": "Multiple (EU + Japan)",
+  "levels": [
+   "Masters"
+  ],
+  "funding": "Partial",
+  "funding_details": "No Erasmus Mundus scholarships (EACEA funding ended 2025); 2027 cohort is self-funded at 12,000 EUR/year (partner country) with a limited number of partial consortium tuition scholarships.",
+  "deadline": "2027-03-10",
+  "deadline_precision": "exact",
+  "opens": null,
+  "deadline_note": "Self-funded 2027 intake deadline 10 Mar 2027 23:59 CET; consortium scholarships awarded automatically to top-ranked applicants by the same deadline.",
+  "eligibility": "180 ECTS bachelor's in a robotics-related field (mechatronics, control, electrical/mechanical/systems engineering, applied maths or computer science); must graduate before 31 Jul 2027.",
+  "documents": [
+   "Diploma or certificate of success",
+   "Transcripts",
+   "English test or English-medium confirmation letter",
+   "CV",
+   "Motivation letter",
+   "Reference letters"
+  ],
+  "english_test": "IELTS 6.5 / TOEFL iBT 80 (old) or 4.5 / Cambridge B2 First 173 / C1 160 / TOEIC 800; exempt with official English-medium letter",
+  "official_url": "https://jemaro.ec-nantes.fr/english-version/admission/deadlines",
+  "source_urls": [
+   "https://jemaro.ec-nantes.fr/",
+   "https://jemaro.ec-nantes.fr/english-version/admission/deadlines",
+   "https://jemaro.ec-nantes.fr/english-version/admission/who-can-apply",
+   "https://jemaro.ec-nantes.fr/english-version/admission/fees-scholarships",
+   "https://jemaro.ec-nantes.fr/english-version/erasmus-mundus"
+  ],
+  "verified": true,
+  "fit": "low",
+  "fit_note": "CS grads eligible for robotics, but 2027 is self-funded with only partial tuition aid, so it does not meet the fully funded goal.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Robotics",
+   "Control",
+   "Computer Science"
+  ]
+ },
+ {
+  "id": "emjm-quarmen",
+  "name": "QUARMEN - QUAntum Research Master-level Education Network",
+  "provider": "Université Paris-Saclay with Sapienza University of Rome, University of Porto, University of Toronto",
+  "category": "erasmus",
+  "country": "Multiple (EU)",
+  "levels": [
+   "Masters"
+  ],
+  "funding": "Varies",
+  "funding_details": "No Erasmus Mundus scholarships for the 2027-29 cohort per official news; check programme scholarships page for other aid.",
+  "deadline": "2027-03-31",
+  "deadline_precision": "exact",
+  "opens": "2026-12-14",
+  "deadline_note": "2027-29 campaign open 14 Dec 2026 - 31 Mar 2027 23:59 CET; no EM scholarships this cohort.",
+  "eligibility": "Bachelor's (180 ECTS) in physics or closely related field (e.g. physics engineering, CS & physics double degree) with substantial core physics credits incl. quantum mechanics; mandatory first-semester prerequisites at Sapienza.",
+  "documents": [
+   "See application procedure page (not listed on pages read)"
+  ],
+  "english_test": "Not stated on pages read",
+  "official_url": "http://www.master-quarmen.eu/",
+  "source_urls": [
+   "http://www.master-quarmen.eu/",
+   "https://master-quarmen.eu/apply/admission-criteria"
+  ],
+  "verified": true,
+  "fit": "low",
+  "fit_note": "Physics-only entry and no EM scholarships for 2027.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Quantum Technologies",
+   "Quantum Computing",
+   "Physics"
+  ]
+ },
+ {
+  "id": "eumaster4hpc",
+  "name": "EUMaster4HPC - European Master for High Performance Computing",
+  "provider": "University of Luxembourg (coordinator), EuroHPC Joint Undertaking",
+  "category": "erasmus",
+  "country": "Multiple (EU)",
+  "levels": [
+   "Masters"
+  ],
+  "funding": "Partial",
+  "funding_details": "Not an Erasmus Mundus programme (EuroHPC-funded). Up to 100 mobility scholarships/year (about 5,000 EUR/year per partner pages) plus tuition waiver, only for applicants from EuroHPC member countries.",
+  "deadline": "2027-07-15",
+  "deadline_precision": "exact",
+  "opens": "2026-12-11",
+  "deadline_note": "Application period 11 Dec 2026 - 15 Jul 2027 for Sep 2027 start; early application encouraged (decision within ~8 weeks).",
+  "eligibility": "STEM bachelor's (CS, engineering, maths, statistics, physics), proof of programming proficiency (2+ university CS courses) and at least 4 maths courses. Scholarship and tuition waiver limited to EuroHPC member-country applicants.",
+  "documents": [
+   "CV",
+   "Motivation letter",
+   "Transcripts",
+   "Diploma or expected completion certificate",
+   "English certificate",
+   "Passport/ID"
+  ],
+  "english_test": "CEFR B2 via IELTS/TOEFL/Cambridge within 2 years",
+  "official_url": "https://eumaster4hpc.eu/",
+  "source_urls": [
+   "https://eumaster4hpc.eu/",
+   "https://eumaster4hpc.uni.lu/application/"
+  ],
+  "verified": true,
+  "fit": "low",
+  "fit_note": "Excellent CS fit but Pakistani applicants get neither scholarship nor tuition waiver (EuroHPC members only).",
+  "pakistan_eligible": false,
+  "tags": [
+   "HPC",
+   "Supercomputing",
+   "AI",
+   "Quantum Computing"
+  ]
+ },
+ {
+  "id": "emjm-smartlight",
+  "name": "SMARTLight - Smart LightWave Technologies for 6G Telecom Systems (EMJM)",
+  "provider": "University of Brescia (Department of Information Engineering) and consortium",
+  "category": "erasmus",
+  "country": "Multiple (EU)",
+  "levels": [
+   "Masters"
+  ],
+  "funding": "Full",
+  "funding_details": "Newly selected EMJM (2026 call) expected to offer standard EM scholarships (1,400 EUR/month + costs); details not yet published.",
+  "deadline": null,
+  "deadline_precision": "unknown",
+  "opens": null,
+  "deadline_note": "Selected July 2026 for first intake Sep 2027; no programme website or call found as of 19 Dec 2026. Most new EMJMs close Jan-Mar.",
+  "eligibility": "Unknown; likely telecom/electronics/photonics/information engineering bachelor's.",
+  "documents": [],
+  "english_test": "Unknown",
+  "official_url": "https://expertise.unibs.it/resource/project/VINM%5FFOR%5FERASMUS%5FH%5FEDU%5F26%5F01",
+  "source_urls": [
+   "https://expertise.unibs.it/resource/project/VINM%5FFOR%5FERASMUS%5FH%5FEDU%5F26%5F01"
+  ],
+  "verified": false,
+  "fit": "medium",
+  "fit_note": "6G networks/communications topic adjacent to CS; entry likely favours telecom/electronics backgrounds.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Networks",
+   "6G",
+   "Telecommunications",
+   "Photonics"
+  ]
+ }
+]

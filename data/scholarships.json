@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-19",
- "count": 109,
+ "count": 146,
  "scholarships": [
   {
    "id": "guelph-msc-computer-science-thesis",
@@ -235,7 +235,7 @@
    "source_urls": [
     "https://graduate.carleton.ca/apply-online/deadlines-2/graduate-program-deadlines/"
    ],
-   "verified": true,
+   "verified": false,
    "fit": "medium",
    "fit_note": "Strong CS/AI fit, but international funding is not guaranteed.",
    "pakistan_eligible": true,
@@ -317,7 +317,7 @@
    "source_urls": [
     "https://www.trentu.ca/futurestudents/program/computer-science-msc"
    ],
-   "verified": true,
+   "verified": false,
    "fit": "high",
    "fit_note": "Funded CS thesis MSc; smaller program, supervisor contact required.",
    "pakistan_eligible": true,
@@ -396,8 +396,8 @@
     "https://brocku.ca/mathematics-science/computer-science/programs/msc-program/msc-application/",
     "https://brocku.ca/admissions/deadlines/"
    ],
-   "verified": true,
-   "fit": "high",
+   "verified": false,
+   "fit": "medium",
    "fit_note": "CS thesis MSc with funded assistantship and a new AI specialization.",
    "pakistan_eligible": true,
    "tags": [
@@ -679,7 +679,7 @@
    "source_urls": [
     "https://www.uwindsor.ca/graduate-studies/494/computer-science"
    ],
-   "verified": true,
+   "verified": false,
    "fit": "medium",
    "fit_note": "CS thesis MSc, but funding is not guaranteed.",
    "pakistan_eligible": true,
@@ -757,7 +757,7 @@
    "source_urls": [
     "https://www.concordia.ca/academics/graduate/computer-science-mcompsc.html"
    ],
-   "verified": true,
+   "verified": false,
    "fit": "medium",
    "fit_note": "English-language CS thesis master's in Montreal, but funding depends on the supervisor.",
    "pakistan_eligible": true,
@@ -795,7 +795,7 @@
    "source_urls": [
     "https://www.hec.ca/en/programs/masters/master-data-science-and-business-analytics"
    ],
-   "verified": true,
+   "verified": false,
    "fit": "medium",
    "fit_note": "Data science thesis option in a business school, adjacent to CS, with unguaranteed funding.",
    "pakistan_eligible": true,
@@ -876,7 +876,7 @@
     "https://www.polymtl.ca/admission/etudes-superieures/dates-limites-de-reception-des-demandes-dadmission",
     "https://www.polymtl.ca/aide-financiere/bourses/exemption-des-droits-de-scolarite-majores-maitrise"
    ],
-   "verified": true,
+   "verified": false,
    "fit": "medium",
    "fit_note": "Computer engineering research master's, but in French and dependent on a supervisor.",
    "pakistan_eligible": true,
@@ -992,7 +992,7 @@
    "source_urls": [
     "https://www.etsmtl.ca/etudier-a-lets/admission"
    ],
-   "verified": true,
+   "verified": false,
    "fit": "medium",
    "fit_note": "Software/IT engineering research master's, but in French.",
    "pakistan_eligible": true,
@@ -1187,7 +1187,7 @@
     "https://www.usherbrooke.ca/admission/programme/654/maitrise-en-informatique/",
     "https://www.usherbrooke.ca/admission/da/planifier-demande/dates-limites/2e-3e-cycles/personnes-candidates-internationales"
    ],
-   "verified": true,
+   "verified": false,
    "fit": "medium",
    "fit_note": "Strong CS/ML research master's, but taught in French and needs a supervisor first.",
    "pakistan_eligible": true,
@@ -1872,7 +1872,7 @@
     "https://www.dal.ca/study/programs/graduate-professional/computer-science-mcsc.html"
    ],
    "verified": true,
-   "fit": "high",
+   "fit": "medium",
    "fit_note": "CS thesis master's with a late (Apr 2027) deadline and an A- bar she clears; funding not guaranteed.",
    "pakistan_eligible": true,
    "tags": [
@@ -2124,11 +2124,963 @@
    "source_file": "canada_west"
   },
   {
+   "id": "emjm-sustagri",
+   "name": "SUSTAGRI - Erasmus Mundus Joint Master in Cutting-Edge Technologies for Sustainable Agriculture",
+   "provider": "SUSTAGRI consortium (coordinated by Public University of Navarre, UPNA)",
+   "category": "erasmus",
+   "country": "Europe (multi-country)",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "EMJM scholarship: EUR 1,400/month for 24 months plus all participation costs (tuition, insurance). Previous cycle: 20 scholarships (17 for third-country students); 2027-2029 numbers not yet stated. Fee waivers and EUR 1,500 SUSTAGRI grants also exist.",
+   "deadline": "2027-01-07",
+   "deadline_precision": "exact",
+   "opens": "2026-11-23",
+   "deadline_note": "Single application period for 2027-2029 cohort, 23 Nov 2026 - 7 Jan 2027 23:59 CET, for EM scholarship, fee-waiver and self-funded candidates alike.",
+   "eligibility": "Bachelor's in Agricultural, Computing and Telecommunication, Environmental or Civil Engineering 'or any other similar degrees'; CS not named explicitly, so likely eligible under computing but should be confirmed. English B2 required before registration. No previous EM scholarship.",
+   "documents": [
+    "SUSTAGRI student questionnaire",
+    "Passport/ID",
+    "Bachelor's degree",
+    "Transcript with CGPA",
+    "English proficiency certificate",
+    "Europass CV in English"
+   ],
+   "english_test": "IELTS Academic 6.0 (min 5.5 each) / TOEFL iBT 79 / PTE 55 / Cambridge B2 First 169; waiver for UKBA-list countries",
+   "official_url": "https://sustagri-em.eu/sites/sustagri-em/application-and-selection/how-to-apply.html",
+   "source_urls": [
+    "https://sustagri-em.eu/",
+    "https://sustagri-em.eu/sites/sustagri-em/application-and-selection/calendar.html",
+    "https://sustagri-em.eu/sites/sustagri-em/application-and-selection/how-to-apply.html",
+    "https://sustagri-em.eu/sites/sustagri-em/scholarships-fees/scholarships.html"
+   ],
+   "verified": true,
+   "fit": "medium",
+   "fit_note": "Ag-tech with computing focus matches her ML-for-agriculture internship; CS falls under 'computing/similar degrees' but is not named, and the 7 Jan 2027 deadline is very close.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Agriculture",
+    "AgriTech",
+    "Precision Agriculture",
+    "Sensors",
+    "AI"
+   ],
+   "source_file": "erasmus_adjacent"
+  },
+  {
+   "id": "emjm-grenfin",
+   "name": "Erasmus Mundus Joint Master in Greening Energy Market and Finance (GrEnFIn)",
+   "provider": "University of Bologna (coordinator) with LMU Munich and Paris-Dauphine University",
+   "category": "erasmus",
+   "country": "Europe (multi-country)",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "EMJM scholarships of EUR 1,400 gross per month for top-ranked candidates, plus coverage of participation costs per EM rules; nationality caps apply. Numbers for 2027 not stated in the notice.",
+   "deadline": "2027-01-07",
+   "deadline_precision": "exact",
+   "opens": "2026-10-14",
+   "deadline_note": "Admission notice A.Y. 2027/2028: applications 14 Oct 2026 - 7 Jan 2027, 11:00 CET (single call; EM scholarships allocated from the same ranking). Results 26 Feb 2027.",
+   "eligibility": "Bachelor's in Mathematics, Physics, Economics, Statistical Sciences, Information Technology or Engineering (Italian class L-31 Computer Science explicitly listed). Merit scoring of grades/CV; minimum 60 points to be eligible. English CEFR B2.",
+   "documents": [
+    "Passport",
+    "ISCED classification template (Excel)",
+    "Degree certificate and transcript (in English)",
+    "English B2 certificate",
+    "Europass CV",
+    "Erasmus Mundus Joint Master declarations",
+    "Optional: GRE/GMAT"
+   ],
+   "english_test": "CEFR B2 certificate (online tests accepted; valid 3 years); native-English-country degrees exempt",
+   "official_url": "https://site.unibo.it/grenfin-emjm",
+   "source_urls": [
+    "https://site.unibo.it/grenfin-emjm",
+    "https://site.unibo.it/grenfin-emjm/en/notice_for_admission-grenfin-emjm-25-26_en-last-signed.pdf/@@download/file/AvvisoLM-GrEnFIn-EMJM-27-28_EN-2-PROT.pdf"
+   ],
+   "verified": true,
+   "fit": "medium",
+   "fit_note": "CS/IT degrees explicitly eligible for this quantitative energy-finance (fintech-adjacent) programme, but the field is finance rather than AI.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Fintech",
+    "Energy",
+    "Sustainability",
+    "Quantitative Finance"
+   ],
+   "source_file": "erasmus_adjacent"
+  },
+  {
+   "id": "emjm-europubhealth-plus",
+   "name": "Europubhealth+ - Erasmus Mundus Joint Master in Public Health",
+   "provider": "EHESP (coordinator) consortium",
+   "category": "erasmus",
+   "country": "Europe (multi-country)",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "EM scholarship covers full participation fees, health/accident insurance and up to EUR 1,400/month; limited number per cohort, awarded only in the January round.",
+   "deadline": "2027-01-08",
+   "deadline_precision": "exact",
+   "opens": null,
+   "deadline_note": "EM scholarship deadline 8 Jan 2027, 13:00 CET (results mid-March); self-funded deadline 24 Mar 2027 (results mid-May). Opening date not stated.",
+   "eligibility": "Bachelor (180 ECTS) in any academic discipline; some core subjects require sufficient numeracy. Work experience not mentioned. Public Health Data Science specialisation available.",
+   "documents": [
+    "Passport",
+    "CV (Europass)",
+    "Motivation letter (600 words)",
+    "Certified degree copies and transcripts",
+    "English test per pathway",
+    "Proof of residence (within 12 months)"
+   ],
+   "english_test": "IELTS 6.0-6.5 depending on pathway (6.5, min 6.0 each for Dublin/Sheffield; 6.0, min 5.5 for Liege/Granada)",
+   "official_url": "https://www.europubhealth.org/",
+   "source_urls": [
+    "https://www.europubhealth.org/admission-requirements/",
+    "https://www.europubhealth.org/application-procedure/",
+    "https://www.europubhealth.org/funding-opportunities/"
+   ],
+   "verified": true,
+   "fit": "medium",
+   "fit_note": "Open to any discipline with a data science specialisation; public health is adjacent to her applied-AI-for-health interest.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Public Health",
+    "Health Data Science",
+    "Epidemiology"
+   ],
+   "source_file": "erasmus_adjacent"
+  },
+  {
+   "id": "emjm-replay-games",
+   "name": "RE_PLAY - European Joint Masters in Games (Erasmus Mundus)",
+   "provider": "Lusofona University (coordinator), LUCA School of Arts, Aalto University",
+   "category": "erasmus",
+   "country": "Europe (multi-country)",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "Candidates are eligible for an Erasmus Mundus scholarship awarded on excellence (standard EMJM: participation costs plus EUR 1,400/month); joint participation fee for non-holders.",
+   "deadline": "2027-01-08",
+   "deadline_precision": "exact",
+   "opens": "2026-10-07",
+   "deadline_note": "Aalto official study-options page (updated 13 Oct 2026): application period 7 Oct 2026 - 8 Jan 2027. Programme site replaymasters.eu refused connections, so separate scholarship/self-funded rounds not confirmed.",
+   "eligibility": "'Relevant Bachelor's degree' (Aalto page). Whether CS counts could not be confirmed because the consortium admissions page was unreachable; game development is CS-adjacent, but the degree is an MA in art and design.",
+   "documents": [
+    "Unknown - consortium admissions page unreachable; likely CV, transcripts, portfolio, motivation"
+   ],
+   "english_test": "Unknown (programme taught in English)",
+   "official_url": "https://www.replaymasters.eu/",
+   "source_urls": [
+    "https://aalto.fi/en/study-options/replay-the-european-game-design-masters-erasmus-mundus-master-of-arts-art-and-design"
+   ],
+   "verified": true,
+   "fit": "low",
+   "fit_note": "Game design MA; CS eligibility and portfolio requirements unconfirmed.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Games",
+    "Game Design",
+    "HCI"
+   ],
+   "source_file": "erasmus_adjacent"
+  },
+  {
+   "id": "emjm-ssi2",
+   "name": "SSI2 - Joint International Master in Semiconductor Chips Integration and Innovation",
+   "provider": "University of South-Eastern Norway (application portal) and SSI consortium",
+   "category": "erasmus",
+   "country": "Europe (multi-country)",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "Erasmus Mundus scholarship for a share of max 30 places: 1,400 EUR/month for 2 years, no tuition, contribution to travel/visa/installation. Non-scholars pay 4,000 EUR/year (non-EU).",
+   "deadline": "2027-01-10",
+   "deadline_precision": "exact",
+   "opens": null,
+   "deadline_note": "Site lists recurring deadlines without year: 10 Jan for scholarship and all non-EU applicants, 15 Apr for self-funded EU/EEA; applications currently open for the 2027 intake, so 10 Jan 2027 inferred.",
+   "eligibility": "Bachelor's (180 ECTS) in electrical/electronics, computer engineering, physics, materials, mechanical or biomedical engineering or close field; grades B or above (none below C); evidence of basic electronics coursework required. Must not have held an EM scholarship before.",
+   "documents": [
+    "Certified Bachelor degree and transcript (English translation)",
+    "English proficiency proof",
+    "CV",
+    "2 reference letters",
+    "Passport",
+    "Description of electronics courses",
+    "Declaration of no previous EU scholarship"
+   ],
+   "english_test": "IELTS 6.5 (min 6.0 each) / TOEFL iBT 92 (min 22 each) / CEFR C1; waived for English-taught degrees in listed countries",
+   "official_url": "https://ssi-master.eu/admission/",
+   "source_urls": [
+    "https://ssi-master.eu/",
+    "https://ssi-master.eu/admission/",
+    "https://ssi-master.eu/fees-and-scholarships/"
+   ],
+   "verified": true,
+   "fit": "low",
+   "fit_note": "Chip/smart-systems hardware focus requiring electronics coursework; a pure CS degree may not meet the electronics prerequisite.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Embedded Systems",
+    "Semiconductors",
+    "Smart Systems",
+    "Electronics"
+   ],
+   "source_file": "erasmus_cs"
+  },
+  {
+   "id": "emjm-gem",
+   "name": "GEM - Erasmus Mundus Joint Master in Geo-Information Science and Earth Observation for Environmental Modelling and Management",
+   "provider": "GEM consortium (coordinated by University of Twente ITC)",
+   "category": "erasmus",
+   "country": "Europe (multi-country)",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "EMJM scholarship: full tuition waiver (non-EU fee EUR 19,800), insurance, and EUR 1,400/month for up to 24 months. About 17-18 scholarships for the 2027-2029 intake across four tracks.",
+   "deadline": "2027-01-15",
+   "deadline_precision": "exact",
+   "opens": "2026-10-01",
+   "deadline_note": "Single deadline 15 Jan 2027 23:59 CET for all applicants; complete applications are automatically considered for EMJM scholarship. Top applicants interviewed Feb-Mar 2027; results by 31 Mar 2027. No self-funded later round stated.",
+   "eligibility": "Bachelor's (First or Upper Second Class or equivalent) in a relevant discipline; the official list explicitly includes Computer Science and Data Science. Final-year students may apply (degree due by 31 Jul 2027). EMJM rules: no previous EMJM scholarship, study countries must differ from residence country.",
+   "documents": [
+    "Bachelor's degree certificate or university statement of expected graduation",
+    "Official transcript",
+    "Certified English translations if applicable",
+    "English test result",
+    "Passport copy",
+    "CV on official GEM template (max 2 pages)",
+    "Statement on how studies will be funded"
+   ],
+   "english_test": "IELTS Academic 6.5 (min 6.0 each) / TOEFL iBT 100 (25 each, old scale) or 5 (new scale); no IELTS Online, Duolingo or PTE Online",
+   "official_url": "https://www.gem-msc.eu/apply-to-gem/",
+   "source_urls": [
+    "https://www.gem-msc.eu/apply-to-gem/",
+    "https://www.gem-msc.eu/apply-to-gem/admission-and-eligibility/",
+    "https://www.gem-msc.eu/apply-to-gem/finances/"
+   ],
+   "verified": true,
+   "fit": "medium",
+   "fit_note": "CS is explicitly eligible and the field (EO, environmental modelling, ML on geodata) is adjacent; needs IELTS by 15 Jan 2027.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Remote Sensing",
+    "GIS",
+    "Earth Observation",
+    "Environmental Modelling",
+    "Data Science"
+   ],
+   "source_file": "erasmus_adjacent"
+  },
+  {
+   "id": "emjm-cyber",
+   "name": "CYBER - Erasmus Mundus Joint Master in Cyberspace, Behaviour and e-Therapy",
+   "provider": "Lusofona University (coordinator) with University of Barcelona and French partner",
+   "category": "erasmus",
+   "country": "Europe (multi-country)",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "EMJM scholarships (tuition plus EUR 1,400/month per EM rules) for main-round applicants; number for 2027 not confirmed on an official page read in this task.",
+   "deadline": "2027-01-31",
+   "deadline_precision": "exact",
+   "opens": "2026-10-01",
+   "deadline_note": "Official site (cyber-t.eu key dates, via search snippet) says 2027-2029 applications open; platform opens 1 Oct, main deadline 31 Jan incl. scholarship applicants; second self-funded round later. Site unreachable during task, year taken from context, so unverified.",
+   "eligibility": "Completed BA/Master (EQF 6). Two tracks: Psychology/Medicine, or Computer Science, Engineering, Technology and related exact fields (official eligibility page explicitly lists Computer Science).",
+   "documents": [
+    "ID",
+    "Academic certificates and transcripts (English translation)",
+    "CV",
+    "Recommendation letters",
+    "Motivation statement",
+    "English proof (IELTS/TOEFL or MOI)"
+   ],
+   "english_test": "Certified B2 minimum (IELTS/TOEFL; MOI may be accepted)",
+   "official_url": "https://www.cyber-t.eu/",
+   "source_urls": [
+    "https://www.cyber-t.eu/key-dates/",
+    "https://www.cyber-t.eu/eligibility-requirements/"
+   ],
+   "verified": false,
+   "fit": "medium",
+   "fit_note": "Explicit computing track for CS grads in digital mental health/e-therapy, adjacent to applied AI for health.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Digital Health",
+    "Psychology",
+    "HCI",
+    "e-Therapy"
+   ],
+   "source_file": "erasmus_adjacent"
+  },
+  {
+   "id": "emjm-europhotonics",
+   "name": "EUROPHOTONICS - Erasmus Mundus Joint Master in Photonics",
+   "provider": "Aix-Marseille Universite / Institut Fresnel (coordinator) and consortium",
+   "category": "erasmus",
+   "country": "Europe (multi-country)",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "EMJM scholarship 1,400 EUR/month up to 24 months plus full tuition waiver; max 10% per nationality.",
+   "deadline": "2027-02-04",
+   "deadline_precision": "exact",
+   "opens": "2026-11-01",
+   "deadline_note": "Official application portal: 'EMJM EUROPHOTONICS - Intake 2027-2029', Nov 1, 2026 - Feb 04, 2027, 5:00 PM. Same online procedure covers programme and scholarship.",
+   "eligibility": "Bachelor/Licence (180 ECTS) in physics, optics and photonics, electrical engineering, mechanical engineering, physical chemistry or applied physics, with at least 12 ECTS each in physics and mathematics. CS not listed; would need the physics credits.",
+   "documents": [
+    "Online profile",
+    "Photo",
+    "Passport copy",
+    "Motivation letter (max 2 pages)",
+    "Graduation certificates with translation",
+    "Transcript of records",
+    "2 recommendation letters (uploaded by referees)",
+    "Residence certificate (issued within 12 months)",
+    "English proof",
+    "APS (optional)"
+   ],
+   "english_test": "IELTS 6.5 / TOEFL iBT 88 / Duolingo 120 / TOEIC 785; waiver if whole degree taught in English, certified by institution",
+   "official_url": "https://www.europhotonics.org/wordpress/",
+   "source_urls": [
+    "https://www.europhotonics.org/wordpress/",
+    "https://www.europhotonics.org/wordpress/how/",
+    "https://www.europhotonics.org/wordpress/who/",
+    "https://www.europhotonics.org/wordpress/emjmd/",
+    "https://application.europhotonics.org/"
+   ],
+   "verified": true,
+   "fit": "low",
+   "fit_note": "Physics-heavy photonics programme; CS grads need 12 ECTS physics and are not a listed field.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Photonics",
+    "Optics",
+    "Physics",
+    "Erasmus Mundus"
+   ],
+   "source_file": "erasmus_adjacent"
+  },
+  {
+   "id": "emjm-hygieia",
+   "name": "HYGIEIA - Erasmus Mundus Joint Master in Health and Wellbeing across the Lifespan",
+   "provider": "Lusofona University (coordinator) consortium",
+   "category": "erasmus",
+   "country": "Europe (multi-country)",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "EMJM scholarships cover full tuition plus EUR 1,400/month up to 24 months; 16 per intake. Non-fee-paying self-funded places also offered.",
+   "deadline": "2027-02-15",
+   "deadline_precision": "exact",
+   "opens": "2026-11-16",
+   "deadline_note": "Official admission page (via search snippet): 2027-2029 applications open 16 Nov 2026 until 15 Feb 2027; scholarship candidates also submit a portfolio. Site unreachable during task, so unverified.",
+   "eligibility": "EQF level 6 degree preferably in health/life sciences (pharmacy, medicine, nutrition, sports, biochemistry, chemistry, biology); other curricula may be considered if deemed adequate and the candidate passes an interview.",
+   "documents": [
+    "CV (max 5 pages)",
+    "2 reference letters",
+    "Motivation letter (max 750 words)",
+    "Diploma and transcript",
+    "Passport/ID",
+    "Residence certificate",
+    "English test",
+    "Photo",
+    "Portfolio (scholarship candidates)"
+   ],
+   "english_test": "IELTS Academic 6.5 (min 6.0 each) or equivalent; MOI not accepted",
+   "official_url": "https://www.hygieiamaster.eu/",
+   "source_urls": [
+    "https://www.hygieiamaster.eu/admission/application-timings",
+    "https://www.hygieiamaster.eu/faq",
+    "https://www.hygieiamaster.eu/admission"
+   ],
+   "verified": false,
+   "fit": "low",
+   "fit_note": "Health-sciences programme; CS grads only via discretionary interview route.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Health",
+    "Wellbeing",
+    "Life Sciences"
+   ],
+   "source_file": "erasmus_adjacent"
+  },
+  {
+   "id": "emjm-intermaths",
+   "name": "InterMaths - Erasmus Mundus Joint Master in Interdisciplinary Mathematics",
+   "provider": "InterMaths consortium (coordinated by University of L'Aquila)",
+   "category": "erasmus",
+   "country": "Europe (multi-country)",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "18 full EMJM scholarships for the 2027 edition (EUR 33,600 contribution listed), open to any nationality with at least 3 reserved for targeted regions; also consortium scholarships and fee waivers. No application fee.",
+   "deadline": "2027-02-17",
+   "deadline_precision": "exact",
+   "opens": "2026-11-06",
+   "deadline_note": "Single deadline 17 Feb 2027, 1 pm CET; all applicants automatically considered for EMJM, consortium scholarships and fee waivers. Referee letters due 3 Mar 2027; results by 30 Apr 2027.",
+   "eligibility": "Bachelor (180 ECTS) in Mathematics, Applied Mathematics, Physics, Engineering or similar with a very strong mathematical background; CS not named, official FAQ says degree title alone does not decide, documents are assessed. No minimum GPA, no age limit; final-year students may apply if degree completed by 15 August.",
+   "documents": [
+    "ID photo",
+    "CV (Europass suggested)",
+    "Passport",
+    "English certificate or Medium of Instruction certificate",
+    "Transcript of records",
+    "Course description (official template)",
+    "2 academic reference letters (online)",
+    "Letter of intent (max 1 page)"
+   ],
+   "english_test": "CEFR B2 (IELTS/TOEFL/PTE/Cambridge, max 4 years old) or Medium of Instruction certificate; Italian visa may require an official B2 certificate",
+   "official_url": "https://www.intermaths.eu/erasmus-mundus",
+   "source_urls": [
+    "https://www.intermaths.eu/erasmus-mundus",
+    "https://www.intermaths.eu/apply"
+   ],
+   "verified": true,
+   "fit": "medium",
+   "fit_note": "Applied maths/modelling with a data science flavour; CS grads are assessed on their math content, which is a catch.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Mathematics",
+    "Modelling",
+    "Data Science",
+    "Erasmus Mundus"
+   ],
+   "source_file": "erasmus_adjacent"
+  },
+  {
+   "id": "emjm-digicrea",
+   "name": "Digital Creativity Art&Science European Master (DIGICREA)",
+   "provider": "Universite Jean Monnet Saint-Etienne (coordinator) and consortium",
+   "category": "erasmus",
+   "country": "Europe (multi-country)",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "Limited number of EMJM scholarships of EUR 1,400/month for 24 months (up to EUR 33,600); no separate scholarship application. Self-financed admits pay no participation costs.",
+   "deadline": "2027-02-17",
+   "deadline_precision": "exact",
+   "opens": "2026-11-16",
+   "deadline_note": "2027-2029 call opened 16 Nov 2026 and closes 17 Feb 2027, 23:00 French time, via eCandidat; single deadline covers scholarship and self-funded. Online interviews ~24-31 Mar 2027.",
+   "eligibility": "Bachelor (180 ECTS; 150 ECTS with sworn statement) in arts, image, sound, music, video, cinema, computer science or other relevant education (CS explicitly listed in FAQ). Choose Sound-Music or Image path. No country quota reached.",
+   "documents": [
+    "ID/proof of nationality",
+    "Europass CV",
+    "Video presentation (max 2 min, replaces cover letter)",
+    "Diplomas and transcripts (higher education and high school)",
+    "2 recommendation letters",
+    "Portfolio of 3-5 works",
+    "Language certificate",
+    "Sworn statement (if still a bachelor student)",
+    "Signed application notice"
+   ],
+   "english_test": "B2 minimum, C1 recommended (e.g. IELTS 6, TOEIC 650+, Cambridge, PTE); Duolingo not accepted; fully English-taught degree may qualify",
+   "official_url": "https://master-digicrea.univ-st-etienne.fr/",
+   "source_urls": [
+    "https://master-digicrea.univ-st-etienne.fr/en/join-digicrea/how-to-apply.html",
+    "https://master-digicrea.univ-st-etienne.fr/en/useful-info/faq-1.html",
+    "https://master-digicrea.univ-st-etienne.fr/en/join-digicrea/financial-aid.html"
+   ],
+   "verified": true,
+   "fit": "medium",
+   "fit_note": "CS explicitly accepted, but this is an art-science (sound/image creativity) programme requiring an artistic portfolio.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Digital Arts",
+    "Creative Computing",
+    "Image",
+    "Sound"
+   ],
+   "source_file": "erasmus_adjacent"
+  },
+  {
+   "id": "emjm-eminent",
+   "name": "EMINENT - Erasmus Mundus Joint Master in Embedded Intelligence Nanosystems Engineering",
+   "provider": "EMINENT consortium (incl. Hellenic Mediterranean University)",
+   "category": "erasmus",
+   "country": "Europe (multi-country)",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "EM scholarship 1,400 EUR/month up to 2 years; all applicants automatically considered; number strictly limited. Continuation needs avg >= 2.7 (German scale) after year 1.",
+   "deadline": "2027-03-01",
+   "deadline_precision": "exact",
+   "opens": "2026-11-01",
+   "deadline_note": "Important Dates page: application window 1 Nov 2026 until 1 Mar 2027; no separate scholarship vs self-funded deadline given. Admission letters in May.",
+   "eligibility": "Bachelor in electrical/electronic engineering, mechanical engineering, physics, materials science or computer engineering, or equivalent programmes 'closely related to Electronic Engineering'; converted grade at least 2.7 (German scale). CS not named; assessed case by case.",
+   "documents": [
+    "2 recommendation letters from academics",
+    "Europass CV (template)",
+    "Passport copy",
+    "Bachelor certificate and transcript (by 1 Aug if pending)",
+    "Certified English translations",
+    "English test certificate",
+    "Optional: publications, soft skills, experience"
+   ],
+   "english_test": "IELTS Academic 6.5 (min 6.0 each) / TOEFL iBT 93 / PTE 63 / Cambridge 178 / Oxford Test Advanced 137; max 3 years old; MOI not accepted",
+   "official_url": "https://eminent-master.eu/",
+   "source_urls": [
+    "https://eminent-master.eu/",
+    "https://eminent-master.eu/application-requirement/",
+    "https://eminent-master.eu/important-dates/",
+    "https://eminent-master.eu/scholarships/"
+   ],
+   "verified": true,
+   "fit": "medium",
+   "fit_note": "Embedded intelligence touches ML, but the core is nano/electronic engineering and CS grads are case-by-case.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Embedded Systems",
+    "Edge AI",
+    "Nanoelectronics",
+    "Erasmus Mundus"
+   ],
+   "source_file": "erasmus_adjacent"
+  },
+  {
+   "id": "emjm-carto",
+   "name": "Cartography M.Sc. - Mapping for a sustainable world (Erasmus Mundus)",
+   "provider": "Technical University of Munich (coordinator) with TU Wien and TU Dresden",
+   "category": "erasmus",
+   "country": "Europe (multi-country)",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Varies",
+   "funding_details": "Financial page lists EMJM scholarships (avg 17/year): tuition (EUR 18,000) plus EUR 1,400/month for 24 months. However the Scholarships page states 'We currently don't offer scholarships', so EM funding for 2027 is unconfirmed.",
+   "deadline": "2027-05-31",
+   "deadline_precision": "estimated",
+   "opens": "2027-01-01",
+   "deadline_note": "2027 call not published (site shows countdown with no date). 2026 intake window was 1 Jan - 31 May 2026; site says applications open 1 Jan every year. Estimated from that pattern; no separate scholarship deadline was stated for 2026.",
+   "eligibility": "Above-average bachelor's in a discipline related to cartography, geo-information, geography, geodesy, geology or computer science (CS explicitly listed). Non-German degrees need uni-assist VPD. EMJM scholarships cannot go to previous holders; max 10% per nationality.",
+   "documents": [
+    "Passport",
+    "English certificate",
+    "CV",
+    "Motivation letter (1-2 pages, template)",
+    "Transcript",
+    "2 recommendation letters",
+    "uni-assist VPD certificate",
+    "Portfolio (optional)"
+   ],
+   "english_test": "IELTS Academic 6.5 / TOEFL iBT 88 / PTE 65 / Cambridge CAE-CPE; exempt with official certificate that previous university education was in English",
+   "official_url": "https://cartographymaster.eu/how-to-apply/",
+   "source_urls": [
+    "https://cartographymaster.eu/",
+    "https://cartographymaster.eu/how-to-apply/",
+    "https://cartographymaster.eu/entry-requirements/",
+    "https://cartographymaster.eu/scholarships/",
+    "https://cartographymaster.eu/financial-information/",
+    "https://cartographymaster.eu/faq/"
+   ],
+   "verified": false,
+   "fit": "medium",
+   "fit_note": "CS explicitly eligible and geovisualisation is adjacent, but 2027 dates and EM scholarship availability are unconfirmed.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Cartography",
+    "GIS",
+    "Geoinformatics",
+    "Visualisation"
+   ],
+   "source_file": "erasmus_adjacent"
+  },
+  {
+   "id": "emjm-waves-plus",
+   "name": "WAVES Plus - Erasmus Mundus Joint Master in Waves, Acoustics, Vibrations, Engineering and Sound",
+   "provider": "WAVES Plus consortium (successor to EMJM WAVES)",
+   "category": "erasmus",
+   "country": "Europe (multi-country)",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "Erasmus Mundus scholarships for top-ranked applicants; amounts and numbers not yet published on the official site (standard EMJM rate is EUR 1,400/month plus participation costs).",
+   "deadline": null,
+   "deadline_precision": "unknown",
+   "opens": null,
+   "deadline_note": "First WAVES Plus edition starts Sep 2027; site says applications are 'expected to open by the end of 2026' via a new platform (registration currently disabled). No deadline published and no prior-cycle date found on the official site.",
+   "eligibility": "180 ECTS first-cycle degree in acoustics or related disciplines: mathematics, physics, mechanical, electrical or civil engineering, and computer science (per current WAVES applications page; WAVES Plus rules may differ). English B2.",
+   "documents": [
+    "Europass CV",
+    "Passport scan and proof of residence (<3 months)",
+    "English certificate (if degree not in English)",
+    "Certified English translation of diploma and transcripts",
+    "Dean's ranking letter if needed",
+    "Cover letter (max 500 words)",
+    "Up to 2 references (optional)"
+   ],
+   "english_test": "CEFR B2 (e.g. Cambridge First, TOEFL, EF SET); English-medium degree certificate accepted; possible interview",
+   "official_url": "https://master-waves.eu/",
+   "source_urls": [
+    "https://master-waves.eu/",
+    "https://master-waves.eu/index.php/waves-applications-menu/waves-applications-2",
+    "https://master-waves.eu/index.php/waves-applications-menu/waves-application-faq"
+   ],
+   "verified": false,
+   "fit": "medium",
+   "fit_note": "CS explicitly accepted and acoustics/signal processing is adjacent; dates not yet published.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Acoustics",
+    "Vibrations",
+    "Signal Processing",
+    "Engineering"
+   ],
+   "source_file": "erasmus_adjacent"
+  },
+  {
+   "id": "emjm-cybersure",
+   "name": "CYBERSURE - Erasmus Mundus Master's Programme in Cybersecurity and Assurance",
+   "provider": "NTNU (coordinator) with Aalto, KTH, DTU, University of Tartu, EURECOM, TU Graz",
+   "category": "erasmus",
+   "country": "Europe (multi-country)",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "Full and partial Erasmus Mundus scholarships (50+ scholarships stated) covering tuition, travel and a monthly living allowance; self-funded places also available.",
+   "deadline": "2027-01-04",
+   "deadline_precision": "exact",
+   "opens": "2026-11-16",
+   "deadline_note": "Single application deadline 4 Jan 2027 23:59 GMT+1 (applies to scholarship applicants); English test results due 18 Jan 2027; no late applications.",
+   "eligibility": "Bachelor's (180 ECTS / 3 years) in computer science, IT or related field with strong academic record (minimum GPA). Non-EU/EEA applicants must submit final degree documents by the deadline (final-year allowance only for EU/EEA graduating by 31 Jul 2027).",
+   "documents": [
+    "Bachelor degree certificate",
+    "Transcripts",
+    "Motivation letter (max 500 words)",
+    "Motivation video (max 1 min)",
+    "CV",
+    "Passport/ID",
+    "Proof of residence",
+    "English test results",
+    "2 recommendation letters (recommended)",
+    "Country-specific documents"
+   ],
+   "english_test": "IELTS Academic 6.5 (writing 6.0) / TOEFL iBT 92 (writing 22) or 4.5 on new scale / Cambridge C1 A-C; tests taken on or after 16 Nov 2024",
+   "official_url": "https://www.cybersure-master.eu/admission",
+   "source_urls": [
+    "https://www.cybersure-master.eu/admission",
+    "https://www.cybersure-master.eu/"
+   ],
+   "verified": true,
+   "fit": "low",
+   "fit_note": "Blocker: non-EU applicants must already hold their bachelor's by the 4 Jan 2027 deadline; she graduates mid-2027.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Cybersecurity",
+    "Cryptography",
+    "Software Assurance",
+    "Computer Science"
+   ],
+   "source_file": "erasmus_cs"
+  },
+  {
+   "id": "emjm-ediss",
+   "name": "EDISS - Erasmus Mundus Joint Master on the Engineering of Data-intensive Intelligent Software Systems",
+   "provider": "Åbo Akademi University (coordinator) and EDISS consortium",
+   "category": "erasmus",
+   "country": "Europe (multi-country)",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "EMJM scholarship: 9,000 EUR/year participation cost waived + 1,400 EUR/month for 24 months + health insurance (51,600 EUR total); also EDISS scholarships (31,320 EUR) and tuition fee waivers.",
+   "deadline": "2027-01-12",
+   "deadline_precision": "exact",
+   "opens": "2026-11-16",
+   "deadline_note": "Intake 7 (start Aug 2027). EM + EDISS scholarship round 16 Nov 2026 - 12 Jan 2027 15:00 Helsinki time; tuition-waiver round 25 Feb - 11 Mar 2027; self-funded round 6-15 Apr 2027.",
+   "eligibility": "Bachelor's degree from an accredited university in computer science, software engineering or applied mathematics; IT work experience does not substitute. Final-year students may apply with expected graduation statement and transcript.",
+   "documents": [
+    "Bachelor degree certificate (certified)",
+    "Transcript with CGPA and grading scale",
+    "Diploma supplement if available",
+    "TOEFL/IELTS report",
+    "Passport",
+    "CV (EDISS template)",
+    "2 academic recommendation letters",
+    "Motivation video (2 min)",
+    "Certificates for listed experiences"
+   ],
+   "english_test": "IELTS Academic 6.5 (min 6.0 each) / TOEFL iBT 93 (pre 21 Jan 2026) or 4.5 with no band below 4; online/home editions not accepted",
+   "official_url": "https://www.master-ediss.eu/upcoming-application-rounds-ediss-intake-7/",
+   "source_urls": [
+    "https://www.master-ediss.eu/upcoming-application-rounds-ediss-intake-7/",
+    "https://www.master-ediss.eu/scholarship/",
+    "https://www.master-ediss.eu/admission-requirements/",
+    "https://www.master-ediss.eu/application-process/"
+   ],
+   "verified": true,
+   "fit": "high",
+   "fit_note": "Software engineering + data/AI systems master that explicitly targets CS graduates; final-year applicants accepted.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Software Engineering",
+    "Data Engineering",
+    "AI",
+    "Intelligent Systems"
+   ],
+   "source_file": "erasmus_cs"
+  },
+  {
+   "id": "emjm-quanteem-plus",
+   "name": "QuanTEEM Plus - Quantum Technologies and Engineering Erasmus Mundus Master Plus",
+   "provider": "Université Bourgogne Europe (coordinator), RPTU Kaiserslautern-Landau, Aarhus University",
+   "category": "erasmus",
+   "country": "Europe (multi-country)",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "About 20 Erasmus Mundus scholarships of 1,400 EUR/month (net) for 2 years plus tuition and insurance waived; self-funded places also open.",
+   "deadline": "2027-04-04",
+   "deadline_precision": "exact",
+   "opens": "2027-01-25",
+   "deadline_note": "2027 intake applications open 25 Jan 2027 and close 4 Apr 2027; one closing date stated for all applicants (no separate scholarship deadline given). Start 2nd week Sep 2027.",
+   "eligibility": "Bachelor's in Science (180 ECTS) or final-year student, with a strong physics background (maths/CS cannot replace physics). At least two physical international mobilities relative to country of residence.",
+   "documents": [
+    "Passport/ID",
+    "CV",
+    "Motivation letter",
+    "Transcripts with grading scale",
+    "Certified diplomas",
+    "Official English certificate",
+    "Other supporting documents"
+   ],
+   "english_test": "Official English certificate required; minimum score not stated",
+   "official_url": "https://www.quanteem.eu/registration/",
+   "source_urls": [
+    "https://www.quanteem.eu/",
+    "https://www.quanteem.eu/registration/",
+    "https://www.quanteem.eu/studies/"
+   ],
+   "verified": true,
+   "fit": "low",
+   "fit_note": "Quantum computing track exists but admission requires a strong physics bachelor's, which a CS graduate lacks.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Quantum Computing",
+    "Quantum Technologies",
+    "Physics"
+   ],
+   "source_file": "erasmus_cs"
+  },
+  {
+   "id": "emjm-ifros",
+   "name": "IFRoS - Erasmus Mundus Joint Master in Intelligent Field Robotic Systems",
+   "provider": "University of Girona (coordinator) and IFRoS consortium",
+   "category": "erasmus",
+   "country": "Europe (multi-country)",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Partial",
+   "funding_details": "2027-2029 edition: 10 Consortium Tuition Fee Reduction Grants (14,500 EUR for non-EU, 8,500 EUR for EU; grantee pays remaining 500 EUR). No Erasmus Mundus monthly stipend mentioned for this edition.",
+   "deadline": "2027-04-12",
+   "deadline_precision": "exact",
+   "opens": "2027-01-11",
+   "deadline_note": "Consortium Grant applications 11 Jan - 12 Apr 2027, results 15 May 2027; self-funded opens after 12 Apr (EU deadline 31 Aug 2027, non-EU TBA).",
+   "eligibility": "BSc or equivalent (final-year students accepted with certificate). Motivation letter must describe at least three past achievements related to field robotics. Max 30 students per year.",
+   "documents": [
+    "Motivation letter (1 page, optional 30-60 s video)",
+    "CV with links",
+    "BSc certificate and transcript",
+    "English proof",
+    "Passport/ID",
+    "Proof of residence (within 12 months)",
+    "2 referees submitting letters directly"
+   ],
+   "english_test": "TOEIC, TOEFL iBT, IELTS or Cambridge accepted (minimum not stated on page), or official certificate of 100% English-taught degree",
+   "official_url": "https://ifrosmaster.org/ifros-applicants",
+   "source_urls": [
+    "https://ifrosmaster.org/ifros-applicants",
+    "https://ifrosmaster.org/ifros-applicants/fees-grants"
+   ],
+   "verified": true,
+   "fit": "medium",
+   "fit_note": "Robotics/AI master open to CS grads and accepts English-medium certificate, but only tuition reduction (no living stipend) for 2027.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Robotics",
+    "Autonomous Systems",
+    "AI",
+    "Computer Vision"
+   ],
+   "source_file": "erasmus_cs"
+  },
+  {
+   "id": "emjm-jemaro",
+   "name": "JEMARO - Japan-Europe Master on Advanced Robotics",
+   "provider": "Centrale Nantes (coordinator) with Keio University, University of Genoa, Warsaw University of Technology",
+   "category": "erasmus",
+   "country": "Europe (multi-country)",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Partial",
+   "funding_details": "No Erasmus Mundus scholarships (EACEA funding ended 2025); 2027 cohort is self-funded at 12,000 EUR/year (partner country) with a limited number of partial consortium tuition scholarships.",
+   "deadline": "2027-03-10",
+   "deadline_precision": "exact",
+   "opens": null,
+   "deadline_note": "Self-funded 2027 intake deadline 10 Mar 2027 23:59 CET; consortium scholarships awarded automatically to top-ranked applicants by the same deadline.",
+   "eligibility": "180 ECTS bachelor's in a robotics-related field (mechatronics, control, electrical/mechanical/systems engineering, applied maths or computer science); must graduate before 31 Jul 2027.",
+   "documents": [
+    "Diploma or certificate of success",
+    "Transcripts",
+    "English test or English-medium confirmation letter",
+    "CV",
+    "Motivation letter",
+    "Reference letters"
+   ],
+   "english_test": "IELTS 6.5 / TOEFL iBT 80 (old) or 4.5 / Cambridge B2 First 173 / C1 160 / TOEIC 800; exempt with official English-medium letter",
+   "official_url": "https://jemaro.ec-nantes.fr/english-version/admission/deadlines",
+   "source_urls": [
+    "https://jemaro.ec-nantes.fr/",
+    "https://jemaro.ec-nantes.fr/english-version/admission/deadlines",
+    "https://jemaro.ec-nantes.fr/english-version/admission/who-can-apply",
+    "https://jemaro.ec-nantes.fr/english-version/admission/fees-scholarships",
+    "https://jemaro.ec-nantes.fr/english-version/erasmus-mundus"
+   ],
+   "verified": true,
+   "fit": "low",
+   "fit_note": "CS grads eligible for robotics, but 2027 is self-funded with only partial tuition aid, so it does not meet the fully funded goal.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Robotics",
+    "Control",
+    "Computer Science"
+   ],
+   "source_file": "erasmus_cs"
+  },
+  {
+   "id": "emjm-quarmen",
+   "name": "QUARMEN - QUAntum Research Master-level Education Network",
+   "provider": "Université Paris-Saclay with Sapienza University of Rome, University of Porto, University of Toronto",
+   "category": "erasmus",
+   "country": "Europe (multi-country)",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Varies",
+   "funding_details": "No Erasmus Mundus scholarships for the 2027-29 cohort per official news; check programme scholarships page for other aid.",
+   "deadline": "2027-03-31",
+   "deadline_precision": "exact",
+   "opens": "2026-12-14",
+   "deadline_note": "2027-29 campaign open 14 Dec 2026 - 31 Mar 2027 23:59 CET; no EM scholarships this cohort.",
+   "eligibility": "Bachelor's (180 ECTS) in physics or closely related field (e.g. physics engineering, CS & physics double degree) with substantial core physics credits incl. quantum mechanics; mandatory first-semester prerequisites at Sapienza.",
+   "documents": [
+    "See application procedure page (not listed on pages read)"
+   ],
+   "english_test": "Not stated on pages read",
+   "official_url": "http://www.master-quarmen.eu/",
+   "source_urls": [
+    "http://www.master-quarmen.eu/",
+    "https://master-quarmen.eu/apply/admission-criteria"
+   ],
+   "verified": true,
+   "fit": "low",
+   "fit_note": "Physics-only entry and no EM scholarships for 2027.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Quantum Technologies",
+    "Quantum Computing",
+    "Physics"
+   ],
+   "source_file": "erasmus_cs"
+  },
+  {
+   "id": "eumaster4hpc",
+   "name": "EUMaster4HPC - European Master for High Performance Computing",
+   "provider": "University of Luxembourg (coordinator), EuroHPC Joint Undertaking",
+   "category": "erasmus",
+   "country": "Europe (multi-country)",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Partial",
+   "funding_details": "Not an Erasmus Mundus programme (EuroHPC-funded). Up to 100 mobility scholarships/year (about 5,000 EUR/year per partner pages) plus tuition waiver, only for applicants from EuroHPC member countries.",
+   "deadline": "2027-07-15",
+   "deadline_precision": "exact",
+   "opens": "2026-12-11",
+   "deadline_note": "Application period 11 Dec 2026 - 15 Jul 2027 for Sep 2027 start; early application encouraged (decision within ~8 weeks).",
+   "eligibility": "STEM bachelor's (CS, engineering, maths, statistics, physics), proof of programming proficiency (2+ university CS courses) and at least 4 maths courses. Scholarship and tuition waiver limited to EuroHPC member-country applicants.",
+   "documents": [
+    "CV",
+    "Motivation letter",
+    "Transcripts",
+    "Diploma or expected completion certificate",
+    "English certificate",
+    "Passport/ID"
+   ],
+   "english_test": "CEFR B2 via IELTS/TOEFL/Cambridge within 2 years",
+   "official_url": "https://eumaster4hpc.eu/",
+   "source_urls": [
+    "https://eumaster4hpc.eu/",
+    "https://eumaster4hpc.uni.lu/application/"
+   ],
+   "verified": true,
+   "fit": "low",
+   "fit_note": "Excellent CS fit but Pakistani applicants get neither scholarship nor tuition waiver (EuroHPC members only).",
+   "pakistan_eligible": false,
+   "tags": [
+    "HPC",
+    "Supercomputing",
+    "AI",
+    "Quantum Computing"
+   ],
+   "source_file": "erasmus_cs"
+  },
+  {
+   "id": "emjm-smartlight",
+   "name": "SMARTLight - Smart LightWave Technologies for 6G Telecom Systems (EMJM)",
+   "provider": "University of Brescia (Department of Information Engineering) and consortium",
+   "category": "erasmus",
+   "country": "Europe (multi-country)",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "Newly selected EMJM (2026 call) expected to offer standard EM scholarships (1,400 EUR/month + costs); details not yet published.",
+   "deadline": null,
+   "deadline_precision": "unknown",
+   "opens": null,
+   "deadline_note": "Selected July 2026 for first intake Sep 2027; no programme website or call found as of 19 Dec 2026. Most new EMJMs close Jan-Mar.",
+   "eligibility": "Unknown; likely telecom/electronics/photonics/information engineering bachelor's.",
+   "documents": [],
+   "english_test": "Unknown",
+   "official_url": "https://expertise.unibs.it/resource/project/VINM%5FFOR%5FERASMUS%5FH%5FEDU%5F26%5F01",
+   "source_urls": [
+    "https://expertise.unibs.it/resource/project/VINM%5FFOR%5FERASMUS%5FH%5FEDU%5F26%5F01"
+   ],
+   "verified": false,
+   "fit": "medium",
+   "fit_note": "6G networks/communications topic adjacent to CS; entry likely favours telecom/electronics backgrounds.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Networks",
+    "6G",
+    "Telecommunications",
+    "Photonics"
+   ],
+   "source_file": "erasmus_cs"
+  },
+  {
    "id": "em-unite-codas",
    "name": "Master of Science in Communications Engineering and Data Science (UNITE CoDaS) - Erasmus Mundus Joint Master",
    "provider": "Aalto University (coordinator) with Grenoble INP-UGA and other UNITE! partners",
    "category": "erasmus",
-   "country": "Multiple (EU)",
+   "country": "Europe (multi-country)",
    "levels": [
     "Masters"
    ],
@@ -2161,8 +3113,8 @@
     "https://www.unite-codas-master.eu/scholarship.html"
    ],
    "verified": true,
-   "fit": "high",
-   "fit_note": "Data science/communications master open to CS grads; she graduates before the 31 July 2027 cutoff, but needs IELTS before 12 Jan 2027.",
+   "fit": "medium",
+   "fit_note": "Strong CS/data fit, but the English test score must be uploaded by 12 Jan 2027 and you have no IELTS yet.",
    "pakistan_eligible": true,
    "tags": [
     "Data Science",
@@ -2178,7 +3130,7 @@
    "name": "Erasmus Mundus Master of Science in Geospatial Technologies (GeoTech)",
    "provider": "University of Munster (Germany), Universitat Jaume I (Spain), NOVA IMS Lisbon (Portugal)",
    "category": "erasmus",
-   "country": "Multiple (EU)",
+   "country": "Europe (multi-country)",
    "levels": [
     "Masters"
    ],
@@ -2226,7 +3178,7 @@
    "name": "Erasmus Mundus Joint Master in Data Engineering and Artificial Intelligence (DEAI)",
    "provider": "Universite Libre de Bruxelles (coordinator) with UPC Barcelona, TU Wien, Univ. Padova, Univ. Lyon 1",
    "category": "erasmus",
-   "country": "Multiple (EU)",
+   "country": "Europe (multi-country)",
    "levels": [
     "Masters"
    ],
@@ -2235,7 +3187,7 @@
    "deadline": "2027-01-18",
    "deadline_precision": "exact",
    "opens": "2026-10-20",
-   "deadline_note": "Grant (EACEA) applicants: 20 Oct 2026 - 18 Jan 2027, 11:00 UTC (strict); reference letters by 25 Jan 2027. Self-funded opens 1 Mar 2027; non-EU deadline 15 May 2027. ULB posted a cybersecurity incident on 17 Dec 2026 making the portal temporarily unavailable; check the status.",
+   "deadline_note": "Portal was offline after a ULB cybersecurity incident (17 Dec 2026) and the 18 Jan date could not be re-confirmed on 19 Dec; check the site. Grant (EACEA) applicants: 20 Oct 2026 - 18 Jan 2027, 11:00 UTC (strict); reference letters by 25 Jan 2027. Self-funded opens 1 Mar 2027; non-EU deadline 15 May 2027. ULB posted a cybersecurity incident on 17 Dec 2026 making the portal temporarily unavailable; check the status.",
    "eligibility": "Bachelor's (180 ECTS) in Computer Science or equivalent from a university listed in WHED or the THE/ARWU/QS rankings; final-year students may apply (conditional acceptance). Expected prerequisites: databases/SQL, algorithms, probability and statistics, programming. Previous EMJM scholarship holders cannot get another.",
    "documents": [
     "Online application form",
@@ -2257,7 +3209,7 @@
     "https://deai.ulb.be/home/students/tuition-fees-scholarships/",
     "https://deai.ulb.be/files/application_manual_deai.pdf"
    ],
-   "verified": true,
+   "verified": false,
    "fit": "high",
    "fit_note": "CS/AI/data-engineering core; final-year students may apply and the English bar is low (IELTS 5.5).",
    "pakistan_eligible": true,
@@ -2278,7 +3230,7 @@
    "name": "Erasmus Mundus Joint Master in Imaging (EMJM Imaging)",
    "provider": "Tampere University (coordinator), Politecnico di Milano, Mid Sweden University",
    "category": "erasmus",
-   "country": "Multiple (EU)",
+   "country": "Europe (multi-country)",
    "levels": [
     "Masters"
    ],
@@ -2324,7 +3276,7 @@
    "name": "Erasmus Mundus Master of Science in Imaging and Light in Extended Reality (IMLEX)",
    "provider": "University of Eastern Finland (coordinator) with consortium partners incl. Toyohashi Univ. of Technology",
    "category": "erasmus",
-   "country": "Multiple (EU)",
+   "country": "Europe (multi-country)",
    "levels": [
     "Masters"
    ],
@@ -2372,7 +3324,7 @@
    "name": "Erasmus Mundus Joint Master in Mechatronic Engineering (EU4M)",
    "provider": "Universidad de Oviedo (coordinator), Hochschule Karlsruhe, SUPMICROTECH Besancon, University of Skovde",
    "category": "erasmus",
-   "country": "Multiple (EU)",
+   "country": "Europe (multi-country)",
    "levels": [
     "Masters"
    ],
@@ -2421,7 +3373,7 @@
    "name": "European Master in Law, Data and Artificial Intelligence (EMILDAI)",
    "provider": "Dublin City University (coordinator) with consortium partners",
    "category": "erasmus",
-   "country": "Multiple (EU)",
+   "country": "Europe (multi-country)",
    "levels": [
     "Masters"
    ],
@@ -2465,7 +3417,7 @@
    "name": "Copernicus Master in Digital Earth (CDE) - Erasmus Mundus Joint Master",
    "provider": "Paris Lodron University Salzburg (coordinator), Universite Bretagne Sud, Palacky University Olomouc",
    "category": "erasmus",
-   "country": "Multiple (EU)",
+   "country": "Europe (multi-country)",
    "levels": [
     "Masters"
    ],
@@ -2515,7 +3467,7 @@
    "name": "European Master in Linguistic Data Science (EMLDS)",
    "provider": "Universidade NOVA de Lisboa (coordinator) with consortium partners",
    "category": "erasmus",
-   "country": "Multiple (EU)",
+   "country": "Europe (multi-country)",
    "levels": [
     "Masters"
    ],
@@ -2559,7 +3511,7 @@
    "name": "Erasmus Mundus Joint Master in Smart Cities and Communities (SMACCs)",
    "provider": "University of Mons (coordinator), University of the Basque Country, University of Vaasa and partners",
    "category": "erasmus",
-   "country": "Multiple (EU)",
+   "country": "Europe (multi-country)",
    "levels": [
     "Masters"
    ],
@@ -2610,7 +3562,7 @@
    "name": "Artificial Intelligence for Sustainable Societies (AISS) - Erasmus Mundus Joint Master",
    "provider": "Tallinn University (coordinator) with consortium partners",
    "category": "erasmus",
-   "country": "Multiple (EU)",
+   "country": "Europe (multi-country)",
    "levels": [
     "Masters"
    ],
@@ -2655,7 +3607,7 @@
    "name": "Erasmus Mundus joint Master in Artificial Intelligence (EMAI)",
    "provider": "Universitat Pompeu Fabra (coordinator), Sapienza Rome, Radboud University, University of Ljubljana",
    "category": "erasmus",
-   "country": "Multiple (EU)",
+   "country": "Europe (multi-country)",
    "levels": [
     "Masters"
    ],
@@ -2702,7 +3654,7 @@
    "name": "Erasmus Mundus Joint Master in Artificial Intelligence for Image Processing and Computer Vision (IPCVai)",
    "provider": "Universite de Bordeaux, PPKE Budapest, Universidad Autonoma de Madrid (consortium)",
    "category": "erasmus",
-   "country": "Multiple (EU)",
+   "country": "Europe (multi-country)",
    "levels": [
     "Masters"
    ],
@@ -2750,7 +3702,7 @@
    "name": "NeuroData - Erasmus Mundus Joint Master in Brain and Data Science",
    "provider": "Bar-Ilan University (Israel, coordinator), IST Lisbon, University of Padova, University of Zagreb",
    "category": "erasmus",
-   "country": "Multiple (EU)",
+   "country": "Europe (multi-country)",
    "levels": [
     "Masters"
    ],
@@ -2794,7 +3746,7 @@
    "name": "Erasmus Mundus Joint Master Intelligent Photonics for Security, Reliability, Sustainability and Safety (iPSRS)",
    "provider": "Universite Jean Monnet Saint-Etienne (coordinator) with consortium partners",
    "category": "erasmus",
-   "country": "Multiple (EU)",
+   "country": "Europe (multi-country)",
    "levels": [
     "Masters"
    ],
@@ -2840,7 +3792,7 @@
    "name": "MULTICOM - Erasmus Mundus Joint Master in Data Science of Human Multimodal Communication",
    "provider": "University of Murcia, Lund University, FAU Erlangen-Nurnberg (consortium)",
    "category": "erasmus",
-   "country": "Multiple (EU)",
+   "country": "Europe (multi-country)",
    "levels": [
     "Masters"
    ],
@@ -2883,7 +3835,7 @@
    "name": "European Master in Sustainable Systems Engineering (EMSSE)",
    "provider": "Consortium coordinated in France (Paris time deadlines) with European partners",
    "category": "erasmus",
-   "country": "Multiple (EU)",
+   "country": "Europe (multi-country)",
    "levels": [
     "Masters"
    ],
@@ -2931,7 +3883,7 @@
    "name": "Erasmus Mundus Joint Master in Medical Image Analysis (MAIA)",
    "provider": "Universitat de Girona (coordinator), Universite Bourgogne Europe, Universita di Cassino",
    "category": "erasmus",
-   "country": "Multiple (EU)",
+   "country": "Europe (multi-country)",
    "levels": [
     "Masters"
    ],
@@ -2980,7 +3932,7 @@
    "name": "Euro-Asian Master in Medical Technology and Healthcare Business (EMMaH)",
    "provider": "EMMaH consortium (Erasmus Mundus Joint Master)",
    "category": "erasmus",
-   "country": "Multiple (EU)",
+   "country": "Europe (multi-country)",
    "levels": [
     "Masters"
    ],
@@ -3024,7 +3976,7 @@
    "name": "Erasmus Mundus Joint Master in Mathematical Modelling, Simulation and Data Science for Industrial and Societal Challenges (MathsDISC)",
    "provider": "MathsDISC consortium (Erasmus Mundus Joint Master)",
    "category": "erasmus",
-   "country": "Multiple (EU)",
+   "country": "Europe (multi-country)",
    "levels": [
     "Masters"
    ],
@@ -3065,7 +4017,7 @@
    "name": "Erasmus Mundus Joint Master in Advanced Microscopy with Artificial Intelligence (MICROSCOM)",
    "provider": "University College Dublin (coordinator), Universidad de Castilla-La Mancha, University of Glasgow",
    "category": "erasmus",
-   "country": "Multiple (EU)",
+   "country": "Europe (multi-country)",
    "levels": [
     "Masters"
    ],
@@ -3092,7 +4044,7 @@
     "https://microscom.eu/fees-scholarships",
     "https://microscom.eu/student-experience"
    ],
-   "verified": true,
+   "verified": false,
    "fit": "medium",
    "fit_note": "AI for microscopy images uses her ML/vision skills, but the domain is bio-imaging (adjacent).",
    "pakistan_eligible": true,
@@ -3111,7 +4063,7 @@
    "name": "CYBERUS - Erasmus Mundus Joint Master in Cybersecurity",
    "provider": "Universite Bretagne Sud (coordinator) with consortium partners",
    "category": "erasmus",
-   "country": "Multiple (EU)",
+   "country": "Europe (multi-country)",
    "levels": [
     "Masters"
    ],
@@ -3155,7 +4107,7 @@
    "name": "European Master in Dynamics of Renewables-based Power Systems (DREAM)",
    "provider": "Ecole Centrale de Nantes (coordinator) with consortium partners",
    "category": "erasmus",
-   "country": "Multiple (EU)",
+   "country": "Europe (multi-country)",
    "levels": [
     "Masters"
    ],
@@ -3198,7 +4150,7 @@
    "name": "Erasmus Mundus Joint Master in Human Diseases Models Morphological Phenotyping (MorphoPHEN)",
    "provider": "Universitat Autonoma de Barcelona (coordinator) with consortium partners",
    "category": "erasmus",
-   "country": "Multiple (EU)",
+   "country": "Europe (multi-country)",
    "levels": [
     "Masters"
    ],
@@ -3235,7 +4187,7 @@
    "name": "Erasmus Mundus Master in Biomedical Engineering (EMMBIOME)",
    "provider": "University of Kragujevac (Serbia), University of Patras (Greece), UMF Iasi (Romania)",
    "category": "erasmus",
-   "country": "Multiple (EU)",
+   "country": "Europe (multi-country)",
    "levels": [
     "Masters"
    ],
@@ -3279,11 +4231,647 @@
    "source_file": "erasmus_shortlist"
   },
   {
+   "id": "daad-study-scholarships-all-disciplines",
+   "name": "DAAD Study Scholarships - Master Studies for All Academic Disciplines",
+   "provider": "DAAD (German Academic Exchange Service)",
+   "category": "masters",
+   "country": "Germany",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "Monthly stipend, health insurance and travel allowance for the standard study period (max 24 months); DAAD does not pay tuition fees.",
+   "deadline": "2027-08-31",
+   "deadline_precision": "estimated",
+   "opens": null,
+   "deadline_note": "Funding from Oct 2027 is closed: DAAD database copies show deadlines from 31 Aug to 2 Nov 2026, and the date depends on country of origin. The portal opens around 1 June each year. The next cycle is for an Oct 2028 start, with an estimated deadline of Aug-Nov 2027. Not verified: daad.de and daad.pk blocked every fetch, and DAAD Pakistan's Master's table does not list this programme, so check whether Pakistan is eligible.",
+   "eligibility": "Graduates with an above-average Bachelor's degree (usually completed when applying), and the last degree normally no more than 6 years old. Applies to Master's programmes at German universities. Eligible origin countries vary.",
+   "documents": [
+    "DAAD application form (portal)",
+    "CV",
+    "Motivation letter",
+    "Reference letter(s)",
+    "Transcripts and degree certificate",
+    "Language certificate",
+    "List of chosen programmes"
+   ],
+   "english_test": "Programme-specific (unknown; not verified)",
+   "official_url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=50026200",
+   "source_urls": [
+    "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=50026200"
+   ],
+   "verified": false,
+   "fit": "medium",
+   "fit_note": "Fully funded and CS is allowed, but the Fall 2027 round is closed and it is unclear whether Pakistan is eligible.",
+   "pakistan_eligible": null,
+   "tags": [
+    "Germany",
+    "All disciplines",
+    "CS",
+    "Stipend"
+   ],
+   "source_file": "info_a"
+  },
+  {
+   "id": "daad-epos",
+   "name": "DAAD EPOS - Development-Related Postgraduate Courses",
+   "provider": "DAAD (German Academic Exchange Service)",
+   "category": "masters",
+   "country": "Germany",
+   "levels": [
+    "Masters",
+    "PhD"
+   ],
+   "funding": "Full",
+   "funding_details": "Monthly stipend, insurance and travel allowance for selected development-related Master's/PhD courses at German universities.",
+   "deadline": "2027-08-31",
+   "deadline_note": "Each course sets its own deadline, mostly Aug-Oct of the year before the start, so courses starting in 2027 closed in 2026. The next round is for a 2028 start, estimated around Aug-Oct 2027. I found no EPOS course centred on CS, ICT or data: the 2027/28 list covers engineering, water, urban, health and economics. The DAAD deadlines PDF could not be fetched, so this is not verified.",
+   "deadline_precision": "estimated",
+   "opens": null,
+   "eligibility": "Nationals of OECD-DAC developing countries with a relevant Bachelor's degree, usually at least 2 years of relevant professional experience, and the last degree normally no more than 6 years old. Up to 3 courses can be chosen.",
+   "documents": [
+    "DAAD application form",
+    "CV (Europass)",
+    "Motivation letter",
+    "Reference letter(s)",
+    "Transcripts and degree certificate",
+    "Proof of professional experience",
+    "Language certificate"
+   ],
+   "english_test": "Course-specific (unknown; not verified)",
+   "official_url": "https://www.daad.de/en/information-services-for-higher-education-institutions/further-information-on-daad-programmes/epos/",
+   "source_urls": [],
+   "verified": false,
+   "fit": "low",
+   "fit_note": "No CS/AI course identified, and the 2-year work-experience requirement is a likely blocker.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Germany",
+    "Development",
+    "Work experience required"
+   ],
+   "source_file": "info_a"
+  },
+  {
+   "id": "stipendium-hungaricum",
+   "name": "Stipendium Hungaricum Scholarship Programme",
+   "provider": "Tempus Public Foundation / Government of Hungary",
+   "category": "masters",
+   "country": "Hungary",
+   "levels": [
+    "Bachelor",
+    "Masters",
+    "PhD",
+    "Non-degree"
+   ],
+   "funding": "Full",
+   "funding_details": "Tuition waiver, monthly stipend of HUF 43,700 for 12 months, free dormitory or HUF 40,000/month housing contribution, and medical insurance.",
+   "deadline": "2027-01-15",
+   "deadline_precision": "exact",
+   "opens": null,
+   "deadline_note": "2027/28 call: submit by 15 Jan 2027, 14:00 CET, to Tempus Public Foundation and to the Sending Partner (HEC Pakistan, which may set an earlier internal deadline). Results by 15 Jul 2027.",
+   "eligibility": "Citizen of a Sending Partner country (Pakistan is listed). For a Master's: a Bachelor's degree or equivalent, plus meeting the host university's admission and language requirements. Nomination by the Sending Partner is required.",
+   "documents": [
+    "Online application form with photo",
+    "Motivation letter (min 1 page)",
+    "Proof of language proficiency",
+    "Bachelor's degree certificate (or expected)",
+    "Transcript of records",
+    "Passport copy",
+    "Signed Statement for Application",
+    "Medical certificate (only if awarded)"
+   ],
+   "english_test": "Minimum set by host institution (IELTS/TOEFL or proof of English-medium study)",
+   "official_url": "https://stipendiumhungaricum.hu/apply/",
+   "source_urls": [
+    "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/",
+    "https://stipendiumhungaricum.hu/apply/",
+    "https://stipendiumhungaricum.hu/partners/",
+    "https://stipendiumhungaricum.hu/wp-content/uploads/2026/12/document-for-applicants-ba-ma-otm_27.pdf",
+    "https://stipendiumhungaricum.hu/wp-content/uploads/2026/12/BA_MA_OTM_Call_for_Applications_2027_28.pdf"
+   ],
+   "verified": true,
+   "fit": "high",
+   "fit_note": "Open now for Fall 2027, Pakistan is a Sending Partner, and there are many English-taught CS/AI Master's programmes.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Hungary",
+    "CS",
+    "AI",
+    "Fully funded",
+    "Open now"
+   ],
+   "source_file": "info_a"
+  },
+  {
+   "id": "swedish-institute-sisgp",
+   "name": "SI Scholarship for Global Professionals (SISGP)",
+   "provider": "Swedish Institute",
+   "category": "masters",
+   "country": "Sweden",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "Full tuition, SEK 12,000/month living allowance and a SEK 15,000 travel grant; no insurance included.",
+   "deadline": "2027-01-15",
+   "deadline_precision": "exact",
+   "opens": "2026-10-16",
+   "deadline_note": "University Admissions closes 15 Jan 2027. The SI scholarship portal is open 8-24 Feb 2027 (closes 14:59 CET on the last day). Pakistan is NOT on the 34-country list for 2027/28.",
+   "eligibility": "Citizens of 34 listed countries only, and Pakistan is not among them. Applicants must be admitted to an eligible Master's (Governance, Public Health, Entrepreneurship/Innovation, STEM), liable to pay tuition, and show work and leadership experience.",
+   "documents": [
+    "University Admissions application",
+    "SI online application",
+    "CV (SI template)",
+    "Motivation letter",
+    "Proof of work experience",
+    "Proof of leadership experience",
+    "Reference letters (SI template)"
+   ],
+   "english_test": "Per University Admissions programme requirement",
+   "official_url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+   "source_urls": [
+    "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/"
+   ],
+   "verified": true,
+   "fit": "low",
+   "fit_note": "Pakistani citizens are not eligible for the 2027/28 call.",
+   "pakistan_eligible": false,
+   "tags": [
+    "Sweden",
+    "STEM",
+    "Not open to Pakistan"
+   ],
+   "source_file": "info_a"
+  },
+  {
+   "id": "eiffel-excellence",
+   "name": "France Excellence Eiffel Scholarship Program",
+   "provider": "French Ministry for Europe and Foreign Affairs / Campus France",
+   "category": "masters",
+   "country": "France",
+   "levels": [
+    "Masters",
+    "PhD"
+   ],
+   "funding": "Partial",
+   "funding_details": "Monthly allowance plus travel, insurance and cultural benefits; tuition is not covered (exact 2027 amounts not checked).",
+   "deadline": "2027-01-06",
+   "deadline_precision": "exact",
+   "opens": "2026-10-01",
+   "deadline_note": "6 Jan 2027 is when the French institution must submit to Campus France. Students cannot apply directly: apply to a French Master's and ask the school to nominate you well before then (internal deadlines are earlier). Results from 12 Apr 2027.",
+   "eligibility": "Non-French national, 29 or younger for a Master's (35 for a PhD), and nominated by a French higher education institution where they applied. Selection is on academic excellence, in priority fields.",
+   "documents": [
+    "Application file compiled by the French host institution",
+    "CV",
+    "Transcripts",
+    "Motivation/project statement",
+    "Recommendation letters",
+    "Language certificate"
+   ],
+   "english_test": "Per host programme",
+   "official_url": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+   "source_urls": [
+    "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence"
+   ],
+   "verified": true,
+   "fit": "medium",
+   "fit_note": "You can't apply directly: a French master's programme must admit you and nominate you to Campus France by 6 Jan 2027. Partial funding (allowance, no tuition).",
+   "pakistan_eligible": true,
+   "tags": [
+    "France",
+    "CS",
+    "AI",
+    "Institution-nominated"
+   ],
+   "source_file": "info_a"
+  },
+  {
+   "id": "master-mind-flanders",
+   "name": "Master Mind Scholarships",
+   "provider": "Flemish Ministry of Education and Training (Study in Flanders)",
+   "category": "masters",
+   "country": "Belgium",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Partial",
+   "funding_details": "Grant of EUR 5,375 or EUR 10,750 per year depending on host institution, plus EEA tuition-fee status (non-EEA fee waived); UAntwerp gives a one-time EUR 5,375.",
+   "deadline": "2027-02-01",
+   "deadline_precision": "exact",
+   "opens": null,
+   "deadline_note": "Host-specific deadlines. University of Antwerp is 1 Feb 2027 and includes the CS Master's (Networks, Data Science & AI, Software Engineering). KU Leuven is reported as 15 Jan 2027 but I did not verify it. The 2027-28 call is open.",
+   "eligibility": "Any nationality except Russia, previous degree not from a Flemish institution, and not already enrolled in Flanders. Strong academic record, plus the host programme's academic and language requirements.",
+   "documents": [
+    "Master's programme application",
+    "Scholarship application per host",
+    "CV",
+    "Transcripts",
+    "Motivation letter",
+    "Recommendation letters",
+    "English test"
+   ],
+   "english_test": "Per host programme (not verified)",
+   "official_url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+   "source_urls": [
+    "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+    "https://www.studyinflanders.be/scholarships/master-mind-scholarships/how-to-apply",
+    "https://www.uantwerpen.be/en/study/scholarships/master-mind/"
+   ],
+   "verified": false,
+   "fit": "medium",
+   "fit_note": "CS/AI Master's are eligible at UAntwerp and KU Leuven, but funding is partial.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Belgium",
+    "CS",
+    "AI",
+    "Data Science"
+   ],
+   "source_file": "info_a"
+  },
+  {
+   "id": "vlir-uos-icp-connect",
+   "name": "VLIR-UOS ICP Connect Scholarships",
+   "provider": "VLIR-UOS",
+   "category": "masters",
+   "country": "Belgium",
+   "levels": [
+    "Masters",
+    "Bachelor"
+   ],
+   "funding": "Full",
+   "funding_details": "Tuition, travel, insurance and living expenses (board and lodging) for the full programme duration.",
+   "deadline": null,
+   "deadline_precision": "rolling",
+   "opens": null,
+   "deadline_note": "The 2027-28 call is open with programme-specific deadlines. Pakistan is not on the 25-country eligibility list, and the Master of Statistics and Data Science is not offered for 2027-28.",
+   "eligibility": "Nationals and residents of 25 listed countries in Africa, Latin America and SE Asia (Pakistan not included). Age 35 or under for an initial Master's, and no previous Belgian government scholarship.",
+   "documents": [
+    "Programme application",
+    "Scholarship application via host institution",
+    "CV",
+    "Transcripts",
+    "Motivation letter",
+    "Recommendation letters"
+   ],
+   "english_test": "Per programme",
+   "official_url": "https://www.vliruos.be/get-funded/study-scholarships",
+   "source_urls": [
+    "https://www.vliruos.be/get-funded/study-scholarships",
+    "https://www.vliruos.be/country-list-icp-scholarships"
+   ],
+   "verified": false,
+   "fit": "low",
+   "fit_note": "Pakistan is not an eligible country, and no CS Master's is offered for 2027-28.",
+   "pakistan_eligible": false,
+   "tags": [
+    "Belgium",
+    "Development",
+    "Not open to Pakistan"
+   ],
+   "source_file": "info_a"
+  },
+  {
+   "id": "swiss-government-excellence-eskas",
+   "name": "Swiss Government Excellence Scholarships (Research Fellowship / PhD) - Pakistan",
+   "provider": "Federal Commission for Scholarships for Foreign Students (FCS/ESKAS), SERI",
+   "category": "research",
+   "country": "Switzerland",
+   "levels": [
+    "PhD",
+    "Research"
+   ],
+   "funding": "Full",
+   "funding_details": "CHF 2,450/month stipend plus insurance and related allowances; tuition depends on host.",
+   "deadline": "2027-10-31",
+   "deadline_precision": "estimated",
+   "opens": null,
+   "deadline_note": "The 2027-28 Pakistan call (20 Aug - 31 Oct 2026, 23:59 Swiss time) is closed. The next cycle (2028-29) is expected to run about Aug - 31 Oct 2027, via the Swiss Embassy in Islamabad and HEC.",
+   "eligibility": "Early-career researchers who already hold a Master's degree, age 35 or under. Pakistan is offered Research Fellowship and PhD tracks and needs a Swiss host supervisor. No taught-Master's option.",
+   "documents": [
+    "Online application",
+    "Research proposal",
+    "CV",
+    "Letter of acceptance from Swiss supervisor",
+    "Recommendation letters",
+    "Degree certificates and transcripts",
+    "Passport"
+   ],
+   "english_test": "Per host institution",
+   "official_url": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships",
+   "source_urls": [
+    "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships",
+    "https://www.sbfi.admin.ch/dam/de/sd-web/yBYiu8PC4jzg/2026-10-26_A_Z_List_of_countries_and_territories_complete.pdf"
+   ],
+   "verified": true,
+   "fit": "low",
+   "fit_note": "Research/PhD only and requires a completed Master's, so it does not fit a Fall 2027 Master's start.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Switzerland",
+    "PhD",
+    "Research"
+   ],
+   "source_file": "info_a"
+  },
+  {
+   "id": "eth-zurich-esop",
+   "name": "ETH Zurich Excellence Scholarship & Opportunity Programme (ESOP)",
+   "provider": "ETH Zurich",
+   "category": "masters",
+   "country": "Switzerland",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "CHF 13,500 per semester from HS27 plus tuition-fee waiver for the regular Master's duration (3-4 semesters).",
+   "deadline": "2027-11-30",
+   "deadline_precision": "estimated",
+   "opens": "2027-11-01",
+   "deadline_note": "Closed for 2027: the ESOP window for an HS27 start was 1-30 Nov 2026, 23:59 CET. The next cycle (HS28) is expected 1-30 Nov 2027. ESOP requires applying in the first Master's window.",
+   "eligibility": "Excellent Bachelor's result (top 10% / grade A, self-assessed). Must not already be enrolled in or hold a Master's. Apply to an ETH Master's in the first window. A phone/video interview is possible in February.",
+   "documents": [
+    "ETH Master's application (eApply)",
+    "Master's thesis pre-proposal",
+    "CV",
+    "Transcripts",
+    "2 reference letters (full professors)",
+    "Motivation letter",
+    "English proof"
+   ],
+   "english_test": "Per ETH Master's programme (not checked)",
+   "official_url": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+   "source_urls": [
+    "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html"
+   ],
+   "verified": true,
+   "fit": "medium",
+   "fit_note": "Excellent CS/AI match for her top-1% profile, but the Fall 2027 window is closed.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Switzerland",
+    "CS",
+    "AI",
+    "Data Science",
+    "Closed for 2027"
+   ],
+   "source_file": "info_a"
+  },
+  {
+   "id": "epfl-master-excellence-fellowship",
+   "name": "EPFL Master Excellence Fellowships",
+   "provider": "EPFL",
+   "category": "masters",
+   "country": "Switzerland",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Partial",
+   "funding_details": "CHF 10,000 per semester plus guaranteed housing; renewable for year 2 with at least 50 ECTS and a 5.0/6 average.",
+   "deadline": "2027-12-15",
+   "deadline_precision": "estimated",
+   "opens": null,
+   "deadline_note": "Closed for 2027: external applicants had to apply by 15 Dec 2026 (first Master's window, IS-Academia). EPFL's own students have until 31 Jan. The next cycle is expected around 15 Dec 2027.",
+   "eligibility": "Applicants to an EPFL Master's who tick the fellowship box in the first window. Selection is on academic excellence plus research, entrepreneurship or societal achievements.",
+   "documents": [
+    "EPFL Master's application",
+    "Fellowship application file",
+    "CV",
+    "Transcripts",
+    "Reference letters",
+    "Motivation statement"
+   ],
+   "english_test": "Per EPFL Master's programme (not checked)",
+   "official_url": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+   "source_urls": [
+    "https://www.epfl.ch/education/master/master-excellence-fellowships/"
+   ],
+   "verified": true,
+   "fit": "medium",
+   "fit_note": "Strong CS/AI programmes, but the 2027 deadline passed on 15 Dec 2026 and funding is partial.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Switzerland",
+    "CS",
+    "AI",
+    "Closed for 2027"
+   ],
+   "source_file": "info_a"
+  },
+  {
+   "id": "government-of-ireland-ies",
+   "name": "Government of Ireland International Education Scholarships (GOI-IES)",
+   "provider": "Higher Education Authority (HEA), Ireland",
+   "category": "masters",
+   "country": "Ireland",
+   "levels": [
+    "Masters",
+    "PhD"
+   ],
+   "funding": "Partial",
+   "funding_details": "EUR 10,000 stipend for one year plus a full tuition-fee waiver from the host institution for the scholarship year.",
+   "deadline": "2027-03-12",
+   "deadline_precision": "estimated",
+   "opens": null,
+   "deadline_note": "The HEA says the 2027 call will be published 'in due course'. The 2026 call closed 12 Mar 2026, 17:00 Irish time, so the estimate follows that pattern. Not verified for 2027.",
+   "eligibility": "Domiciled outside the EU/EEA, Switzerland and the UK. Must hold an offer as an international fee-paying student on a full-time Level 9/10 programme at an eligible Irish institution.",
+   "documents": [
+    "Offer letter from Irish HEI",
+    "Personal statement",
+    "2 references (500-700 words, uploaded via portal)",
+    "Transcripts",
+    "CV"
+   ],
+   "english_test": "Per host institution",
+   "official_url": "https://hea.ie/policy/internationalisation/goi-ies/",
+   "source_urls": [
+    "https://hea.ie/policy/internationalisation/goi-ies/",
+    "https://hea.ie/assets/uploads/2026/01/2026-GOI-IES-Call-Document.pdf"
+   ],
+   "verified": false,
+   "fit": "medium",
+   "fit_note": "CS/AI Master's qualify and Pakistan is eligible, but it covers only one year at EUR 10k.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Ireland",
+    "CS",
+    "AI",
+    "Partial"
+   ],
+   "source_file": "info_a"
+  },
+  {
+   "id": "nl-scholarship",
+   "name": "NL Scholarship (formerly Holland Scholarship)",
+   "provider": "Dutch Ministry of Education, Culture and Science + participating institutions",
+   "category": "masters",
+   "country": "Netherlands",
+   "levels": [
+    "Bachelor",
+    "Masters"
+   ],
+   "funding": "Partial",
+   "funding_details": "EUR 5,000 one-off in the first year; not a full-tuition scholarship.",
+   "deadline": "2027-04-01",
+   "deadline_precision": "rolling",
+   "opens": "2026-10-15",
+   "deadline_note": "Each institution sets its own deadline. The 2027-28 round is open. Example: University of Twente closes 1 Apr 2027, 16:00 CET (verified). Others include TU Eindhoven, Groningen, Utrecht and VU, so check each.",
+   "eligibility": "Non-EEA national with no previous Dutch degree, admitted (or provisionally admitted) to a participating full-time programme. At UT this means CGPA 7.5/10, roughly the top 5-10% of the class.",
+   "documents": [
+    "Admission to Master's programme",
+    "NL Scholarship application form",
+    "Motivation letter",
+    "CV",
+    "Transcripts",
+    "English test"
+   ],
+   "english_test": "Per programme admission requirement",
+   "official_url": "https://www.studyinnl.org/finances/nl-scholarship",
+   "source_urls": [
+    "https://www.studyinnl.org/finances/nl-scholarship",
+    "https://www.utwente.nl/en/education/scholarship-finder/nl-scholarship-university-of-twente/"
+   ],
+   "verified": true,
+   "fit": "medium",
+   "fit_note": "She is eligible and CS programmes participate, but EUR 5,000 is far from full funding.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Netherlands",
+    "CS",
+    "Partial"
+   ],
+   "source_file": "info_a"
+  },
+  {
+   "id": "chevening",
+   "name": "Chevening Scholarships",
+   "provider": "UK Foreign, Commonwealth & Development Office",
+   "category": "masters",
+   "country": "United Kingdom",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "Tuition, monthly living allowance, return airfare, visa costs and other allowances for a one-year UK taught Master's.",
+   "deadline": "2027-10-06",
+   "deadline_precision": "estimated",
+   "opens": null,
+   "deadline_note": "The 2027/28 round closed 6 Oct 2026, 11:00 UTC (confirmed on GOV.UK and chevening.org pages via search; chevening.org timed out on direct fetch). The next round (2028/29) is expected Aug - early Oct 2027, so it cannot fund a Fall 2027 start.",
+   "eligibility": "Citizen of a Chevening-eligible country (Pakistan is one) who returns home for 2 years after the award. Needs an undergraduate degree, about 2,800 hours of work experience, and 3 UK course applications with an unconditional offer by July.",
+   "documents": [
+    "Online application with essays",
+    "2 references",
+    "Transcripts and degree certificate",
+    "Passport",
+    "Unconditional UK university offer"
+   ],
+   "english_test": "Meet the UK university's requirement",
+   "official_url": "https://www.chevening.org/scholarships/",
+   "source_urls": [
+    "https://www.gov.uk/government/news/applications-for-20272028-chevening-turkiye-awards-are-now-open",
+    "https://www.chevening.org/scholarship/british-virgin-islands/",
+    "https://www.chevening.org/scholarships/application-timeline/"
+   ],
+   "verified": true,
+   "fit": "medium",
+   "fit_note": "Fully funded and CS/AI is allowed, but the Fall 2027 round is closed and the work-experience minimum is a catch.",
+   "pakistan_eligible": true,
+   "tags": [
+    "UK",
+    "CS",
+    "AI",
+    "Leadership",
+    "Closed for 2027"
+   ],
+   "source_file": "info_a"
+  },
+  {
+   "id": "commonwealth-masters-scholarship",
+   "name": "Commonwealth Master's Scholarships",
+   "provider": "Commonwealth Scholarship Commission in the UK (CSC)",
+   "category": "masters",
+   "country": "United Kingdom",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "Approved tuition, return airfare, monthly living allowance and other allowances for a full-time UK taught Master's.",
+   "deadline": "2027-10-20",
+   "deadline_precision": "estimated",
+   "opens": null,
+   "deadline_note": "The 2027/28 round closed 20 Oct 2026, 16:00 BST. The next round (2028/29) is expected around mid-Oct 2027. Applicants must also apply through a nominator (HEC Pakistan), which sets an earlier deadline.",
+   "eligibility": "Citizen and permanent resident of an eligible Commonwealth country (Pakistan listed), with at least a 2:1 first degree by Sept of the start year. Must be unable to afford UK study and be nominated by a national agency or NGO, with study under the CSC development themes.",
+   "documents": [
+    "CSC Central application",
+    "Passport/national ID",
+    "Full transcripts",
+    "2 references",
+    "Development impact statement",
+    "Nominator application"
+   ],
+   "english_test": "Per UK university requirement",
+   "official_url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+   "source_urls": [
+    "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/"
+   ],
+   "verified": true,
+   "fit": "medium",
+   "fit_note": "She is eligible and it is fully funded, but the Fall 2027 round is closed and courses must fit the development themes.",
+   "pakistan_eligible": true,
+   "tags": [
+    "UK",
+    "Development",
+    "Closed for 2027"
+   ],
+   "source_file": "info_a"
+  },
+  {
+   "id": "commonwealth-shared-scholarship",
+   "name": "Commonwealth Shared Scholarships",
+   "provider": "Commonwealth Scholarship Commission in the UK (CSC) + UK universities",
+   "category": "masters",
+   "country": "United Kingdom",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "Jointly funded by CSC and the university: tuition, return airfare, monthly living allowance and other allowances for selected one-year Master's courses.",
+   "deadline": "2027-12-10",
+   "deadline_precision": "estimated",
+   "opens": null,
+   "deadline_note": "The 2027/28 round closed 10 Dec 2026, 16:00 GMT. Universities nominate in March 2027. The next round (2028/29) is expected around early Dec 2027 and is limited to approved courses.",
+   "eligibility": "Citizen and permanent resident of an eligible Commonwealth country (Pakistan listed). Must apply to an approved Master's course at a participating UK university and be unable to afford UK study.",
+   "documents": [
+    "CSC Central application",
+    "Passport/national ID",
+    "Full transcripts",
+    "2 references",
+    "Personal statement / study plan",
+    "University course application"
+   ],
+   "english_test": "Per UK university requirement",
+   "official_url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
+   "source_urls": [
+    "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/"
+   ],
+   "verified": true,
+   "fit": "medium",
+   "fit_note": "She is eligible, but the Fall 2027 round is closed and only some approved courses relate to CS.",
+   "pakistan_eligible": true,
+   "tags": [
+    "UK",
+    "Development",
+    "Closed for 2027"
+   ],
+   "source_file": "info_a"
+  },
+  {
    "id": "rhodes-pakistan",
    "name": "Rhodes Scholarship (Pakistan constituency)",
    "provider": "Rhodes Trust",
    "category": "masters",
-   "country": "United Kingdom (University of Oxford)",
+   "country": "United Kingdom",
    "levels": [
     "Masters",
     "PhD"
@@ -3330,7 +4918,7 @@
    "name": "Clarendon Scholarships",
    "provider": "University of Oxford (Clarendon Fund)",
    "category": "masters",
-   "country": "United Kingdom (University of Oxford)",
+   "country": "United Kingdom",
    "levels": [
     "Masters",
     "PhD"
@@ -3357,7 +4945,7 @@
     "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/applicants",
     "https://www.ox.ac.uk/admissions/graduate/courses/msc-advanced-computer-science"
    ],
-   "verified": true,
+   "verified": false,
    "fit": "high",
    "fit_note": "Automatic consideration for Oxford MSc Advanced Computer Science with a still-open 6 Jan 2027 deadline and no nationality restriction.",
    "pakistan_eligible": true,
@@ -3375,7 +4963,7 @@
    "name": "Weidenfeld-Hoffmann Scholarships and Leadership Programme",
    "provider": "University of Oxford / Weidenfeld-Hoffmann Trust",
    "category": "masters",
-   "country": "United Kingdom (University of Oxford)",
+   "country": "United Kingdom",
    "levels": [
     "Masters"
    ],
@@ -3401,7 +4989,7 @@
     "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/weidenfeld-hoffmann-scholarships-and-leadership-programme",
     "https://www.ox.ac.uk/admissions/graduate/courses/msc-advanced-computer-science"
    ],
-   "verified": true,
+   "verified": false,
    "fit": "high",
    "fit_note": "Pakistan is eligible and MSc Advanced Computer Science is on the eligible-course list; confirm the 2027-28 list before applying.",
    "pakistan_eligible": true,
@@ -3412,14 +5000,15 @@
     "Developing countries",
     "Fully funded"
    ],
-   "source_file": "info_b"
+   "source_file": "info_b",
+   "same_application_as": "clarendon-oxford"
   },
   {
    "id": "gates-cambridge",
    "name": "Gates Cambridge Scholarship",
    "provider": "Gates Cambridge Trust / University of Cambridge",
    "category": "masters",
-   "country": "United Kingdom (University of Cambridge)",
+   "country": "United Kingdom",
    "levels": [
     "Masters",
     "PhD"
@@ -3466,7 +5055,7 @@
    "name": "Reach Oxford Scholarship",
    "provider": "University of Oxford",
    "category": "other",
-   "country": "United Kingdom (University of Oxford)",
+   "country": "United Kingdom",
    "levels": [
     "Bachelor"
    ],
@@ -3527,7 +5116,7 @@
     "https://study-uk.britishcouncil.org/scholarships-funding/great-scholarships/pakistan",
     "https://study-uk.britishcouncil.org/scholarships-funding/great-scholarships/sheffield-hallam-university"
    ],
-   "verified": true,
+   "verified": false,
    "fit": "medium",
    "fit_note": "Pakistan participates and CS master's are possible, but it is only GBP 10,000 partial funding.",
    "pakistan_eligible": true,
@@ -3587,7 +5176,7 @@
    "name": "Knight-Hennessy Scholars",
    "provider": "Stanford University",
    "category": "masters",
-   "country": "United States (Stanford University)",
+   "country": "United States",
    "levels": [
     "Masters",
     "PhD"
@@ -3635,7 +5224,7 @@
    "name": "Yale Graduate Financial Aid (MS Computer Science)",
    "provider": "Yale University (Graduate School of Arts and Sciences)",
    "category": "other",
-   "country": "United States (Yale University)",
+   "country": "United States",
    "levels": [
     "Masters",
     "PhD"
@@ -3678,7 +5267,7 @@
    "name": "Harvard Graduate Funding (SEAS / Griffin GSAS master's)",
    "provider": "Harvard University (Griffin GSAS / SEAS)",
    "category": "other",
-   "country": "United States (Harvard University)",
+   "country": "United States",
    "levels": [
     "Masters",
     "PhD"
@@ -3723,7 +5312,7 @@
    "name": "AAUW International Fellowship",
    "provider": "American Association of University Women (AAUW)",
    "category": "other",
-   "country": "United States (limited awards elsewhere)",
+   "country": "United States",
    "levels": [
     "Masters",
     "PhD"
@@ -3807,7 +5396,7 @@
    "name": "Joint Japan/World Bank Graduate Scholarship Program (JJ/WBGSP)",
    "provider": "World Bank / Government of Japan",
    "category": "masters",
-   "country": "Multiple (US, Europe, Africa, Oceania, Japan)",
+   "country": "Multiple countries",
    "levels": [
     "Masters"
    ],
@@ -3891,7 +5480,7 @@
    "name": "McCall MacBain Scholarships",
    "provider": "McCall MacBain Foundation / McGill University",
    "category": "masters",
-   "country": "Canada (McGill University)",
+   "country": "Canada",
    "levels": [
     "Masters"
    ],
@@ -4455,7 +6044,7 @@
    "name": "IsDB Scholarship Programmes 2027-2028",
    "provider": "Islamic Development Bank",
    "category": "masters",
-   "country": "Varies (IsDB member and approved countries)",
+   "country": "Multiple countries",
    "levels": [
     "Masters",
     "PhD"
@@ -4497,7 +6086,7 @@
    "name": "28DIGITAL (formerly EIT Digital) Master School Scholarship",
    "provider": "28DIGITAL Master School (formerly EIT Digital)",
    "category": "masters",
-   "country": "Multiple (EU)",
+   "country": "Multiple countries",
    "levels": [
     "Masters"
    ],
@@ -4543,7 +6132,7 @@
    "name": "amberscholar Scholarship Programme (amber Dream Fund)",
    "provider": "Amber (amberstudent.com)",
    "category": "other",
-   "country": "UK, USA, Ireland, Australia, Canada or Germany",
+   "country": "Multiple countries",
    "levels": [
     "Bachelor",
     "Masters",

@@ -21,14 +21,20 @@ def build(items, url, today=None):
     today = today or date.today()
     if items:
         first = items[0]
-        subject = f"Next deadline: {first['name'][:60]} ({when(days_left(first, today))}) + {len(items) - 1} more"
+        name = first["name"] if len(first["name"]) <= 60 else first["name"][:60].rsplit(" ", 1)[0] + "…"
+        more = f" + {len(items) - 1} more" if len(items) > 1 else ""
+        subject = f"Next deadline: {name} ({when(days_left(first, today))}){more}"
     else:
         subject = "No upcoming scholarship deadlines"
     lines, rows = [], []
     for s in items:
         d = days_left(s, today)
         due = date.fromisoformat(s["deadline"]).strftime("%a %d %b %Y")
-        approx = " (month only)" if s.get("deadline_precision") == "month" else ""
+        approx = {"month": " (month only)", "estimated": " (estimated from last year)"}.get(s.get("deadline_precision"), "")
+        if s.get("deadline_precision") == "estimated":
+            due = "~" + due
+        if not s.get("verified"):
+            approx += " [unconfirmed]"
         lines.append(f"- {s['name']}: {due}{approx}, {when(d)}\n  {s['official_url']}")
         color = "#b4432b" if d <= 7 else "#a66b00" if d <= 30 else "#2f5d50"
         rows.append(
@@ -47,7 +53,8 @@ def build(items, url, today=None):
             '<p style="font-size:15px">Good morning. Here is what to work on next:</p>'
             f'<table style="width:100%;border-collapse:collapse;font-family:Arial,sans-serif">{"".join(rows)}</table>'
             f'<p style="font-family:Arial,sans-serif;font-size:13px;margin-top:20px">{link}'
-            'Dates were checked on official sites; confirm there before you submit.</p></div>')
+            'Dates come from official sites; ones marked [unconfirmed] or ~ could not be confirmed there yet. '
+            'Always check the official page before you submit.</p></div>')
     return subject, text, html
 
 

@@ -41,7 +41,7 @@ def check(s, src):
 
 
 def main():
-    out, seen_ids, seen_names = [], set(), set()
+    out, index = [], {}  # id or normalised name -> position in out
     for f in sorted(RAW.glob("*.json")):
         rows = json.loads(f.read_text(encoding="utf-8"))
         kept = 0
@@ -51,16 +51,35 @@ def main():
             s.setdefault("source_urls", [])
             if not check(s, f.name):
                 continue
-            key = norm(s["name"])
-            if s["id"] in seen_ids or key in seen_names:
-                print(f"  ~ duplicate dropped: {f.name}:{s['id']}")
-                continue
-            seen_ids.add(s["id"])
-            seen_names.add(key)
             s["source_file"] = f.stem
+            # one clean value per country for the filter; "UK (University of Oxford)" -> "United Kingdom"
+            c = s.get("country") or "Unknown"
+            s["country"] = ("Europe (multi-country)" if s["category"] == "erasmus"
+                            else "Multiple countries" if c.startswith(("Multiple", "Varies", "UK, USA"))
+                            else c.split(" (")[0].strip())
+            pos = index.get(s["id"], index.get(norm(s["name"])))
+            if pos is not None:
+                # two agents covered the same programme: keep the verified copy
+                if s.get("verified") and not out[pos].get("verified"):
+                    out[pos] = s
+                print(f"  ~ duplicate merged: {f.name}:{s['id']} (kept {out[pos]['source_file']})")
+                continue
+            index[s["id"]] = index[norm(s["name"])] = len(out)
             out.append(s)
             kept += 1
         print(f"{f.name}: {kept}/{len(rows)} kept")
+    overrides = json.loads((ROOT / "data" / "overrides.json").read_text(encoding="utf-8"))
+    by_id = {s["id"]: s for s in out}
+    for sid, fields in overrides.items():
+        if sid.startswith("_"):
+            continue
+        if sid not in by_id:
+            print(f"  ! override for unknown id {sid}")
+            continue
+        fields = {k: v for k, v in fields.items() if k != "_why"}
+        if "deadline_note_prefix" in fields:
+            by_id[sid]["deadline_note"] = fields.pop("deadline_note_prefix") + by_id[sid].get("deadline_note", "")
+        by_id[sid].update(fields)
     doc = {"generated": date.today().isoformat(), "count": len(out), "scholarships": out}
     text = json.dumps(doc, ensure_ascii=False, indent=1)
     (ROOT / "data" / "scholarships.json").write_text(text, encoding="utf-8")

@@ -1,0 +1,605 @@
+[
+  {
+    "id": "emjm-sustagri",
+    "name": "SUSTAGRI - Erasmus Mundus Joint Master in Cutting-Edge Technologies for Sustainable Agriculture",
+    "provider": "SUSTAGRI consortium (coordinated by Public University of Navarre, UPNA)",
+    "category": "erasmus",
+    "country": "Multiple (EU)",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Full",
+    "funding_details": "EMJM scholarship: EUR 1,400/month for 24 months plus all participation costs (tuition, insurance). Previous cycle: 20 scholarships (17 for third-country students); 2027-2029 numbers not yet stated. Fee waivers and EUR 1,500 SUSTAGRI grants also exist.",
+    "deadline": "2027-01-07",
+    "deadline_precision": "exact",
+    "opens": "2026-11-23",
+    "deadline_note": "Single application period for 2027-2029 cohort, 23 Nov 2026 - 7 Jan 2027 23:59 CET, for EM scholarship, fee-waiver and self-funded candidates alike.",
+    "eligibility": "Bachelor's in Agricultural, Computing and Telecommunication, Environmental or Civil Engineering 'or any other similar degrees'; CS not named explicitly, so likely eligible under computing but should be confirmed. English B2 required before registration. No previous EM scholarship.",
+    "documents": [
+      "SUSTAGRI student questionnaire",
+      "Passport/ID",
+      "Bachelor's degree",
+      "Transcript with CGPA",
+      "English proficiency certificate",
+      "Europass CV in English"
+    ],
+    "english_test": "IELTS Academic 6.0 (min 5.5 each) / TOEFL iBT 79 / PTE 55 / Cambridge B2 First 169; waiver for UKBA-list countries",
+    "official_url": "https://sustagri-em.eu/sites/sustagri-em/application-and-selection/how-to-apply.html",
+    "source_urls": [
+      "https://sustagri-em.eu/",
+      "https://sustagri-em.eu/sites/sustagri-em/application-and-selection/calendar.html",
+      "https://sustagri-em.eu/sites/sustagri-em/application-and-selection/how-to-apply.html",
+      "https://sustagri-em.eu/sites/sustagri-em/scholarships-fees/scholarships.html"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "Ag-tech with computing focus matches her ML-for-agriculture internship; CS falls under 'computing/similar degrees' but is not named, and the 7 Jan 2027 deadline is very close.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Agriculture",
+      "AgriTech",
+      "Precision Agriculture",
+      "Sensors",
+      "AI"
+    ]
+  },
+  {
+    "id": "emjm-grenfin",
+    "name": "Erasmus Mundus Joint Master in Greening Energy Market and Finance (GrEnFIn)",
+    "provider": "University of Bologna (coordinator) with LMU Munich and Paris-Dauphine University",
+    "category": "erasmus",
+    "country": "Multiple (EU)",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Full",
+    "funding_details": "EMJM scholarships of EUR 1,400 gross per month for top-ranked candidates, plus coverage of participation costs per EM rules; nationality caps apply. Numbers for 2027 not stated in the notice.",
+    "deadline": "2027-01-07",
+    "deadline_precision": "exact",
+    "opens": "2026-10-14",
+    "deadline_note": "Admission notice A.Y. 2027/2028: applications 14 Oct 2026 - 7 Jan 2027, 11:00 CET (single call; EM scholarships allocated from the same ranking). Results 26 Feb 2027.",
+    "eligibility": "Bachelor's in Mathematics, Physics, Economics, Statistical Sciences, Information Technology or Engineering (Italian class L-31 Computer Science explicitly listed). Merit scoring of grades/CV; minimum 60 points to be eligible. English CEFR B2.",
+    "documents": [
+      "Passport",
+      "ISCED classification template (Excel)",
+      "Degree certificate and transcript (in English)",
+      "English B2 certificate",
+      "Europass CV",
+      "Erasmus Mundus Joint Master declarations",
+      "Optional: GRE/GMAT"
+    ],
+    "english_test": "CEFR B2 certificate (online tests accepted; valid 3 years); native-English-country degrees exempt",
+    "official_url": "https://site.unibo.it/grenfin-emjm",
+    "source_urls": [
+      "https://site.unibo.it/grenfin-emjm",
+      "https://site.unibo.it/grenfin-emjm/en/notice_for_admission-grenfin-emjm-25-26_en-last-signed.pdf/@@download/file/AvvisoLM-GrEnFIn-EMJM-27-28_EN-2-PROT.pdf"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "CS/IT degrees explicitly eligible for this quantitative energy-finance (fintech-adjacent) programme, but the field is finance rather than AI.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Fintech",
+      "Energy",
+      "Sustainability",
+      "Quantitative Finance"
+    ]
+  },
+  {
+    "id": "emjm-europubhealth-plus",
+    "name": "Europubhealth+ - Erasmus Mundus Joint Master in Public Health",
+    "provider": "EHESP (coordinator) consortium",
+    "category": "erasmus",
+    "country": "Multiple (EU)",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Full",
+    "funding_details": "EM scholarship covers full participation fees, health/accident insurance and up to EUR 1,400/month; limited number per cohort, awarded only in the January round.",
+    "deadline": "2027-01-08",
+    "deadline_precision": "exact",
+    "opens": null,
+    "deadline_note": "EM scholarship deadline 8 Jan 2027, 13:00 CET (results mid-March); self-funded deadline 24 Mar 2027 (results mid-May). Opening date not stated.",
+    "eligibility": "Bachelor (180 ECTS) in any academic discipline; some core subjects require sufficient numeracy. Work experience not mentioned. Public Health Data Science specialisation available.",
+    "documents": [
+      "Passport",
+      "CV (Europass)",
+      "Motivation letter (600 words)",
+      "Certified degree copies and transcripts",
+      "English test per pathway",
+      "Proof of residence (within 12 months)"
+    ],
+    "english_test": "IELTS 6.0-6.5 depending on pathway (6.5, min 6.0 each for Dublin/Sheffield; 6.0, min 5.5 for Liege/Granada)",
+    "official_url": "https://www.europubhealth.org/",
+    "source_urls": [
+      "https://www.europubhealth.org/admission-requirements/",
+      "https://www.europubhealth.org/application-procedure/",
+      "https://www.europubhealth.org/funding-opportunities/"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "Open to any discipline with a data science specialisation; public health is adjacent to her applied-AI-for-health interest.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Public Health",
+      "Health Data Science",
+      "Epidemiology"
+    ]
+  },
+  {
+    "id": "emjm-replay-games",
+    "name": "RE_PLAY - European Joint Masters in Games (Erasmus Mundus)",
+    "provider": "Lusofona University (coordinator), LUCA School of Arts, Aalto University",
+    "category": "erasmus",
+    "country": "Multiple (EU)",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Full",
+    "funding_details": "Candidates are eligible for an Erasmus Mundus scholarship awarded on excellence (standard EMJM: participation costs plus EUR 1,400/month); joint participation fee for non-holders.",
+    "deadline": "2027-01-08",
+    "deadline_precision": "exact",
+    "opens": "2026-10-07",
+    "deadline_note": "Aalto official study-options page (updated 13 Oct 2026): application period 7 Oct 2026 - 8 Jan 2027. Programme site replaymasters.eu refused connections, so separate scholarship/self-funded rounds not confirmed.",
+    "eligibility": "'Relevant Bachelor's degree' (Aalto page). Whether CS counts could not be confirmed because the consortium admissions page was unreachable; game development is CS-adjacent, but the degree is an MA in art and design.",
+    "documents": [
+      "Unknown - consortium admissions page unreachable; likely CV, transcripts, portfolio, motivation"
+    ],
+    "english_test": "Unknown (programme taught in English)",
+    "official_url": "https://www.replaymasters.eu/",
+    "source_urls": [
+      "https://aalto.fi/en/study-options/replay-the-european-game-design-masters-erasmus-mundus-master-of-arts-art-and-design"
+    ],
+    "verified": true,
+    "fit": "low",
+    "fit_note": "Game design MA; CS eligibility and portfolio requirements unconfirmed.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Games",
+      "Game Design",
+      "HCI"
+    ]
+  },
+  {
+    "id": "emjm-ssi2",
+    "name": "SSI2 - Erasmus Mundus Joint Master in Semiconductor Chips Integration and Innovation",
+    "provider": "University of South-Eastern Norway (USN) and consortium",
+    "category": "erasmus",
+    "country": "Multiple (EU)",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Full",
+    "funding_details": "EM scholarship 1,400 EUR/month for 2 years, no tuition for holders. Self-funded non-EU fee 4,000 EUR/year. Max 30 places per year.",
+    "deadline": "2027-01-10",
+    "deadline_precision": "exact",
+    "opens": null,
+    "deadline_note": "Official site says 'now accepting applications' with deadline 10 January for EM scholarship and non-EU/EEA self-funded applicants; 15 April for EU/EEA self-funded. Year not printed (assumed Jan 2027 for autumn 2027 intake). Competence test and online interview early Feb. Marked unverified because the official page omits the year.",
+    "eligibility": "Bachelor (180 ECTS) in electrical engineering, electronics, computer engineering, physics, materials science, mechanical or biomedical engineering, or closely related; grades ~ECTS B or above; must show basic electronics courses. CS not named; eligible only if electronics coursework can be shown.",
+    "documents": [
+      "Certified degree and transcript with translation",
+      "English proof",
+      "CV",
+      "2 reference letters (academic preferred)",
+      "Passport photo page",
+      "Description of electronics courses",
+      "Declaration of no other EU scholarship / no previous EM scholarship"
+    ],
+    "english_test": "IELTS 6.5 (min 6.0 each) / TOEFL iBT 92 (min 22 each) / CEFR C1; waiver only for degrees from listed English-speaking or Nordic countries",
+    "official_url": "https://ssi-master.eu/",
+    "source_urls": [
+      "https://ssi-master.eu/",
+      "https://ssi-master.eu/admission/",
+      "https://ssi-master.eu/fees-and-scholarships/"
+    ],
+    "verified": false,
+    "fit": "medium",
+    "fit_note": "Chip design is adjacent to computing and computer engineering is accepted, but CS grads must document electronics coursework.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Semiconductors",
+      "Chip Design",
+      "Electronics",
+      "Erasmus Mundus"
+    ]
+  },
+  {
+    "id": "emjm-gem",
+    "name": "GEM - Erasmus Mundus Joint Master in Geo-Information Science and Earth Observation for Environmental Modelling and Management",
+    "provider": "GEM consortium (coordinated by University of Twente ITC)",
+    "category": "erasmus",
+    "country": "Multiple (EU)",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Full",
+    "funding_details": "EMJM scholarship: full tuition waiver (non-EU fee EUR 19,800), insurance, and EUR 1,400/month for up to 24 months. About 17-18 scholarships for the 2027-2029 intake across four tracks.",
+    "deadline": "2027-01-15",
+    "deadline_precision": "exact",
+    "opens": "2026-10-01",
+    "deadline_note": "Single deadline 15 Jan 2027 23:59 CET for all applicants; complete applications are automatically considered for EMJM scholarship. Top applicants interviewed Feb-Mar 2027; results by 31 Mar 2027. No self-funded later round stated.",
+    "eligibility": "Bachelor's (First or Upper Second Class or equivalent) in a relevant discipline; the official list explicitly includes Computer Science and Data Science. Final-year students may apply (degree due by 31 Jul 2027). EMJM rules: no previous EMJM scholarship, study countries must differ from residence country.",
+    "documents": [
+      "Bachelor's degree certificate or university statement of expected graduation",
+      "Official transcript",
+      "Certified English translations if applicable",
+      "English test result",
+      "Passport copy",
+      "CV on official GEM template (max 2 pages)",
+      "Statement on how studies will be funded"
+    ],
+    "english_test": "IELTS Academic 6.5 (min 6.0 each) / TOEFL iBT 100 (25 each, old scale) or 5 (new scale); no IELTS Online, Duolingo or PTE Online",
+    "official_url": "https://www.gem-msc.eu/apply-to-gem/",
+    "source_urls": [
+      "https://www.gem-msc.eu/apply-to-gem/",
+      "https://www.gem-msc.eu/apply-to-gem/admission-and-eligibility/",
+      "https://www.gem-msc.eu/apply-to-gem/finances/"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "CS is explicitly eligible and the field (EO, environmental modelling, ML on geodata) is adjacent; needs IELTS by 15 Jan 2027.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Remote Sensing",
+      "GIS",
+      "Earth Observation",
+      "Environmental Modelling",
+      "Data Science"
+    ]
+  },
+  {
+    "id": "emjm-cyber",
+    "name": "CYBER - Erasmus Mundus Joint Master in Cyberspace, Behaviour and e-Therapy",
+    "provider": "Lusofona University (coordinator) with University of Barcelona and French partner",
+    "category": "erasmus",
+    "country": "Multiple (EU)",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Full",
+    "funding_details": "EMJM scholarships (tuition plus EUR 1,400/month per EM rules) for main-round applicants; number for 2027 not confirmed on an official page read in this task.",
+    "deadline": "2027-01-31",
+    "deadline_precision": "exact",
+    "opens": "2026-10-01",
+    "deadline_note": "Official site (cyber-t.eu key dates, via search snippet) says 2027-2029 applications open; platform opens 1 Oct, main deadline 31 Jan incl. scholarship applicants; second self-funded round later. Site unreachable during task, year taken from context, so unverified.",
+    "eligibility": "Completed BA/Master (EQF 6). Two tracks: Psychology/Medicine, or Computer Science, Engineering, Technology and related exact fields (official eligibility page explicitly lists Computer Science).",
+    "documents": [
+      "ID",
+      "Academic certificates and transcripts (English translation)",
+      "CV",
+      "Recommendation letters",
+      "Motivation statement",
+      "English proof (IELTS/TOEFL or MOI)"
+    ],
+    "english_test": "Certified B2 minimum (IELTS/TOEFL; MOI may be accepted)",
+    "official_url": "https://www.cyber-t.eu/",
+    "source_urls": [
+      "https://www.cyber-t.eu/key-dates/",
+      "https://www.cyber-t.eu/eligibility-requirements/"
+    ],
+    "verified": false,
+    "fit": "medium",
+    "fit_note": "Explicit computing track for CS grads in digital mental health/e-therapy, adjacent to applied AI for health.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Digital Health",
+      "Psychology",
+      "HCI",
+      "e-Therapy"
+    ]
+  },
+  {
+    "id": "emjm-europhotonics",
+    "name": "EUROPHOTONICS - Erasmus Mundus Joint Master in Photonics",
+    "provider": "Aix-Marseille Universite / Institut Fresnel (coordinator) and consortium",
+    "category": "erasmus",
+    "country": "Multiple (EU)",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Full",
+    "funding_details": "EMJM scholarship 1,400 EUR/month up to 24 months plus full tuition waiver; max 10% per nationality.",
+    "deadline": "2027-02-04",
+    "deadline_precision": "exact",
+    "opens": "2026-11-01",
+    "deadline_note": "Official application portal: 'EMJM EUROPHOTONICS - Intake 2027-2029', Nov 1, 2026 - Feb 04, 2027, 5:00 PM. Same online procedure covers programme and scholarship.",
+    "eligibility": "Bachelor/Licence (180 ECTS) in physics, optics and photonics, electrical engineering, mechanical engineering, physical chemistry or applied physics, with at least 12 ECTS each in physics and mathematics. CS not listed; would need the physics credits.",
+    "documents": [
+      "Online profile",
+      "Photo",
+      "Passport copy",
+      "Motivation letter (max 2 pages)",
+      "Graduation certificates with translation",
+      "Transcript of records",
+      "2 recommendation letters (uploaded by referees)",
+      "Residence certificate (issued within 12 months)",
+      "English proof",
+      "APS (optional)"
+    ],
+    "english_test": "IELTS 6.5 / TOEFL iBT 88 / Duolingo 120 / TOEIC 785; waiver if whole degree taught in English, certified by institution",
+    "official_url": "https://www.europhotonics.org/wordpress/",
+    "source_urls": [
+      "https://www.europhotonics.org/wordpress/",
+      "https://www.europhotonics.org/wordpress/how/",
+      "https://www.europhotonics.org/wordpress/who/",
+      "https://www.europhotonics.org/wordpress/emjmd/",
+      "https://application.europhotonics.org/"
+    ],
+    "verified": true,
+    "fit": "low",
+    "fit_note": "Physics-heavy photonics programme; CS grads need 12 ECTS physics and are not a listed field.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Photonics",
+      "Optics",
+      "Physics",
+      "Erasmus Mundus"
+    ]
+  },
+  {
+    "id": "emjm-hygieia",
+    "name": "HYGIEIA - Erasmus Mundus Joint Master in Health and Wellbeing across the Lifespan",
+    "provider": "Lusofona University (coordinator) consortium",
+    "category": "erasmus",
+    "country": "Multiple (EU)",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Full",
+    "funding_details": "EMJM scholarships cover full tuition plus EUR 1,400/month up to 24 months; 16 per intake. Non-fee-paying self-funded places also offered.",
+    "deadline": "2027-02-15",
+    "deadline_precision": "exact",
+    "opens": "2026-11-16",
+    "deadline_note": "Official admission page (via search snippet): 2027-2029 applications open 16 Nov 2026 until 15 Feb 2027; scholarship candidates also submit a portfolio. Site unreachable during task, so unverified.",
+    "eligibility": "EQF level 6 degree preferably in health/life sciences (pharmacy, medicine, nutrition, sports, biochemistry, chemistry, biology); other curricula may be considered if deemed adequate and the candidate passes an interview.",
+    "documents": [
+      "CV (max 5 pages)",
+      "2 reference letters",
+      "Motivation letter (max 750 words)",
+      "Diploma and transcript",
+      "Passport/ID",
+      "Residence certificate",
+      "English test",
+      "Photo",
+      "Portfolio (scholarship candidates)"
+    ],
+    "english_test": "IELTS Academic 6.5 (min 6.0 each) or equivalent; MOI not accepted",
+    "official_url": "https://www.hygieiamaster.eu/",
+    "source_urls": [
+      "https://www.hygieiamaster.eu/admission/application-timings",
+      "https://www.hygieiamaster.eu/faq",
+      "https://www.hygieiamaster.eu/admission"
+    ],
+    "verified": false,
+    "fit": "low",
+    "fit_note": "Health-sciences programme; CS grads only via discretionary interview route.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Health",
+      "Wellbeing",
+      "Life Sciences"
+    ]
+  },
+  {
+    "id": "emjm-intermaths",
+    "name": "InterMaths - Erasmus Mundus Joint Master in Interdisciplinary Mathematics",
+    "provider": "InterMaths consortium (coordinated by University of L'Aquila)",
+    "category": "erasmus",
+    "country": "Multiple (EU)",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Full",
+    "funding_details": "18 full EMJM scholarships for the 2027 edition (EUR 33,600 contribution listed), open to any nationality with at least 3 reserved for targeted regions; also consortium scholarships and fee waivers. No application fee.",
+    "deadline": "2027-02-17",
+    "deadline_precision": "exact",
+    "opens": "2026-11-06",
+    "deadline_note": "Single deadline 17 Feb 2027, 1 pm CET; all applicants automatically considered for EMJM, consortium scholarships and fee waivers. Referee letters due 3 Mar 2027; results by 30 Apr 2027.",
+    "eligibility": "Bachelor (180 ECTS) in Mathematics, Applied Mathematics, Physics, Engineering or similar with a very strong mathematical background; CS not named, official FAQ says degree title alone does not decide, documents are assessed. No minimum GPA, no age limit; final-year students may apply if degree completed by 15 August.",
+    "documents": [
+      "ID photo",
+      "CV (Europass suggested)",
+      "Passport",
+      "English certificate or Medium of Instruction certificate",
+      "Transcript of records",
+      "Course description (official template)",
+      "2 academic reference letters (online)",
+      "Letter of intent (max 1 page)"
+    ],
+    "english_test": "CEFR B2 (IELTS/TOEFL/PTE/Cambridge, max 4 years old) or Medium of Instruction certificate; Italian visa may require an official B2 certificate",
+    "official_url": "https://www.intermaths.eu/erasmus-mundus",
+    "source_urls": [
+      "https://www.intermaths.eu/erasmus-mundus",
+      "https://www.intermaths.eu/apply"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "Applied maths/modelling with a data science flavour; CS grads are assessed on their math content, which is a catch.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Mathematics",
+      "Modelling",
+      "Data Science",
+      "Erasmus Mundus"
+    ]
+  },
+  {
+    "id": "emjm-digicrea",
+    "name": "Digital Creativity Art&Science European Master (DIGICREA)",
+    "provider": "Universite Jean Monnet Saint-Etienne (coordinator) and consortium",
+    "category": "erasmus",
+    "country": "Multiple (EU)",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Full",
+    "funding_details": "Limited number of EMJM scholarships of EUR 1,400/month for 24 months (up to EUR 33,600); no separate scholarship application. Self-financed admits pay no participation costs.",
+    "deadline": "2027-02-17",
+    "deadline_precision": "exact",
+    "opens": "2026-11-16",
+    "deadline_note": "2027-2029 call opened 16 Nov 2026 and closes 17 Feb 2027, 23:00 French time, via eCandidat; single deadline covers scholarship and self-funded. Online interviews ~24-31 Mar 2027.",
+    "eligibility": "Bachelor (180 ECTS; 150 ECTS with sworn statement) in arts, image, sound, music, video, cinema, computer science or other relevant education (CS explicitly listed in FAQ). Choose Sound-Music or Image path. No country quota reached.",
+    "documents": [
+      "ID/proof of nationality",
+      "Europass CV",
+      "Video presentation (max 2 min, replaces cover letter)",
+      "Diplomas and transcripts (higher education and high school)",
+      "2 recommendation letters",
+      "Portfolio of 3-5 works",
+      "Language certificate",
+      "Sworn statement (if still a bachelor student)",
+      "Signed application notice"
+    ],
+    "english_test": "B2 minimum, C1 recommended (e.g. IELTS 6, TOEIC 650+, Cambridge, PTE); Duolingo not accepted; fully English-taught degree may qualify",
+    "official_url": "https://master-digicrea.univ-st-etienne.fr/",
+    "source_urls": [
+      "https://master-digicrea.univ-st-etienne.fr/en/join-digicrea/how-to-apply.html",
+      "https://master-digicrea.univ-st-etienne.fr/en/useful-info/faq-1.html",
+      "https://master-digicrea.univ-st-etienne.fr/en/join-digicrea/financial-aid.html"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "CS explicitly accepted, but this is an art-science (sound/image creativity) programme requiring an artistic portfolio.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Digital Arts",
+      "Creative Computing",
+      "Image",
+      "Sound"
+    ]
+  },
+  {
+    "id": "emjm-eminent",
+    "name": "EMINENT - Erasmus Mundus Joint Master in Embedded Intelligence Nanosystems Engineering",
+    "provider": "EMINENT consortium (incl. Hellenic Mediterranean University)",
+    "category": "erasmus",
+    "country": "Multiple (EU)",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Full",
+    "funding_details": "EM scholarship 1,400 EUR/month up to 2 years; all applicants automatically considered; number strictly limited. Continuation needs avg >= 2.7 (German scale) after year 1.",
+    "deadline": "2027-03-01",
+    "deadline_precision": "exact",
+    "opens": "2026-11-01",
+    "deadline_note": "Important Dates page: application window 1 Nov 2026 until 1 Mar 2027; no separate scholarship vs self-funded deadline given. Admission letters in May.",
+    "eligibility": "Bachelor in electrical/electronic engineering, mechanical engineering, physics, materials science or computer engineering, or equivalent programmes 'closely related to Electronic Engineering'; converted grade at least 2.7 (German scale). CS not named; assessed case by case.",
+    "documents": [
+      "2 recommendation letters from academics",
+      "Europass CV (template)",
+      "Passport copy",
+      "Bachelor certificate and transcript (by 1 Aug if pending)",
+      "Certified English translations",
+      "English test certificate",
+      "Optional: publications, soft skills, experience"
+    ],
+    "english_test": "IELTS Academic 6.5 (min 6.0 each) / TOEFL iBT 93 / PTE 63 / Cambridge 178 / Oxford Test Advanced 137; max 3 years old; MOI not accepted",
+    "official_url": "https://eminent-master.eu/",
+    "source_urls": [
+      "https://eminent-master.eu/",
+      "https://eminent-master.eu/application-requirement/",
+      "https://eminent-master.eu/important-dates/",
+      "https://eminent-master.eu/scholarships/"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "Embedded intelligence touches ML, but the core is nano/electronic engineering and CS grads are case-by-case.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Embedded Systems",
+      "Edge AI",
+      "Nanoelectronics",
+      "Erasmus Mundus"
+    ]
+  },
+  {
+    "id": "emjm-carto",
+    "name": "Cartography M.Sc. - Mapping for a sustainable world (Erasmus Mundus)",
+    "provider": "Technical University of Munich (coordinator) with TU Wien and TU Dresden",
+    "category": "erasmus",
+    "country": "Multiple (EU)",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Varies",
+    "funding_details": "Financial page lists EMJM scholarships (avg 17/year): tuition (EUR 18,000) plus EUR 1,400/month for 24 months. However the Scholarships page states 'We currently don't offer scholarships', so EM funding for 2027 is unconfirmed.",
+    "deadline": "2027-05-31",
+    "deadline_precision": "estimated",
+    "opens": "2027-01-01",
+    "deadline_note": "2027 call not published (site shows countdown with no date). 2026 intake window was 1 Jan - 31 May 2026; site says applications open 1 Jan every year. Estimated from that pattern; no separate scholarship deadline was stated for 2026.",
+    "eligibility": "Above-average bachelor's in a discipline related to cartography, geo-information, geography, geodesy, geology or computer science (CS explicitly listed). Non-German degrees need uni-assist VPD. EMJM scholarships cannot go to previous holders; max 10% per nationality.",
+    "documents": [
+      "Passport",
+      "English certificate",
+      "CV",
+      "Motivation letter (1-2 pages, template)",
+      "Transcript",
+      "2 recommendation letters",
+      "uni-assist VPD certificate",
+      "Portfolio (optional)"
+    ],
+    "english_test": "IELTS Academic 6.5 / TOEFL iBT 88 / PTE 65 / Cambridge CAE-CPE; exempt with official certificate that previous university education was in English",
+    "official_url": "https://cartographymaster.eu/how-to-apply/",
+    "source_urls": [
+      "https://cartographymaster.eu/",
+      "https://cartographymaster.eu/how-to-apply/",
+      "https://cartographymaster.eu/entry-requirements/",
+      "https://cartographymaster.eu/scholarships/",
+      "https://cartographymaster.eu/financial-information/",
+      "https://cartographymaster.eu/faq/"
+    ],
+    "verified": false,
+    "fit": "medium",
+    "fit_note": "CS explicitly eligible and geovisualisation is adjacent, but 2027 dates and EM scholarship availability are unconfirmed.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Cartography",
+      "GIS",
+      "Geoinformatics",
+      "Visualisation"
+    ]
+  },
+  {
+    "id": "emjm-waves-plus",
+    "name": "WAVES Plus - Erasmus Mundus Joint Master in Waves, Acoustics, Vibrations, Engineering and Sound",
+    "provider": "WAVES Plus consortium (successor to EMJM WAVES)",
+    "category": "erasmus",
+    "country": "Multiple (EU)",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Full",
+    "funding_details": "Erasmus Mundus scholarships for top-ranked applicants; amounts and numbers not yet published on the official site (standard EMJM rate is EUR 1,400/month plus participation costs).",
+    "deadline": null,
+    "deadline_precision": "unknown",
+    "opens": null,
+    "deadline_note": "First WAVES Plus edition starts Sep 2027; site says applications are 'expected to open by the end of 2026' via a new platform (registration currently disabled). No deadline published and no prior-cycle date found on the official site.",
+    "eligibility": "180 ECTS first-cycle degree in acoustics or related disciplines: mathematics, physics, mechanical, electrical or civil engineering, and computer science (per current WAVES applications page; WAVES Plus rules may differ). English B2.",
+    "documents": [
+      "Europass CV",
+      "Passport scan and proof of residence (<3 months)",
+      "English certificate (if degree not in English)",
+      "Certified English translation of diploma and transcripts",
+      "Dean's ranking letter if needed",
+      "Cover letter (max 500 words)",
+      "Up to 2 references (optional)"
+    ],
+    "english_test": "CEFR B2 (e.g. Cambridge First, TOEFL, EF SET); English-medium degree certificate accepted; possible interview",
+    "official_url": "https://master-waves.eu/",
+    "source_urls": [
+      "https://master-waves.eu/",
+      "https://master-waves.eu/index.php/waves-applications-menu/waves-applications-2",
+      "https://master-waves.eu/index.php/waves-applications-menu/waves-application-faq"
+    ],
+    "verified": false,
+    "fit": "medium",
+    "fit_note": "CS explicitly accepted and acoustics/signal processing is adjacent; dates not yet published.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Acoustics",
+      "Vibrations",
+      "Signal Processing",
+      "Engineering"
+    ]
+  }
+]
