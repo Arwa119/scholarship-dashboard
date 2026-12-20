@@ -1,6 +1,6 @@
 // node src/logic.test.js — same cases as backend/test_core.py
 import assert from 'node:assert/strict'
-import { status, nextUp, daysLeft, sortItems, matches } from './logic.js'
+import { status, nextUp, daysLeft, sortItems, matches, langMatch, langHint } from './logic.js'
 
 const T = new Date(2026, 11, 19)
 const mk = (k) => ({ name: k.id || 'x', provider: '', country: '', tags: [], category: 'masters', fit: 'high', ...k })
@@ -38,4 +38,21 @@ assert.deepEqual(ids('fit', 'asc').slice(0, 3), ['soon', 'twin', 'est']) // …d
 assert.ok(matches(mk({ name: 'Türkiye Bursları' }), 'turkiye'))
 assert.ok(matches(mk({ name: 'MSc in AI and Data' }), 'ai data'))
 assert.ok(!matches(mk({ name: 'Maintenance engineering' }), 'ai'))
+const L = (language) => mk({ language })
+const strict = L({ required: 'yes', when: 'at_application', tests: ['IELTS', 'TOEFL'], moi_accepted: false })
+const det = L({ required: 'yes', when: 'after_selection', tests: ['IELTS', 'TOEFL', 'Duolingo'], duolingo: '110', moi_accepted: null })
+const moi = L({ required: 'waivable', when: 'at_application', tests: ['IELTS', 'MOI'], moi_accepted: true })
+const none = L({ required: 'no', when: 'not_required', tests: [] })
+assert.ok(langMatch(strict, 'strict') && !langMatch(det, 'strict') && !langMatch(moi, 'strict'))
+assert.ok(langMatch(det, 'duolingo') && langMatch(det, 'later') && !langMatch(strict, 'later'))
+assert.ok(langMatch(moi, 'moi') && langMatch(none, 'none') && langMatch(mk({}), 'unknown') && !langMatch(strict, 'unknown'))
+assert.equal(langHint(strict), 'test score needed by the deadline')
+assert.equal(langHint(det), 'Duolingo 110, test can follow the offer')
+assert.equal(langHint(moi), 'English-medium letter accepted')
+assert.equal(langHint(none), 'No English test needed')
+const fr = L({ required: 'no', when: 'not_required', tests: [], taught_in: 'French' })
+assert.ok(!langMatch(fr, 'none') && langHint(fr).startsWith('Taught in French'))
+assert.ok(!langMatch(L({ required: 'waivable', tests: ['IELTS', 'TOEFL'] }), 'strict'))
+assert.equal(langHint(L({ required: 'yes', when: 'unknown', tests: ['IELTS', 'TOEFL', 'PTE'] })), 'IELTS / TOEFL required')
+assert.equal(langHint(L({ required: 'yes', when: 'after_selection', tests: ['Duolingo'], duolingo: '125 (115 each)' })), 'Duolingo 125, test can follow the offer')
 console.log('ok')

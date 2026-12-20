@@ -1,0 +1,146 @@
+{
+  "em-cyberus": {
+    "language": {"required": "waivable", "when": "after_selection", "tests": ["IELTS", "TOEFL", "Cambridge", "MOI"], "ielts": "5.5 Academic", "toefl": "72 iBT (230 CBT / 570 PBT)", "duolingo": null, "moi_accepted": true, "note": "Pakistan is on the list of countries whose graduates are exempt from a language certificate; certificate is only requested from selected candidates after the interview. Duolingo/PTE not listed.", "source": "https://master-cyberus.eu/admission/intake-conditions"},
+    "english_test": "IELTS Academic 5.5 / TOEFL iBT 72 / Cambridge FCE - after selection; studies completed in Pakistan exempt"
+  },
+  "em-emildai": {
+    "language": {"required": "waivable", "when": "at_application", "tests": ["IELTS", "MOI"], "ielts": "6.5 (C1)", "toefl": null, "duolingo": null, "moi_accepted": true, "note": "C1 certificate (IELTS 6.5 or equivalent) or proof such as a previous degree taught in English; all entry requirements must be met at application. Other equivalent tests per FAQ, not itemised.", "source": "https://emildai.eu/admissions/how-to-apply/"},
+    "english_test": "C1: IELTS 6.5 or equivalent, or previous English-taught degree - at application"
+  },
+  "em-emsse": {
+    "language": {"required": "waivable", "when": "after_selection", "tests": ["IELTS", "TOEFL", "Cambridge", "MOI"], "ielts": "6.5 Academic", "toefl": "87 iBT (2023 brochure says 92)", "duolingo": null, "moi_accepted": true, "note": "Proof due by 10 June; sworn statement allowed if test not available by the application deadline; exempt if higher-education degree taught entirely in English. Site blocks fetching - read via search snippet of official page.", "source": "https://emsse.eu/admission-and-scholarships/admission/"},
+    "english_test": "IELTS 6.5 / TOEFL iBT 87 / Cambridge B2 First 173 - proof by 10 June (sworn statement at application); English-taught degree exempts"
+  },
+  "em-imlex": {
+    "language": {"required": "yes", "when": "at_application", "tests": ["IELTS", "TOEFL", "PTE", "Cambridge"], "ielts": "6.5 Academic", "toefl": "92 iBT (before 21 Jan 2026) / 4.5 (after)", "duolingo": null, "moi_accepted": false, "note": "Certificate is a compulsory enclosure (tests from 2 Dec 2024); English-taught degree waiver only for EU/EEA and listed countries, Pakistan not listed; Duolingo not accepted.", "source": "https://imlex.org/how-to-apply/admission-criteria/"},
+    "english_test": "IELTS 6.5 / TOEFL iBT 92 or 4.5 / PTE 68 / Cambridge C1 grade C - at application; Duolingo not accepted; MOI not accepted"
+  },
+  "em-mathsdisc": {
+    "language": {"required": "waivable", "when": "at_application", "tests": ["IELTS", "TOEFL", "Cambridge", "MOI"], "ielts": "6.5", "toefl": "80 iBT (220 CBT / 550 ITP)", "duolingo": null, "moi_accepted": true, "note": "Studied in English = eligible with official confirmation letter from university; TOEIC 800 also accepted; no other test recognised (no Duolingo/PTE); results max 3 years old.", "source": "https://www.mathsdisc.eu/admission/how-to-apply/"},
+    "english_test": "IELTS 6.5 / TOEFL iBT 80 / Cambridge B2 First 173 or C1 160 / TOEIC 800 - at application; MOI letter accepted; Duolingo not accepted"
+  },
+  "em-neurodata": {
+    "language": {"required": "yes", "when": "at_application", "tests": ["IELTS", "TOEFL", "PTE", "Cambridge"], "ielts": "6.5 Academic", "toefl": "85 iBT", "duolingo": null, "moi_accepted": null, "note": "Online application page calls the test mandatory and incomplete applications are not processed (deadline 5 Feb 2027); requirements page also mentions an English-taught-degree exemption - conflicting, confirm with neuro.data@biu.ac.il.", "source": "https://www.neurodata-master.org/application-requirments"},
+    "english_test": "IELTS 6.5 / TOEFL iBT 85 / PTE 70 / Cambridge FCE B / OTE 126 - at application; MOI exemption unclear"
+  },
+  "emjm-cyber": {
+    "language": {"required": "unknown", "when": "unknown", "tests": [], "ielts": null, "toefl": null, "duolingo": null, "moi_accepted": null, "note": "Official site cyber-t.eu refused connections during check; secondary sources say certified B2 (IELTS/TOEFL) - unverified.", "source": "https://www.cyber-t.eu/eligibility-requirements/"},
+    "english_test": "Unverified (site unreachable); reportedly certified B2 via IELTS/TOEFL"
+  },
+  "emjm-grenfin": {
+    "language": {"required": "yes", "when": "at_application", "tests": ["IELTS", "TOEFL", "PTE", "Cambridge"], "ielts": "5.5 (B2; Academic or General)", "toefl": "72 iBT", "duolingo": null, "moi_accepted": false, "note": "B2 fulfilled during application phase; online tests accepted; exemption only for nationality/degree from USA, Canada, Australia, NZ, Ireland, UK; Duolingo not on recognised list.", "source": "https://assets.greening-energy-market-finance-emjm.eu/document/GrEnFIn___Language_Certificates_2026_2027_1791557055522_5968ba27a50b0671.pdf"},
+    "english_test": "B2: IELTS 5.5 / TOEFL iBT 72 / PTE 59 / Cambridge First / OTE 111 - at application; MOI not accepted; Duolingo not listed"
+  },
+  "emjm-jemaro": {
+    "language": {"required": "waivable", "when": "unknown", "tests": ["IELTS", "TOEFL", "Cambridge", "MOI"], "ielts": "6.5", "toefl": "4.5 iBT (80 old scale)", "duolingo": null, "moi_accepted": true, "note": "Letter from institution stating English was the medium of instruction suffices (not country-restricted); TOEIC 800 also accepted; no other test recognised; no documents accepted after 10 Mar 2027 deadline.", "source": "https://jemaro.ec-nantes.fr/english-version/english-language"},
+    "english_test": "IELTS 6.5 / TOEFL iBT 4.5 (80) / Cambridge B2 First 173 or C1 160 / TOEIC 800; MOI letter accepted; Duolingo not accepted"
+  },
+  "emjm-smartlight": {
+    "language": {"required": "unknown", "when": "unknown", "tests": [], "ielts": null, "toefl": null, "duolingo": null, "moi_accepted": null, "note": "No official programme site or call found; UniBS project page has no content.", "source": "https://expertise.unibs.it/resource/project/VINM%5FFOR%5FERASMUS%5FH%5FEDU%5F26%5F01"},
+    "english_test": "Unknown"
+  },
+  "eumaster4hpc": {
+    "language": {"required": "waivable", "when": "at_application", "tests": ["IELTS", "TOEFL", "Cambridge", "MOI"], "ielts": "5.0 overall (as stated)", "toefl": "85", "duolingo": null, "moi_accepted": true, "note": "B2; upload field required in application; official university letter confirming English medium of instruction accepted; results max 2 years old; Duolingo not listed.", "source": "https://eumaster4hpc.eu/how-to-apply/"},
+    "english_test": "B2: IELTS 5.0 / TOEFL 85 / Cambridge 160 - at application; MOI letter accepted"
+  },
+  "brunei-bdgs": {
+    "language": {"required": "yes", "when": "unknown", "tests": ["IELTS", "TOEFL"], "ielts": "6.0", "toefl": "550 (paper)", "duolingo": null, "moi_accepted": null, "note": "Alternatives: GCE O Level English Credit 6 or IGCSE English C; applicants may have to sit an interview and written English exam.", "source": "https://www.mfa.gov.bn/Pages/online-bdgs.aspx"},
+    "english_test": "IELTS 6.0 / TOEFL 550 (or O-Level English C6) - possible interview/written test"
+  },
+  "brock-msc-computer-science-thesis": {
+    "language": {"required": "yes", "when": "unknown", "tests": ["IELTS", "TOEFL", "PTE", "Cambridge"], "ielts": "6.5 (6.0 each)", "toefl": "88 iBT (21 each)", "duolingo": null, "moi_accepted": null, "note": "Exempt only after 3+ years of study in an exempt country with English instruction; Pakistan's status on the list not confirmed (site blocks fetching); Duolingo not on graduate list.", "source": "https://brocku.ca/graduate-studies/future-students/international/english-language-proficiency/"},
+    "english_test": "IELTS 6.5 (6.0 each) / TOEFL iBT 88 (21 each) / PTE 60 / CAEL 70; Duolingo not listed; exemption for Pakistan unconfirmed"
+  },
+  "lakehead-msc-computer-science-thesis": {
+    "language": {"required": "waivable", "when": "unknown", "tests": ["IELTS", "TOEFL", "Duolingo", "PTE", "Cambridge", "MOI"], "ielts": "6.5 (6.0 each)", "toefl": "80 iBT (19 each)", "duolingo": "120 (no subscore below 115)", "moi_accepted": true, "note": "Official Registrar-signed letter confirming 3+ years English-medium undergraduate degree accepted (no country restriction); CAEL 60 also accepted.", "source": "https://www.lakeheadu.ca/programs/graduate/Graduate-english-requirements"},
+    "english_test": "IELTS 6.5 (6.0 each) / TOEFL iBT 80 / Duolingo 120 / PTE 58 / CAEL 60; MOI letter accepted"
+  },
+  "mcgill-msc-computer-science-thesis": {
+    "language": {"required": "waivable", "when": "at_application", "tests": ["IELTS", "TOEFL", "MOI"], "ielts": "6.5 Academic", "toefl": "86 iBT (20 each) / 4.5 new scale", "duolingo": null, "moi_accepted": true, "note": "Exempt with degree from a recognized foreign institution where English is the language of instruction (department grants waiver); Duolingo and PTE NOT accepted; IELTS Online not accepted.", "source": "https://www.mcgill.ca/gradapplicants/international/apply/proficiency"},
+    "english_test": "TOEFL iBT 86 (20 each) or 4.5 / IELTS 6.5 - with application; Duolingo/PTE not accepted; English-medium degree can waive"
+  },
+  "ualberta-msc-computing-science-thesis": {
+    "language": {"required": "waivable", "when": "at_application", "tests": ["IELTS", "TOEFL", "PTE", "MOI"], "ielts": "7.0 (6.5 each)", "toefl": "100 iBT (21 each)", "duolingo": null, "moi_accepted": true, "note": "UET Lahore is on UAlberta's recognized English-instruction institution list (exempt); Duolingo 120 only for regions with test-centre closures; scores due by 15 Jan 2027; CAEL 70 also accepted.", "source": "https://www.ualberta.ca/en/graduate-studies/admissions-programs/apply/international-academic-requirements/english-language-proficiency/recognized-english-countries-institutions.html"},
+    "english_test": "IELTS 7.0 (6.5 each) / TOEFL iBT 100 / PTE 68 - at application; UET Lahore on exemption list"
+  },
+  "usask-msc-computer-science-thesis": {
+    "language": {"required": "yes", "when": "at_application", "tests": ["IELTS", "TOEFL", "Duolingo"], "ielts": "7.0 (6.5 each)", "toefl": "4.5 (no section below 4.0)", "duolingo": "120 (no score below 115)", "moi_accepted": false, "note": "Test must be completed before 15 Dec deadline; MOI letters and WHED-based exemptions not accepted.", "source": "https://grad.usask.ca/programs/computer-science.php"},
+    "english_test": "IELTS 7.0 (6.5 each) / TOEFL 4.5 / Duolingo 120 - at application; MOI not accepted"
+  },
+  "emjm-eminent": {
+    "language": {"required": "yes", "when": "unknown", "tests": ["IELTS", "TOEFL", "PTE", "Cambridge"], "ielts": "6.5 Academic (6.0 each)", "toefl": "93 iBT / 4.5 (no skill below 4.5)", "duolingo": null, "moi_accepted": false, "note": "Upper B2 from a test centre (no online home tests), max 3 years old at start of application phase; MOI certificates explicitly not sufficient; exemption only for degrees from EU/AU/CA/IE/NZ/UK/US/CH; Duolingo not listed.", "source": "https://eminent-master.eu/application-requirement/"},
+    "english_test": "IELTS 6.5 (6.0 each) / TOEFL iBT 93 / PTE 63 / Cambridge 178 / OTE Advanced 137; MOI not accepted; no home tests"
+  },
+  "ets-maitrise-avec-memoire": {
+    "language": {"required": "waivable", "when": "unknown", "tests": ["IELTS", "TOEFL", "MOI"], "ielts": "6.5 Academic", "toefl": "75 iBT / 549 PBT", "duolingo": null, "moi_accepted": true, "note": "Proof of French OR English; English route: TOEIC 725, TOEFL, IELTS, or a degree of 3+ years taught exclusively in English (no country restriction stated); English-route admits need a confirmed thesis supervisor and may need a French course to graduate.", "source": "https://www.etsmtl.ca/en/study-at-ets/registration/ets-language-policy-graduate-studies"},
+    "english_test": "French or English proof: IELTS 6.5 / TOEFL iBT 75 / TOEIC 725, or 3+ yr English-taught degree; Duolingo not listed"
+  },
+  "polymtl-maitrise-recherche-genie-informatique": {
+    "language": {"required": "yes", "when": "at_application", "tests": ["IELTS", "TOEFL", "PTE"], "ielts": "6.0 Academic", "toefl": "75 iBT", "duolingo": null, "moi_accepted": null, "note": "Test in French (TFI 605) or English required; file not assessed without official final results, no conditional admission; exemption for degrees from an anglophone education system recognised by Polytechnique (Pakistan status unknown); English-route admits must pass a French course to graduate. Read via official-domain search snippet.", "source": "https://www.polymtl.ca/admission/etudes-superieures/conditions-dadmission/5-exigences-linguistiques/51-exigences-linguistiques-pour-le-doctorat-et-la-maitrise-recherche"},
+    "english_test": "TOEFL iBT 75 / IELTS 6.0 / PTE 50 / TOEIC 605 (or French TFI 605) - at application"
+  },
+  "udem-maitrise-informatique": {
+    "language": {"required": "no", "when": "not_required", "tests": [], "ielts": null, "toefl": null, "duolingo": null, "moi_accepted": null, "note": "Programme page lists no English test; programme not on UdeM's list of graduate programmes with the new French requirement, though admissions may ask non-French-educated applicants for a French test case by case.", "source": "https://admission.umontreal.ca/programmes/maitrise-en-informatique/"},
+    "english_test": "Not required (French-language programme; French test may be requested)"
+  },
+  "umoncton-msc-informatique": {
+    "language": {"required": "no", "when": "not_required", "tests": [], "ielts": null, "toefl": null, "duolingo": null, "moi_accepted": null, "note": "French-language programme; no English test mentioned; French proficiency rules could not be verified on the department pages.", "source": "https://www.umoncton.ca/umcm-sciences-informatique/node/28"},
+    "english_test": "Not applicable (French-language programme; French requirement unverified)"
+  },
+  "uqar-maitrise-informatique-recherche": {
+    "language": {"required": "no", "when": "not_required", "tests": [], "ielts": null, "toefl": null, "duolingo": null, "moi_accepted": null, "note": "No English requirement; applicants who cannot prove French proficiency must submit a passing French test result before the file is reviewed, then sit an institutional French exam on arrival.", "source": "https://www.uqar.ca/etudes/etudier-a-l-uqar/programmes-d-etudes/3017"},
+    "english_test": "Not required; French test required if French proficiency not otherwise proven"
+  },
+  "stfx-msc-computer-science-thesis": {
+    "language": {"required": "yes", "when": "unknown", "tests": ["IELTS", "TOEFL", "Duolingo", "PTE", "Cambridge"], "ielts": "6.5 (no band below 6.0)", "toefl": "90 iBT (no section below 20)", "duolingo": "115 (no subscore below 100)", "moi_accepted": null, "note": "Per 2025-26 calendar and graduate admission page (site blocks fetching; read via official-domain search snippets); one newer programme page lists Duolingo 125 - confirm; results max 2 years old; CAEL 70 / PTE 60 also accepted.", "source": "https://www.stfx.ca/applications-admissions/admissions-information/admission-requirements/admission-requirements-2"},
+    "english_test": "IELTS 6.5 (6.0 each) / TOEFL iBT 90 / Duolingo 115 / PTE 60 / CAEL 70; MOI policy unknown"
+  },
+  "uottawa-mcs-computer-science-thesis": {
+    "language": {"required": "yes", "when": "unknown", "tests": [], "ielts": null, "toefl": null, "duolingo": null, "moi_accepted": null, "note": "Catalogue: applicants whose first language is neither French nor English must provide proof of proficiency in the language of instruction; accepted tests and scores not published on the programme page.", "source": "https://catalogue.uottawa.ca/en/graduate/master-computer-science/"},
+    "english_test": "Required (proof of English/French proficiency); scores not verified"
+  },
+  "western-msc-computer-science-thesis": {
+    "language": {"required": "yes", "when": "unknown", "tests": ["IELTS", "TOEFL"], "ielts": "6.5 (6.0 each)", "toefl": "92 iBT (20 each)", "duolingo": null, "moi_accepted": false, "note": "CS dept lists only TOEFL/IELTS (SGPS generally accepts Duolingo 115 - confirm with CS); exemption only for 2+ years at English-speaking institution in a listed majority-English country, Pakistan not listed.", "source": "https://csd.uwo.ca/graduate/future/faq.html"},
+    "english_test": "IELTS 6.5 (6.0 each) / TOEFL iBT 92 (20 each); MOI not accepted (Pakistan not on exempt list)"
+  },
+  "eiffel-excellence": {
+    "language": {"required": "unknown", "when": "unknown", "tests": [], "ielts": null, "toefl": null, "duolingo": null, "moi_accepted": null, "note": "Eiffel 2027 rules set no language test; applications are filed by the French host institution, so its programme requirement applies.", "source": "https://www.campusfrance.org/system/files/medias/documents/2026-10/reglementation_bourse_eiffel_2027_EN.pdf"},
+    "english_test": "Per host programme (no Eiffel-level test)"
+  },
+  "knb-indonesia": {
+    "language": {"required": "waivable", "when": "at_application", "tests": ["IELTS", "TOEFL", "MOI"], "ielts": "6.0", "toefl": "61 iBT / 500 ITP", "duolingo": null, "moi_accepted": true, "note": "TOEIC 575 also accepted; certificate within 2 years; applicants from English-taught programmes attach official proof from home university instead. Read on partner university UMS page (ministry site unreachable).", "source": "https://www.ums.ac.id/beasiswa/knb-scholarship-for-master-degree"},
+    "english_test": "TOEFL iBT 61 / IELTS 6.0 / ITP 500 / TOEIC 575, or English-medium proof - at application"
+  },
+  "isdb-scholarships": {
+    "language": {"required": "yes", "when": "at_application", "tests": [], "ielts": null, "toefl": null, "duolingo": null, "moi_accepted": null, "note": "FAQ lists 'proof of language proficiency' among application documents but gives no tests or minimums; host university rules apply.", "source": "https://www.isdb.org/scholarships/frequently-asked-questions-faqs-0"},
+    "english_test": "Proof of language proficiency with application; tests/scores per host university"
+  },
+  "swedish-institute-sisgp": {
+    "language": {"required": "yes", "when": "at_application", "tests": ["IELTS", "TOEFL", "PTE", "Cambridge"], "ielts": "6.5 (no section below 5.5)", "toefl": "4.5 (no section below 4) / 90 old scale", "duolingo": null, "moi_accepted": false, "note": "Must be admitted or conditionally admitted via University Admissions by 1 Apr 2027, so English 6 proof goes to UA with the master's application (UA document deadline, ~1 Feb); Duolingo not accepted; Pakistani English-taught degree not on UA's accepted list.", "source": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/"},
+    "english_test": "English 6: IELTS 6.5 (5.5 each) / TOEFL 4.5 or 90 / PTE 62 / Cambridge C1 180 - via University Admissions; Duolingo/MOI not accepted"
+  },
+  "chevening": {
+    "language": {"required": "unknown", "when": "after_selection", "tests": [], "ielts": null, "toefl": null, "duolingo": null, "moi_accepted": null, "note": "Chevening has no own English test; applicants must hold an unconditional offer (meeting the UK university's English requirement) by the July deadline in the application timeline.", "source": "https://chevening.org/resource-hub/guidance/eligibility/"},
+    "english_test": "No Chevening test; meet UK university requirement for unconditional offer by July"
+  },
+  "gates-cambridge": {
+    "language": {"required": "yes", "when": "after_selection", "tests": ["IELTS", "TOEFL", "Cambridge"], "ielts": "7.5 (7.0 each) for MPhil ACS", "toefl": "107 iBT (25 each) for MPhil ACS", "duolingo": null, "moi_accepted": false, "note": "Cambridge: for most courses evidence not needed until an offer is made; exemption only for degrees from majority-English-speaking countries (Pakistan not listed); Duolingo not accepted. Scores vary by course.", "source": "https://www.postgraduate.study.cam.ac.uk/apply/before/english-language-requirements"},
+    "english_test": "Course-specific (e.g. MPhil ACS: IELTS 7.5 (7.0 each) / TOEFL 107) - after offer; Duolingo/MOI not accepted"
+  },
+  "fulbright-pakistan-usefp": {
+    "language": {"required": "yes", "when": "after_selection", "tests": ["TOEFL"], "ielts": null, "toefl": null, "duolingo": null, "moi_accepted": null, "note": "No test score at application; selected candidates must take TOEFL (no minimum stated on page). GRE required separately.", "source": "https://www.usefp.org/scholarships/fulbright-degree.cfm"},
+    "english_test": "TOEFL required for selected candidates only (no minimum stated)"
+  },
+  "amber-scholarship": {
+    "language": {"required": "no", "when": "not_required", "tests": [], "ielts": null, "toefl": null, "duolingo": null, "moi_accepted": null, "note": "Amber requires only acceptance letter, SOP and portfolio; the university's own English rules apply for the offer.", "source": "https://amberstudent.com/scholarship"},
+    "english_test": "Not required by Amber (university will require one)"
+  },
+  "humphrey-fellowship-pakistan": {
+    "language": {"required": "yes", "when": "at_application", "tests": ["Duolingo", "TOEFL", "IELTS"], "ielts": null, "toefl": null, "duolingo": "accepted (no minimum stated)", "moi_accepted": false, "note": "Proof of English required for all applicants: Duolingo score report must be submitted with the form unless a valid iBT TOEFL or IELTS is uploaded; no minimum scores published.", "source": "https://www.usefp.org/scholarships/humphrey.cfm"},
+    "english_test": "Duolingo or TOEFL iBT / IELTS - at application (no minimums stated)"
+  },
+  "mext-research-japan": {
+    "language": {"required": "unknown", "when": "unknown", "tests": [], "ielts": null, "toefl": null, "duolingo": null, "moi_accepted": null, "note": "Embassy of Japan in Pakistan page blocks automated fetching; Study in Japan page defers to embassy. Earlier note (unverified): no certificate needed, embassy written English test at first screening.", "source": "https://www.pk.emb-japan.go.jp/itpr_en/MEXT_Research_Scholarship.html"},
+    "english_test": "Unverified: reportedly embassy written English test at screening; host university may require TOEFL/IELTS"
+  }
+}

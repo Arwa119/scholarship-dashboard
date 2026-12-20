@@ -7,7 +7,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "raw"
-CATS = {"erasmus", "masters", "research", "other"}
+CATS = {"erasmus", "masters", "research", "internship", "other"}
+LANG_REQ = {"yes", "no", "waivable", "unknown"}
+LANG_WHEN = {"at_application", "after_selection", "not_required", "unknown"}
 PREC = {"exact", "month", "estimated", "rolling", "unknown"}
 FITS = {"high", "medium", "low"}
 
@@ -35,6 +37,9 @@ def check(s, src):
                 errs.append(f"bad {k} {s[k]}")
     if not str(s.get("official_url", "")).startswith("http"):
         errs.append("official_url not a URL")
+    L = s.get("language")
+    if L is not None and (L.get("required") not in LANG_REQ or L.get("when") not in LANG_WHEN):
+        errs.append(f"bad language block {L.get('required')}/{L.get('when')}")
     if errs:
         print(f"  ! {src}:{s.get('id')}: {', '.join(errs)}")
     return not errs
@@ -42,7 +47,8 @@ def check(s, src):
 
 def main():
     out, index = [], {}  # id or normalised name -> position in out
-    for f in sorted(RAW.glob("*.json")):
+    # records: every raw file except _inputs and lang_* (per-id language patches, applied below)
+    for f in sorted(p for p in RAW.glob("*.json") if not p.name.startswith(("_", "lang_"))):
         rows = json.loads(f.read_text(encoding="utf-8"))
         kept = 0
         for s in rows:
@@ -68,8 +74,17 @@ def main():
             out.append(s)
             kept += 1
         print(f"{f.name}: {kept}/{len(rows)} kept")
-    overrides = json.loads((ROOT / "data" / "overrides.json").read_text(encoding="utf-8"))
     by_id = {s["id"]: s for s in out}
+    for f in sorted(RAW.glob("lang_*.json")):
+        for sid, fields in json.loads(f.read_text(encoding="utf-8")).items():
+            if sid not in by_id:
+                print(f"  ! {f.name}: unknown id {sid}")
+            elif check({**by_id[sid], **fields}, f.name):
+                by_id[sid].update(fields)
+    missing = [s["id"] for s in out if not s.get("language")]
+    if missing:
+        print(f"  ! {len(missing)} records without a language block: {', '.join(missing[:8])}...")
+    overrides = json.loads((ROOT / "data" / "overrides.json").read_text(encoding="utf-8"))
     for sid, fields in overrides.items():
         if sid.startswith("_"):
             continue
@@ -77,9 +92,15 @@ def main():
             print(f"  ! override for unknown id {sid}")
             continue
         fields = {k: v for k, v in fields.items() if k != "_why"}
+        if "language" in fields:  # patch individual language keys, keep the rest
+            fields["language"] = {**by_id[sid].get("language", {}), **fields["language"]}
         if "deadline_note_prefix" in fields:
             by_id[sid]["deadline_note"] = fields.pop("deadline_note_prefix") + by_id[sid].get("deadline_note", "")
         by_id[sid].update(fields)
+    for s in out:  # "MOI" in tests only when an English-medium letter is confirmed for Pakistan
+        L = s.get("language") or {}
+        if L.get("moi_accepted") is not True and "MOI" in (L.get("tests") or []):
+            L["tests"] = [x for x in L["tests"] if x != "MOI"]
     doc = {"generated": date.today().isoformat(), "count": len(out), "scholarships": out}
     text = json.dumps(doc, ensure_ascii=False, indent=1)
     (ROOT / "data" / "scholarships.json").write_text(text, encoding="utf-8")

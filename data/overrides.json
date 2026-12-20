@@ -1,23 +1,267 @@
 {
  "_comment": "Master review decisions applied on top of data/raw by backend/merge.py. Each entry: record id -> fields to replace. Reason in _why.",
-
- "polymtl-maitrise-recherche-genie-informatique": {"verified": false, "_why": "deadline page not fetched directly"},
- "brock-msc-computer-science-thesis": {"verified": false, "fit": "medium", "_why": "site blocks fetching, date from search snippets; funding not guaranteed"},
- "clarendon-oxford": {"verified": false, "_why": "ox.ac.uk blocked; 6 Jan 2027 from official-domain search snippets"},
- "weidenfeld-hoffmann-oxford": {"verified": false, "same_application_as": "clarendon-oxford", "_why": "same Oxford course application as Clarendon; ox.ac.uk blocked"},
- "master-mind-flanders": {"verified": false, "fit": "medium", "_why": "agent note says not verified; partial grant"},
- "em-microscom": {"verified": false, "_why": "site returned 429; date from search snippets"},
- "great-scholarships-pakistan": {"verified": false, "_why": "British Council blocked; date from search snippets"},
- "concordia-mcompsc-computer-science-thesis": {"verified": false, "_why": "1 Mar vs 1 Jun conflict between sources"},
- "carleton-mcs-computer-science-thesis": {"verified": false, "_why": "official page shows no year; 2027 assumed"},
- "trent-msc-computer-science": {"verified": false, "_why": "official page shows no year; 2027 assumed"},
- "windsor-msc-computer-science-thesis": {"verified": false, "_why": "official page shows no year; 2027 assumed"},
- "hec-msc-data-science-business-analytics-thesis": {"verified": false, "_why": "official page shows no year; 2027 assumed"},
- "ets-maitrise-avec-memoire": {"verified": false, "_why": "official page shows no year; 2027 assumed"},
- "sherbrooke-maitrise-informatique-recherche": {"verified": false, "_why": "official page shows no year; 2027 assumed"},
- "em-deai": {"verified": false, "deadline_note_prefix": "Portal was offline after a ULB cybersecurity incident (17 Dec 2026) and the 18 Jan date could not be re-confirmed on 19 Dec; check the site. ", "_why": "QA spot-check could not re-confirm"},
-
- "eiffel-excellence": {"fit": "medium", "fit_note": "You can't apply directly: a French master's programme must admit you and nominate you to Campus France by 6 Jan 2027. Partial funding (allowance, no tuition).", "_why": "nomination-only, partial"},
- "em-unite-codas": {"fit": "medium", "fit_note": "Strong CS/data fit, but the English test score must be uploaded by 12 Jan 2027 and you have no IELTS yet.", "_why": "IELTS document deadline 12 Jan"},
- "dalhousie-mcsc-computer-science-thesis": {"fit": "medium", "_why": "funding not guaranteed"}
+ "polymtl-maitrise-recherche-genie-informatique": {
+  "verified": false,
+  "_why": "deadline page not fetched directly"
+ },
+ "brock-msc-computer-science-thesis": {
+  "verified": false,
+  "fit": "medium",
+  "_why": "site blocks fetching, date from search snippets; funding not guaranteed"
+ },
+ "clarendon-oxford": {
+  "verified": true,
+  "language": {
+   "required": "yes",
+   "when": "unknown",
+   "tests": [
+    "IELTS",
+    "Cambridge",
+    "Oxford Test of English",
+    "TOEFL"
+   ],
+   "ielts": "7.5 (7.0 each)",
+   "toefl": "110 iBT (L22 R24 S25 W24); TOEFL taken on/after 21 Jan 2026 not accepted yet",
+   "duolingo": null,
+   "moi_accepted": false,
+   "note": "Oxford 'higher level'. Take IELTS, not TOEFL: TOEFL tests from 21 Jan 2026 are not accepted until Oxford reviews the new format. Duolingo not accepted; waivers only at department discretion. Whether the score can follow the offer was not confirmed (application guide blocked).",
+   "source": "https://www.ox.ac.uk/admissions/graduate/courses/msc-advanced-computer-science"
+  },
+  "english_test": "IELTS 7.5 (7.0 each) / TOEFL 110 (no TOEFL from 21 Jan 2026) / C1-C2 191; no Duolingo",
+  "_why": "tester read the Oxford course page in a headless browser: 6 Jan 12:00 UK deadline confirmed, language rules filled"
+ },
+ "weidenfeld-hoffmann-oxford": {
+  "verified": false,
+  "language": {
+   "required": "yes",
+   "when": "unknown",
+   "tests": [
+    "IELTS",
+    "Cambridge",
+    "Oxford Test of English",
+    "TOEFL"
+   ],
+   "ielts": "7.5 (7.0 each)",
+   "toefl": "110 iBT (L22 R24 S25 W24); TOEFL taken on/after 21 Jan 2026 not accepted yet",
+   "duolingo": null,
+   "moi_accepted": false,
+   "note": "Oxford 'higher level'. Take IELTS, not TOEFL: TOEFL tests from 21 Jan 2026 are not accepted until Oxford reviews the new format. Duolingo not accepted; waivers only at department discretion. Whether the score can follow the offer was not confirmed (application guide blocked).",
+   "source": "https://www.ox.ac.uk/admissions/graduate/courses/msc-advanced-computer-science"
+  },
+  "english_test": "IELTS 7.5 (7.0 each) / TOEFL 110 (no TOEFL from 21 Jan 2026) / C1-C2 191; no Duolingo",
+  "_why": "tester read the Oxford course page in a headless browser: 6 Jan 12:00 UK deadline confirmed, language rules filled",
+  "same_application_as": "clarendon-oxford"
+ },
+ "master-mind-flanders": {
+  "verified": false,
+  "fit": "medium",
+  "_why": "agent note says not verified; partial grant"
+ },
+ "em-microscom": {
+  "verified": false,
+  "_why": "site returned 429; date from search snippets"
+ },
+ "great-scholarships-pakistan": {
+  "verified": false,
+  "_why": "British Council blocked; date from search snippets"
+ },
+ "concordia-mcompsc-computer-science-thesis": {
+  "verified": false,
+  "_why": "1 Mar vs 1 Jun conflict between sources"
+ },
+ "carleton-mcs-computer-science-thesis": {
+  "verified": false,
+  "_why": "official page shows no year; 2027 assumed"
+ },
+ "trent-msc-computer-science": {
+  "verified": false,
+  "_why": "official page shows no year; 2027 assumed"
+ },
+ "windsor-msc-computer-science-thesis": {
+  "verified": false,
+  "_why": "official page shows no year; 2027 assumed"
+ },
+ "hec-msc-data-science-business-analytics-thesis": {
+  "verified": false,
+  "_why": "official page shows no year; 2027 assumed"
+ },
+ "ets-maitrise-avec-memoire": {
+  "verified": false,
+  "_why": "official page shows no year; 2027 assumed"
+ },
+ "sherbrooke-maitrise-informatique-recherche": {
+  "verified": false,
+  "_why": "official page shows no year; 2027 assumed; French-taught: no English test, but French proof needed",
+  "language": {
+   "taught_in": "French"
+  }
+ },
+ "em-deai": {
+  "verified": false,
+  "deadline_note_prefix": "Portal was offline after a ULB cybersecurity incident (17 Dec 2026) and the 18 Jan date could not be re-confirmed on 19 Dec; check the site. ",
+  "_why": "QA spot-check could not re-confirm"
+ },
+ "eiffel-excellence": {
+  "fit": "medium",
+  "fit_note": "You can't apply directly: a French master's programme must admit you and nominate you to Campus France by 6 Jan 2027. Partial funding (allowance, no tuition).",
+  "_why": "nomination-only, partial"
+ },
+ "em-unite-codas": {
+  "fit": "medium",
+  "fit_note": "Strong CS/data fit, but the English test score must be uploaded by 12 Jan 2027 and you have no IELTS yet.",
+  "_why": "IELTS document deadline 12 Jan"
+ },
+ "dalhousie-mcsc-computer-science-thesis": {
+  "fit": "medium",
+  "_why": "funding not guaranteed"
+ },
+ "em-copernicus-cde": {
+  "fit": "low",
+  "fit_note": "Final-year undergraduates from outside Europe are not accepted (CDE FAQ), so she can only apply once her degree is complete; field is also geospatial.",
+  "_why": "lang_2 agent found the final-year exclusion in the CDE FAQ"
+ },
+ "cern-openlab-summer-student": {
+  "fit": "medium",
+  "_why": "requires enrolment through the summer; she graduates ~June 2027"
+ },
+ "mbzuai-mgrip-ugrip": {
+  "fit": "low",
+  "_why": "reported rule: must graduate after Sep 2027; unverified because MBZUAI blocks fetching"
+ },
+ "stipendium-hungaricum": {
+  "language": {
+   "when": "at_application",
+   "note": "Upload proof of English with the application by 15 Jan 2027: a test score or a letter that your degree was taught in English (UET letter). A declaration with the certificate by 1 Aug 2027 is only for applicants already waiting for test results."
+  },
+  "_why": "tester: call PDF 2027/28 s.3.2-3.3, proof is part of the application"
+ },
+ "chevening": {
+  "language": {
+   "required": "yes",
+   "when": "after_selection",
+   "note": "Chevening has no test of its own; you need an unconditional university offer (meeting its English requirement) by July 2027."
+  },
+  "_why": "consistency: test needed via host university"
+ },
+ "commonwealth-masters-scholarship": {
+  "language": {
+   "required": "yes",
+   "when": "after_selection",
+   "note": "CSC itself requires no IELTS, but the UK university's English requirement must be met for an unconditional offer."
+  },
+  "_why": "consistency with chevening"
+ },
+ "hec-overseas-scholarship-ms-phase3": {
+  "language": {
+   "required": "yes",
+   "when": "after_selection"
+  },
+  "_why": "HEC selects via HAT; host university requires IELTS/TOEFL for admission"
+ },
+ "cas-anso-scholarship-masters": {
+  "language": {
+   "required": "waivable"
+  },
+  "_why": "UCAS accepts 'other proof of English ability'"
+ },
+ "csc-chinese-university-program-type-b": {
+  "verified": false,
+  "language": {
+   "required": "waivable"
+  },
+  "deadline_note_prefix": "Tester could not find the 28 Feb date or agency no. 80001 on the UCAS call (it says 15 Nov 2026 - 15 Apr 2027, varies by country). ",
+  "_why": "tester could not confirm the 28 Feb date"
+ },
+ "ubco-msc-computer-science": {
+  "language": {
+   "moi_accepted": true
+  },
+  "_why": "note: test only for non-English-medium universities, no country list"
+ },
+ "em-emmbiome": {
+  "language": {
+   "ielts": null,
+   "toefl": null
+  },
+  "_why": "B2 level only, no scores"
+ },
+ "emjm-ediss": {
+  "fit_note": "Core data science/AI Erasmus programme. Book IELTS now: a test registration number is enough by 12 Jan; English-medium letters from Pakistan are not accepted.",
+  "_why": "master: kept high - registration number suffices, so not blocked like CoDaS"
+ },
+ "mbzuai-msc-scholarship": {
+  "fit": "medium",
+  "_why": "2027 round closed; only Fall 2028 realistic (same rule as Chevening)"
+ },
+ "ntu-global-connect-fellowship": {
+  "fit": "medium",
+  "_why": "'not yet graduated' catch, same as CERN enrolment rule"
+ },
+ "eth-ssrf": {
+  "category": "internship",
+  "_why": "summer research fellowship belongs with internships"
+ },
+ "ubc-msc-computer-science-thesis": {
+  "deadline_note": "Deadline for Sept 2027 (2027W) intake is 20 Dec 2026 (application + transcripts); referee letters due 15 Jan 2027. No need to contact a supervisor first; name faculty of interest in the application.",
+  "_why": "remove relative 'closes tomorrow'",
+  "fit_note": "Top CS department with the strongest guaranteed MSc package in the region; deadline is 20 Dec 2026. UBC's Pakistan page says an English-medium degree may replace the test."
+ },
+ "emjm-quarmen": {
+  "official_url": "https://www.master-quarmen.eu/",
+  "_why": "https works"
+ },
+ "uqo-maitrise-informatique-memoire": {
+  "language": {
+   "taught_in": "French"
+  },
+  "_why": "French-taught: no English test, but French proof needed"
+ },
+ "udem-maitrise-informatique": {
+  "language": {
+   "taught_in": "French"
+  },
+  "_why": "French-taught: no English test, but French proof needed"
+ },
+ "uqam-maitrise-informatique-memoire": {
+  "language": {
+   "taught_in": "French"
+  },
+  "_why": "French-taught: no English test, but French proof needed"
+ },
+ "laval-maitrise-informatique-memoire": {
+  "language": {
+   "taught_in": "French"
+  },
+  "_why": "French-taught: no English test, but French proof needed"
+ },
+ "inrs-maitrise-telecommunications": {
+  "language": {
+   "taught_in": "French"
+  },
+  "_why": "French-taught: no English test, but French proof needed"
+ },
+ "uqar-maitrise-informatique-recherche": {
+  "language": {
+   "taught_in": "French"
+  },
+  "_why": "French-taught: no English test, but French proof needed"
+ },
+ "uqac-maitrise-informatique-memoire": {
+  "language": {
+   "taught_in": "French"
+  },
+  "_why": "French-taught: no English test, but French proof needed"
+ },
+ "uqtr-maitrise-mathematiques-informatique-appliquees": {
+  "language": {
+   "taught_in": "French"
+  },
+  "_why": "French-taught: no English test, but French proof needed"
+ },
+ "umoncton-msc-informatique": {
+  "language": {
+   "taught_in": "French"
+  },
+  "_why": "French-taught: no English test, but French proof needed"
+ }
 }

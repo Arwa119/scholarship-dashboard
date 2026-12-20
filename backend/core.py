@@ -1,5 +1,6 @@
 """Shared logic: load data, compute status, pick the daily 'work on these next' list.
 Mirrors frontend/src/logic.js — keep the two in sync."""
+import re
 import json
 from datetime import date
 from pathlib import Path
@@ -43,3 +44,50 @@ def next_up(items, n=5, today=None):
     high = [s for s in live if s.get("fit") == "high"][:n]
     rest = [s for s in live if s.get("fit") == "medium"][:n - len(high)]
     return sorted(high + rest, key=lambda s: s["deadline"])
+
+
+# Language-test filters and one-line hint. Mirrors frontend/src/logic.js (LANG_FILTERS, langMatch, langHint).
+LANG_FILTERS = {
+    "none": "No English test needed",
+    "moi": "English-medium (MOI) letter accepted",
+    "duolingo": "Duolingo accepted",
+    "later": "Test can follow the offer",
+    "strict": "Only IELTS / TOEFL",
+    "unknown": "Not stated",
+}
+
+
+def lang_match(s, key):
+    L = s.get("language") or {}
+    tests = set(L.get("tests") or [])
+    return {
+        "none": L.get("required") == "no" and not L.get("taught_in"),
+        "moi": L.get("moi_accepted") is True,
+        "duolingo": "Duolingo" in tests,
+        "later": L.get("when") == "after_selection",
+        "strict": L.get("required") == "yes" and bool(tests) and tests <= {"IELTS", "TOEFL"}
+                  and L.get("moi_accepted") is not True,
+        "unknown": not L or L.get("required") in (None, "unknown"),
+    }.get(key, True)
+
+
+def lang_hint(s):
+    L = s.get("language") or {}
+    tests = L.get("tests") or []
+    if L.get("taught_in"):
+        return f"Taught in {L['taught_in']}: {L['taught_in']} proof needed, no English test"
+    if L.get("required") == "no":
+        return "No English test required (scores optional)" if tests else "No English test needed"
+    bits = []
+    if L.get("moi_accepted") is True:
+        bits.append("English-medium letter accepted")
+    if L.get("duolingo"):
+        m = re.search(r"\d+", str(L["duolingo"]))
+        bits.append(f"Duolingo {m.group() if m else L['duolingo']}")
+    if L.get("when") == "after_selection":
+        bits.append("test can follow the offer")
+    elif L.get("when") == "at_application" and L.get("moi_accepted") is not True:
+        bits.append("test score needed by the deadline")
+    if not bits and tests:
+        bits.append(" / ".join(tests[:2]) + " required")
+    return ", ".join(bits) or "Language rules: check the official page"

@@ -1,13 +1,13 @@
 # Record schema (research agents MUST follow exactly)
 
-Today is 2026-12-19. Output = a JSON array written with the Write tool (UTF-8) to the path given in your task.
+Today is 2026-12-20. Output = a JSON array written with the Write tool (UTF-8) to the path given in your task.
 
 ```json
 {
   "id": "kebab-case-unique-slug",
   "name": "Official programme/scholarship name",
   "provider": "Awarding body or coordinating university",
-  "category": "erasmus | masters | research | other",
+  "category": "erasmus | masters | research | internship | other",   // internship = summer/visiting research internship (non-degree)
   "country": "Host country or 'Multiple (EU)'",
   "levels": ["Masters"],            // any of: Masters, PhD, Research, Bachelor, Non-degree
   "funding": "Full | Partial | Fee waiver | Varies",
@@ -25,11 +25,25 @@ Today is 2026-12-19. Output = a JSON array written with the Write tool (UTF-8) t
   "fit": "high | medium | low",     // for the applicant profile below
   "fit_note": "one sentence why",
   "pakistan_eligible": true,
-  "tags": ["AI", "Data Science", "..."]
+  "tags": ["AI", "Data Science", "..."],
+  "language": {                     // REQUIRED on every record - read the official language/admissions page
+    "required": "yes | no | waivable | unknown", // waivable = test can be replaced by English-medium (MOI) letter/transcript
+    "when": "at_application | after_selection | not_required | unknown",
+                                    // at_application = score must be uploaded by the deadline;
+                                    // after_selection = conditional offer / submit before enrolment or visa
+    "tests": ["IELTS", "TOEFL", "Duolingo", "PTE", "Cambridge", "MOI"],  // every accepted proof, MOI = English-medium letter
+    "ielts": "6.5 overall (6.0 each) or null",
+    "toefl": "90 iBT or null",
+    "duolingo": "120 or null",      // ONLY if Duolingo English Test is explicitly accepted; give the minimum score
+    "moi_accepted": true,           // true / false / null (unknown). True only if the official page says an English-medium degree or MOI letter is accepted / waives the test, AND Pakistan qualifies (some list only native-English countries -> false)
+    "note": "one sentence, e.g. 'IELTS may be submitted until 30 June after a conditional offer'",
+    "source": "official URL where the language rule was read"
+  }
 }
 ```
 
 Rules
+- Language: read the actual official language-requirement page (programme page, graduate school English requirements, or call PDF). Never assume Duolingo or MOI is accepted. If the programme page defers to a university-wide page, follow it. Unknown = "unknown"/null.
 - `deadline`: if month is known but day is not, use the LAST day of the month and precision "month". If the current cycle already closed, give the expected next-cycle date with precision "estimated" (based on past pattern) and say so in deadline_note. Rolling/program-specific → precision "rolling" with the earliest realistic date for a Fall-2027 CS applicant if one exists, else null.
 - For Erasmus Mundus: the deadline is the one for SCHOLARSHIP applicants (non-EU). Note self-funded later rounds in deadline_note.
 - Only official sites count as verification (programme site, university, government, EACEA). Aggregators (mastersportal, opportunitiesforyouth, scholarship blogs) may be used for leads only, never as the verification source.
@@ -40,5 +54,5 @@ Rules
 # Applicant profile (for `fit`)
 Pakistani female, BSc Computer Science, UET Lahore (Sep 2023 – expected mid 2027), CGPA 3.93/4.00, top 1% of cohort.
 Experience: Software developer (LLM chatbots, React/Next.js frontends, FastAPI) Jan–Dec 2026; Mitacs Globalink research intern (ML / transfer learning for agriculture, Univ. of Guelph) Jul–Oct 2026; web/automation dev 2025; TA 2024–25.
-Interests: ML, deep learning, LLMs/AI agents, applied AI (health, agriculture), HCI/software. Target: fully funded Master's starting Fall 2027. No IELTS taken yet.
-Fit = high if the programme is CS/AI/data/software-centred and she is clearly eligible; medium if CS grads are accepted but the field is adjacent (geo, imaging, photonics, bio, law+AI, mechatronics) or eligibility has a catch; low if barely relevant or a blocker exists (needs work experience, PhD only, not open to Pakistanis, humanities-only).
+Interests: ML, deep learning, LLMs/AI agents, applied AI (health, agriculture), HCI/software. Target: fully funded Master's starting Fall 2027. No IELTS taken yet. UET Lahore teaches in English (MOI letter obtainable). Final-year undergrad during 2026-27; graduates ~June-July 2027.
+Internship fit: high if CS/AI research, funded (stipend or travel+housing), open to Pakistani undergrads/fresh grads in summer 2027 (watch for 'must be enrolled during the internship' rules - say so in fit_note). Fit = high if the programme is CS/AI/data/software-centred and she is clearly eligible; medium if CS grads are accepted but the field is adjacent (geo, imaging, photonics, bio, law+AI, mechatronics) or eligibility has a catch; low if barely relevant or a blocker exists (needs work experience, PhD only, not open to Pakistanis, humanities-only).

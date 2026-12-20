@@ -1,0 +1,645 @@
+[
+  {
+    "id": "kaust-vsrp-internship",
+    "name": "KAUST Visiting Student Research Program (VSRP) / Research Internship",
+    "provider": "King Abdullah University of Science and Technology (KAUST)",
+    "category": "internship",
+    "country": "Saudi Arabia",
+    "levels": [
+      "Research"
+    ],
+    "funding": "Full",
+    "funding_details": "USD 1,000 monthly stipend, private furnished housing (own bedroom and bathroom), round-trip airfare, access to labs and facilities.",
+    "deadline": null,
+    "deadline_precision": "rolling",
+    "opens": null,
+    "deadline_note": "Applications accepted all year round; start/end dates flexible (2-6 months). Decisions released as made. Apply 3-4 months before desired start; pick projects via the internship project search.",
+    "eligibility": "3rd-year-or-above STEM undergraduates or master's students, minimum GPA 3.5/4. Recent graduates eligible if the internship starts within one year of completing the degree. No nationality restriction; current PhD students, KAUST students/alumni excluded.",
+    "documents": [
+      "CV",
+      "Statement of purpose",
+      "English transcripts",
+      "1 faculty recommendation (KAUST contacts referee)",
+      "Passport (6+ months validity)",
+      "English test score (can be submitted later)"
+    ],
+    "english_test": "IELTS 6.5 (6.0 each) / TOEFL iBT (KAUST scale 4.5, 4 each) / PTE 64 / Duolingo 110 (100 each); scores may be sent after selection",
+    "official_url": "https://admissions.kaust.edu.sa/study/internships",
+    "source_urls": [
+      "https://admissions.kaust.edu.sa/study/internships",
+      "https://admissions.kaust.edu.sa/how-to-apply/entry-requirements",
+      "https://admissions.kaust.edu.sa/info-and-contact/faqs"
+    ],
+    "verified": true,
+    "fit": "high",
+    "fit_note": "Fully funded, strong AI/CS faculty, open to graduates within one year of degree so summer/fall 2027 works after June 2027 graduation; needs an English score (MOI not accepted, Duolingo is).",
+    "pakistan_eligible": true,
+    "tags": [
+      "AI",
+      "Machine Learning",
+      "Computer Science",
+      "Data Science",
+      "Rolling"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "after_selection",
+      "tests": [
+        "IELTS",
+        "TOEFL",
+        "PTE",
+        "Cambridge",
+        "Duolingo"
+      ],
+      "ielts": "6.5 overall (6.0 each)",
+      "toefl": "KAUST lists 4.5 overall (4 each) on new TOEFL scale",
+      "duolingo": "110 overall (100 each)",
+      "moi_accepted": false,
+      "note": "Scores can be submitted later but must meet minimums if successful; KAUST may provide a Duolingo token; exemption only for degrees from US/CA/UK/IE/AU/NZ, MOI certificates explicitly not accepted.",
+      "source": "https://admissions.kaust.edu.sa/study/internships"
+    }
+  },
+  {
+    "id": "oist-research-internship",
+    "name": "OIST Research Internship Program",
+    "provider": "Okinawa Institute of Science and Technology Graduate University (OIST)",
+    "category": "internship",
+    "country": "Japan",
+    "levels": [
+      "Research"
+    ],
+    "funding": "Full",
+    "funding_details": "Internship allowance JPY 2,400 per working day, one round-trip air ticket, furnished accommodation funded by OIST/the unit, shuttle pass and visa support. Application fee JPY 5,000 (non-refundable).",
+    "deadline": "2027-04-15",
+    "deadline_precision": "exact",
+    "opens": null,
+    "deadline_note": "Fall 2027 round: deadline 15 Apr 2027 23:59 JST, results mid-June 2027, placement 1 Oct 2027 - 31 Mar 2028 (4-6 months). Spring 2027 round (placement Apr-Sep 2027) closed 15 Oct 2026. Schedule marked tentative; no extensions.",
+    "eligibility": "Students in the last two years of a bachelor's, master's students, or bachelor's/master's graduates; current or graduated PhD students not eligible. Enrolled students need home-institution approval. Background must match the chosen OIST unit.",
+    "documents": [
+      "Transcripts and diplomas (or enrollment certificate)",
+      "Statement of purpose (max 250 words)",
+      "CV",
+      "1-3 recommendation letters from professorial faculty",
+      "Passport scan",
+      "ID photo",
+      "Application fee JPY 5,000"
+    ],
+    "english_test": "Not required",
+    "official_url": "https://www.oist.jp/admissions/research-internship/apply-research-internship",
+    "source_urls": [
+      "https://www.oist.jp/admissions/research-internship/apply-research-internship",
+      "https://www.oist.jp/admissions/research-internship"
+    ],
+    "verified": true,
+    "fit": "high",
+    "fit_note": "Graduates are explicitly eligible and OIST has ML/AI/neural computation units; fall 2027 placement (Oct-Mar) overlaps a Fall 2027 master's start, so timing is the main catch.",
+    "pakistan_eligible": true,
+    "tags": [
+      "AI",
+      "Machine Learning",
+      "Computational Neuroscience",
+      "Japan"
+    ],
+    "language": {
+      "required": "no",
+      "when": "not_required",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "OIST states an IELTS/TOEFL score is not required for the Research Internship application; may optionally be uploaded.",
+      "source": "https://www.oist.jp/admissions/research-internship/apply-research-internship"
+    }
+  },
+  {
+    "id": "mbzuai-mgrip-ugrip",
+    "name": "MBZUAI Global Research Internship Program (MGRIP, formerly UGRIP)",
+    "provider": "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)",
+    "category": "internship",
+    "country": "United Arab Emirates",
+    "levels": [
+      "Research"
+    ],
+    "funding": "Full",
+    "funding_details": "Reported as fully funded: airfare, accommodation, visa, health insurance, airport transfers and a stipend for the ~4-week on-campus programme in Abu Dhabi.",
+    "deadline": "2027-02-28",
+    "deadline_precision": "estimated",
+    "opens": "2027-01-01",
+    "deadline_note": "Official page blocks automated fetching; 28 Feb 2027 (5pm GST) and 1 Jan 2027 opening come from listings and match the 2025/2026 pattern (28 Feb). Programme reportedly ~7 Jun - 2 Jul 2027. Confirm on mbzuai.ac.ae/ugrip.",
+    "eligibility": "Undergraduate and (from 2027) master's STEM students worldwide, all nationalities. Listings for 2027 say applicants should be in the penultimate year with degree completion after September 2027, which would exclude a June 2027 graduate unless already enrolled in a master's.",
+    "documents": [
+      "CV",
+      "Transcript",
+      "Statement/essay answers",
+      "Recommendation",
+      "Proof of English (test or English-medium letter)"
+    ],
+    "english_test": "English proficiency proof; listings say an official university letter confirming English-taught and assessed programme is accepted",
+    "official_url": "https://www.mbzuai.ac.ae/ugrip",
+    "source_urls": [
+      "https://mbzuai.ac.ae/news/mbzuais-ugrip-draws-record-global-interest-with-projects-for-real-world-impact"
+    ],
+    "verified": false,
+    "fit": "medium",
+    "fit_note": "Pure AI programme and fully funded, but the reported 'graduation after Sept 2027' rule likely blocks a June 2027 graduate; worth checking when the page opens on 1 Jan 2027.",
+    "pakistan_eligible": true,
+    "tags": [
+      "AI",
+      "Machine Learning",
+      "NLP",
+      "Computer Vision",
+      "UAE"
+    ],
+    "language": {
+      "required": "waivable",
+      "when": "at_application",
+      "tests": [
+        "IELTS",
+        "TOEFL",
+        "MOI"
+      ],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Third-party listings report that an official letter on university letterhead confirming English-taught and assessed study is accepted; not confirmed on the official page (403).",
+      "source": "https://www.mbzuai.ac.ae/ugrip"
+    }
+  },
+  {
+    "id": "utokyo-utrip",
+    "name": "University of Tokyo Research Internship Program (UTRIP 2027)",
+    "provider": "Graduate School of Science, The University of Tokyo",
+    "category": "internship",
+    "country": "Japan",
+    "levels": [
+      "Research"
+    ],
+    "funding": "Partial",
+    "funding_details": "One-time GSS-UTRIP Scholarship of JPY 170,000 for Middle East applicants (JPY 140,000 for Asia) to cover airfare and daily expenses, plus free housing for the full 6-week stay.",
+    "deadline": "2026-12-25",
+    "deadline_precision": "exact",
+    "opens": "2026-11-12",
+    "deadline_note": "Application and recommender form both due 25 Dec 2026, 17:00 JST. Results early April 2027; six consecutive weeks in summer 2027.",
+    "eligibility": "Enrolled in a bachelor's (natural science or related field) at a university outside Japan, with at least one full year completed; priority to 3rd-year of 4-year programmes. Must return to the home programme after UTRIP. Note: hosted by the Graduate School of Science (physics, chemistry, biology, earth science, CS dept. included).",
+    "documents": [
+      "Personal statement (700-1000 words)",
+      "CV",
+      "Transcript with GPA",
+      "1 professor recommendation (online)",
+      "English test certificate if required",
+      "Up to 2 preferred labs"
+    ],
+    "english_test": "TOEFL or IELTS unless native speaker or 8 continuous years of English-medium education",
+    "official_url": "https://www.s.u-tokyo.ac.jp/en/utrip/apply-now/index.html",
+    "source_urls": [
+      "https://www.s.u-tokyo.ac.jp/en/utrip/apply-now/index.html",
+      "https://www.s.u-tokyo.ac.jp/en/utrip/financial-support/"
+    ],
+    "verified": true,
+    "fit": "low",
+    "fit_note": "Deadline in 5 days and the rule that interns must return to their bachelor's after UTRIP conflicts with a June 2027 graduation; also needs a recommender form by the same date.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "Natural Sciences",
+      "Japan",
+      "Summer"
+    ],
+    "language": {
+      "required": "waivable",
+      "when": "at_application",
+      "tests": [
+        "TOEFL",
+        "IELTS"
+      ],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Exempt if first language is English or 8 continuous years of English-medium education; no minimum scores stated; expired scores accepted with proof.",
+      "source": "https://www.s.u-tokyo.ac.jp/en/utrip/apply-now/index.html"
+    }
+  },
+  {
+    "id": "riken-cbs-summer-program",
+    "name": "RIKEN Center for Brain Science Summer Program 2027 (Internship plan)",
+    "provider": "RIKEN Center for Brain Science (CBS)",
+    "category": "internship",
+    "country": "Japan",
+    "levels": [
+      "Research"
+    ],
+    "funding": "Varies",
+    "funding_details": "Participants pay their own costs by default; travel and accommodation support may be granted to applicants without external funding or salary if requested at application.",
+    "deadline": "2027-01-08",
+    "deadline_precision": "exact",
+    "opens": "2026-11-09",
+    "deadline_note": "Applications 9 Nov 2026 - 8 Jan 2027, 09:00 JST; no late applications. Plan A internship 8 Jun - 5 Aug 2027 at Wako campus; Plan B lecture course 5-9 Jul 2027.",
+    "eligibility": "Anyone enrolled at an academic institution or company at application and throughout the programme (high school students excluded); gap-year applicants need a certificate from the institution they will attend. No nationality restriction; full on-site participation.",
+    "documents": [
+      "CV",
+      "Motivation letter (~500 words)",
+      "Internship project description (Plan A)",
+      "1 recommendation letter (uploaded by referee)",
+      "Financial support letter if requesting support"
+    ],
+    "english_test": "Not required (documents in English)",
+    "official_url": "https://cbs.riken.jp/en/summer/apply.html",
+    "source_urls": [
+      "https://cbs.riken.jp/en/summer/apply.html"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "Computational neuroscience / brain-inspired AI labs suit an ML background; enrolment must continue through Aug 2027, so she would need a certificate from her Fall 2027 master's institution; funding only on request.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Neuroscience",
+      "Computational Neuroscience",
+      "AI",
+      "Japan",
+      "Summer"
+    ],
+    "language": {
+      "required": "no",
+      "when": "not_required",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "No English test listed; all application documents must be in English.",
+      "source": "https://cbs.riken.jp/en/summer/apply.html"
+    }
+  },
+  {
+    "id": "academia-sinica-tiip",
+    "name": "Taiwan International Internship Program (TIIP 2027), Academia Sinica / TIGP",
+    "provider": "Academia Sinica, Taiwan International Graduate Program (TIGP)",
+    "category": "internship",
+    "country": "Taiwan",
+    "levels": [
+      "Research"
+    ],
+    "funding": "Partial",
+    "funding_details": "Past cycles: NTD 30,000/month (~USD 1,000) stipend for two months and airfare reimbursement (one-way up to USD 500 in 2025-26 materials); on-campus housing ~USD 140/month paid by intern.",
+    "deadline": "2027-01-15",
+    "deadline_precision": "exact",
+    "opens": "2026-12-28",
+    "deadline_note": "Application portal open 28 Dec 2026 00:00 - 15 Jan 2027 23:59 Taiwan time (UTC+8); opening postponed for security upgrades. Internship two months between May and August 2027.",
+    "eligibility": "Outstanding international undergraduates and master's students; previous cycle wording targeted students who would hold a BS by August of the internship year (pre-doctoral). 2027 criteria are on a Notion page that could not be read. Fields mostly life, physical and mathematical sciences plus TIGP programmes such as Bioinformatics and Social Networks & Human-Centered Computing.",
+    "documents": [
+      "Online application",
+      "CV",
+      "Transcripts",
+      "Referee letters (contact referees early)",
+      "Mentor choices from the mentor list"
+    ],
+    "english_test": "Unknown (2027 criteria page not readable)",
+    "official_url": "https://tigpsip.apps.sinica.edu.tw/pageProgram.php",
+    "source_urls": [
+      "https://tigpsip.apps.sinica.edu.tw/pageProgram.php",
+      "https://tigpsip.apps.sinica.edu.tw/pageEligibility.php",
+      "https://dia.sinica.edu.tw/posts/188073"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "Designed as a pre-PhD pipeline that accepts graduating seniors and funds a stipend; CS fit depends on finding an Institute of Information Science / bioinformatics mentor on the list.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Bioinformatics",
+      "Data Science",
+      "Human-Centered Computing",
+      "Taiwan",
+      "Summer"
+    ],
+    "language": {
+      "required": "unknown",
+      "when": "unknown",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "English requirement for 2027 is on a JavaScript-only Notion page that could not be read.",
+      "source": "https://as-dia.notion.site/TIIP-2027-Eligibility-Criteria-41d660c36c1980639903e2ead827bfff"
+    }
+  },
+  {
+    "id": "ntu-global-connect-fellowship",
+    "name": "NTU Singapore Global Connect Fellowship (GCF) Summer 2027",
+    "provider": "Nanyang Technological University (NTU Singapore)",
+    "category": "internship",
+    "country": "Singapore",
+    "levels": [
+      "Research"
+    ],
+    "funding": "Full",
+    "funding_details": "SGD 5,000 fellowship (incl. SGD 2,000 settling-in award) expected to cover flight, visa and fees, plus complimentary housing on NTU's Yunnan Garden campus for the 2-month placement.",
+    "deadline": "2027-02-15",
+    "deadline_precision": "exact",
+    "opens": "2027-01-15",
+    "deadline_note": "Application period 15 Jan - 15 Feb 2027; fixed placement 1 Jul - 31 Aug 2027; results by end May 2027.",
+    "eligibility": "Final-year bachelor's or master's (by research) students graduating in 2027 or 2028, preferably STEM, with good GPA and strong interest in a PhD at NTU. FAQ: only students who have not yet graduated are eligible. No nationality restriction stated; nominated and self-applying students both accepted.",
+    "documents": [
+      "Online application",
+      "English transcripts",
+      "Passport",
+      "Photo",
+      "Statement of purpose",
+      "2-3 minute motivation video",
+      "Academic referee letters (optional)"
+    ],
+    "english_test": "Not required",
+    "official_url": "https://www.ntu.edu.sg/about-us/global/global-connect-fellowship",
+    "source_urls": [
+      "https://www.ntu.edu.sg/about-us/global/global-connect-fellowship",
+      "https://www.ntu.edu.sg/about-us/global/global-connect-fellowship/programme-details",
+      "https://www.ntu.edu.sg/about-us/global/global-connect-fellowship/faqs",
+      "https://www.ntu.edu.sg/about-us/global/global-connect-fellowship/how-to-apply"
+    ],
+    "verified": true,
+    "fit": "high",
+    "fit_note": "Explicitly for final-year students graduating in 2027, generous funding and no English test; catch is the 'not yet graduated' rule if her degree is conferred before July 2027, and it is a PhD-recruitment pipeline.",
+    "pakistan_eligible": true,
+    "tags": [
+      "AI",
+      "Computer Science",
+      "Data Science",
+      "Singapore",
+      "Summer"
+    ],
+    "language": {
+      "required": "no",
+      "when": "not_required",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "FAQ states an English proficiency certificate, GRE and TOEFL are not required; transcripts must be in English.",
+      "source": "https://www.ntu.edu.sg/about-us/global/global-connect-fellowship/faqs"
+    }
+  },
+  {
+    "id": "westlake-summer-research-internship",
+    "name": "Westlake University Summer Research Internship",
+    "provider": "Westlake University (Hangzhou)",
+    "category": "internship",
+    "country": "China",
+    "levels": [
+      "Research"
+    ],
+    "funding": "Partial",
+    "funding_details": "Application, programme and on-campus housing fees waived; living allowance RMB 1,760 (2026). Interns pay visa, health insurance and travel.",
+    "deadline": "2027-03-31",
+    "deadline_precision": "estimated",
+    "opens": null,
+    "deadline_note": "2027 call not yet published. 2026: applications 2 Feb - 31 Mar 2026 (Beijing time), programme 13 Jul - 14 Aug 2026; 2025 closed 14 Apr. Expect ~Feb-Mar 2027 window.",
+    "eligibility": "Non-Chinese citizens who are current undergraduate/graduate students expecting to graduate in 2027 or 2028, or who have already graduated with a bachelor's or master's (2026 call). Projects in Schools of Engineering (incl. AI, deep learning, medical AI, computer vision), Science, Life Sciences, Medicine.",
+    "documents": [
+      "Passport copy",
+      "Diplomas or proof of impending graduation",
+      "Transcripts",
+      "Evidence of English proficiency (IELTS/TOEFL etc.)",
+      "List/abstracts of publications or proof of academic ability"
+    ],
+    "english_test": "Evidence of English proficiency (IELTS, TOEFL, etc.); no minimum score stated",
+    "official_url": "https://en.westlake.edu.cn/PDF/Westlake_University_2026_Summer_Research_Internship.pdf",
+    "source_urls": [
+      "https://en.westlake.edu.cn/PDF/Westlake_University_2026_Summer_Research_Internship.pdf"
+    ],
+    "verified": false,
+    "fit": "high",
+    "fit_note": "Recent graduates explicitly eligible and 2026 list had AI agents, generative models and medical LLM projects; only partly funded (no airfare) and 2027 dates not yet announced.",
+    "pakistan_eligible": true,
+    "tags": [
+      "AI",
+      "Deep Learning",
+      "Medical AI",
+      "Computer Vision",
+      "China",
+      "Summer"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "at_application",
+      "tests": [
+        "IELTS",
+        "TOEFL"
+      ],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "2026 call lists 'Evidence of English language proficiency (IELTS, TOEFL, etc.)' as a required document without minimum scores or mention of MOI.",
+      "source": "https://en.westlake.edu.cn/PDF/Westlake_University_2026_Summer_Research_Internship.pdf"
+    }
+  },
+  {
+    "id": "gist-global-intern-program",
+    "name": "GIST Global Intern Program (GIP)",
+    "provider": "Gwangju Institute of Science and Technology (GIST)",
+    "category": "internship",
+    "country": "South Korea",
+    "levels": [
+      "Research"
+    ],
+    "funding": "Full",
+    "funding_details": "Half of round-trip airfare, dormitory accommodation, stipend (amount not published), plus Korean language/culture classes and lectures for the 8-week summer lab placement.",
+    "deadline": "2027-02-28",
+    "deadline_precision": "estimated",
+    "opens": "2027-02-01",
+    "deadline_note": "2026 window was 2-27 Feb 2026 (KST); 2027 window not yet posted, expected early-late Feb 2027.",
+    "eligibility": "International undergraduate seniors or master's students with GPA 3.0/4.5 or equivalent. Must hold enrollment/graduation certificate; open to all nationalities.",
+    "documents": [
+      "Diploma or certificate of enrollment/graduation",
+      "English transcripts",
+      "1 recommendation letter",
+      "English test or MOI certificate",
+      "Research plan with 2 preferred labs",
+      "Passport copy"
+    ],
+    "english_test": "TOEFL iBT 80 or equivalent; waived with certificate that medium of instruction is English",
+    "official_url": "https://www.gist.ac.kr/ipa/html/sub03/030101.html",
+    "source_urls": [
+      "https://www.gist.ac.kr/ipa/html/sub03/030101.html",
+      "https://www.gist.ac.kr/ipa/html/sub03/030102.html"
+    ],
+    "verified": false,
+    "fit": "high",
+    "fit_note": "Final-year undergrads are the target group, MOI letter waives English, strong AI/EECS labs; 2027 window and stipend amount not yet confirmed and enrolment status during summer should be checked.",
+    "pakistan_eligible": true,
+    "tags": [
+      "AI",
+      "Computer Science",
+      "EECS",
+      "South Korea",
+      "Summer"
+    ],
+    "language": {
+      "required": "waivable",
+      "when": "at_application",
+      "tests": [
+        "TOEFL",
+        "MOI"
+      ],
+      "ielts": null,
+      "toefl": "80 iBT",
+      "duolingo": null,
+      "moi_accepted": true,
+      "note": "Waived if from an English-speaking country or the home university's medium of instruction is English (certificate accepted in place of test).",
+      "source": "https://www.gist.ac.kr/ipa/html/sub03/030101.html"
+    }
+  },
+  {
+    "id": "utokyo-utsip-kashiwa",
+    "name": "University of Tokyo Summer Internship Program in Kashiwa (UTSIP Kashiwa 2027, Program B)",
+    "provider": "Graduate School of Frontier Sciences, The University of Tokyo",
+    "category": "internship",
+    "country": "Japan",
+    "levels": [
+      "Research"
+    ],
+    "funding": "Partial",
+    "funding_details": "UTSIP scholarship JPY 130,000, designated accommodation and health insurance provided; non-refundable participation fee JPY 70,000.",
+    "deadline": "2027-01-13",
+    "deadline_precision": "exact",
+    "opens": null,
+    "deadline_note": "Application deadline 13 Jan, 17:00 JST (page gives no year; 2027 cycle). Programme 21 Jun - 6 Aug 2027 at Kashiwa campus; confirmation of participation due 13 Feb.",
+    "eligibility": "Undergraduates at an overseas university who remain undergraduates for the entire programme and have not completed their bachelor's; should be considering graduate study in Japan. ~14 places. Host departments include Information Technology and Computational Biology and Medical Sciences.",
+    "documents": [
+      "Online application documents",
+      "Confirmation of participation (13 Feb)",
+      "Health certificate (late April)",
+      "Visa documents if needed"
+    ],
+    "english_test": "Not stated",
+    "official_url": "https://www.k.u-tokyo.ac.jp/en/education/for_undergraduate/utsip/",
+    "source_urls": [
+      "https://www.k.u-tokyo.ac.jp/en/education/for_undergraduate/utsip/"
+    ],
+    "verified": true,
+    "fit": "low",
+    "fit_note": "Requires undergraduate status until 6 Aug 2027 and degree not completed, which conflicts with a June-July 2027 graduation; net funding is modest.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Information Technology",
+      "Computational Biology",
+      "Japan",
+      "Summer"
+    ],
+    "language": {
+      "required": "unknown",
+      "when": "unknown",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "The programme page states no English test requirement; confirm in the application guidelines.",
+      "source": "https://www.k.u-tokyo.ac.jp/en/education/for_undergraduate/utsip/"
+    }
+  },
+  {
+    "id": "taiwan-teep-internships",
+    "name": "Taiwan Experience Education Program (TEEP) internships",
+    "provider": "Ministry of Education, Taiwan (hosted by individual Taiwanese universities)",
+    "category": "internship",
+    "country": "Taiwan",
+    "levels": [
+      "Non-degree"
+    ],
+    "funding": "Varies",
+    "funding_details": "MOE-mandated minimum stipend NTD 15,000/month; actual amount, housing and airfare set by each host programme (some cover airfare, many do not).",
+    "deadline": null,
+    "deadline_precision": "rolling",
+    "opens": null,
+    "deadline_note": "Each host university/lab posts its own call on the TEEP portal; 2026 calls mostly closed around May-June for summer placements, so expect spring 2027 calls for summer 2027.",
+    "eligibility": "International students for short-term (typically 2-3 month) lab or industry internships at Taiwanese universities; criteria (enrolment, year, field) set per programme. Pakistan is a New Southbound Policy country that TEEP targets, but check each call.",
+    "documents": [
+      "Per host programme (typically CV, transcript, motivation letter, recommendation)"
+    ],
+    "english_test": "Varies by programme; none set at portal level",
+    "official_url": "https://teep.studyintaiwan.org/",
+    "source_urls": [
+      "https://teep.studyintaiwan.org/"
+    ],
+    "verified": false,
+    "fit": "medium",
+    "fit_note": "Many CS/AI lab placements and fresh graduates often accepted, but funding is modest and quality varies by host; deadlines are programme-specific.",
+    "pakistan_eligible": true,
+    "tags": [
+      "AI",
+      "Computer Science",
+      "Taiwan",
+      "Rolling"
+    ],
+    "language": {
+      "required": "unknown",
+      "when": "unknown",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "The TEEP portal sets no language requirement; each host programme states its own.",
+      "source": "https://teep.studyintaiwan.org/"
+    }
+  },
+  {
+    "id": "hkust-summer-ug-research",
+    "name": "HKUST Summer UG Research Program 2027",
+    "provider": "The Hong Kong University of Science and Technology (HKUST)",
+    "category": "internship",
+    "country": "Hong Kong",
+    "levels": [
+      "Non-degree"
+    ],
+    "funding": "Varies",
+    "funding_details": "Self-funded: application fee HKD 200, programme fee HKD 17,700 (housing, visa, insurance, activities) and tuition HKD 21,600 for a 3-credit research course (tuition waived only for nominated exchange students). No scholarship listed.",
+    "deadline": "2027-02-15",
+    "deadline_precision": "exact",
+    "opens": "2027-01-01",
+    "deadline_note": "Online application opens early Jan 2027, closes 15 Feb 2027; non-nominated students must submit an expression of interest by 5 Feb 2027. Programme 14 Jun - 6 Aug 2027.",
+    "eligibility": "Full-time undergraduates at overseas non-Chinese institutions, at least 2 years completed, CGPA 3.0/4.0, age 18+. Non-nominated applicants need an endorsement form signed by their home institution.",
+    "documents": [
+      "Transcript",
+      "Personal statement",
+      "Resume",
+      "Passport copy",
+      "Home-institution endorsement form (if not nominated)"
+    ],
+    "english_test": "Only if home institution's language of instruction is not English",
+    "official_url": "https://summercampus.hkust.edu.hk/node/41",
+    "source_urls": [
+      "https://summercampus.hkust.edu.hk/node/41",
+      "https://summercampus.hkust.edu.hk/node/32"
+    ],
+    "verified": true,
+    "fit": "low",
+    "fit_note": "Costs about USD 5,000 with no funding and requires full-time undergraduate status; only worthwhile with external funding.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "Engineering",
+      "Hong Kong",
+      "Summer",
+      "Self-funded"
+    ],
+    "language": {
+      "required": "waivable",
+      "when": "at_application",
+      "tests": [
+        "MOI"
+      ],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": true,
+      "note": "Proof of English proficiency required only if the home institution's language of instruction is not English (then HKUST's admission requirement applies).",
+      "source": "https://summercampus.hkust.edu.hk/node/41"
+    }
+  }
+]

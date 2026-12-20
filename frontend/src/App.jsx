@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { daysLeft, status, nextUp, sortItems, parseDate, matches } from './logic.js'
+import { daysLeft, status, nextUp, sortItems, parseDate, matches, LANG_FILTERS, langMatch, langHint } from './logic.js'
 
 const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d } catch { return d } }
 const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)) } catch { /* private mode */ } }
@@ -9,6 +9,7 @@ const CATS = [
   ['erasmus', 'Erasmus Mundus'],
   ['masters', "Master's funding"],
   ['research', 'Research & PhD'],
+  ['internship', 'Internships & schools'],
   ['other', 'Other funding'],
 ]
 const CAT_LABEL = Object.fromEntries(CATS)
@@ -47,6 +48,45 @@ function DueDate({ s }) {
   )
 }
 
+const WHEN = {
+  at_application: 'Score must be submitted with the application',
+  after_selection: 'Can be submitted after selection / with a conditional offer',
+  not_required: 'No English test required',
+}
+function Language({ s }) {
+  const L = s.language
+  if (!L) return <p>{s.english_test || 'Not stated on the official page.'}</p>
+  const tests = L.tests || []
+  const score = (k, label) => L[k] && <span className="score"><b>{label}</b> {L[k]}</span>
+  // "not accepted" only when the official text says so; silence is "not listed"
+  const detNo = /duolingo[^.]*not|not[^.]*duolingo/i.test(`${L.note || ''} ${s.english_test || ''}`)
+  const first = L.taught_in ? `Taught in ${L.taught_in}: no English test, but you need ${L.taught_in} proficiency`
+    : L.required === 'no' ? 'No English test required'
+    : L.required === 'waivable' && L.moi_accepted === true && L.when === 'at_application' ? 'Test score or English-medium letter needed with the application'
+    : WHEN[L.when] || 'When the score is due is not stated'
+  return (
+    <div className="lang">
+      <p className={`lang-when when-${L.when}`}>
+        {first}
+      </p>
+      {L.required !== 'no' && (
+        <p className="scores">
+          {score('ielts', 'IELTS')}{score('toefl', 'TOEFL')}
+          {L.duolingo ? score('duolingo', 'Duolingo') : <span className="score no"><b>Duolingo</b> {detNo ? 'not accepted' : 'not listed'}</span>}
+          {tests.filter((t) => !['IELTS', 'TOEFL', 'Duolingo', 'MOI'].includes(t)).map((t) => <span key={t} className="score"><b>{t}</b> accepted</span>)}
+        </p>
+      )}
+      {L.required !== 'no' && (
+        <p>English-medium (MOI) letter from your university:{' '}
+          <strong>{L.moi_accepted === true ? 'accepted instead of a test' : L.moi_accepted === false ? 'not accepted' : 'not stated'}</strong>
+        </p>
+      )}
+      {L.note && <p className="muted">{L.note}</p>}
+      {L.source && <p className="muted small"><a href={L.source} target="_blank" rel="noreferrer">Language rule source ↗</a></p>}
+    </div>
+  )
+}
+
 function Detail({ s, done, toggle }) {
   const st = status(s)
   return (
@@ -63,7 +103,8 @@ function Detail({ s, done, toggle }) {
         {s.deadline_note && <p className="muted">{s.deadline_note}</p>}
         <h4>Eligibility</h4>
         <p>{s.eligibility}</p>
-        {s.english_test && (<><h4>English test</h4><p>{s.english_test}</p></>)}
+        <h4>English language</h4>
+        <Language s={s} />
         {s.fit_note && (<><h4>Fit for you</h4><p>{s.fit_note}</p></>)}
       </div>
       <aside className="detail-side">
@@ -98,6 +139,7 @@ export default function App() {
   const [fit, setFit] = useState('all')
   const [funding, setFunding] = useState('all')
   const [country, setCountry] = useState('all')
+  const [lang, setLang] = useState('all')
   const [month, setMonth] = useState(null)
   const [sort, setSort] = useState('deadline')
   const [order, setOrder] = useState('asc')
@@ -129,10 +171,11 @@ export default function App() {
     if (fit !== 'all' && s.fit !== fit) return false
     if (funding !== 'all' && s.funding !== funding) return false
     if (country !== 'all' && s.country !== country) return false
+    if (lang !== 'all' && !langMatch(s, lang)) return false
     if (skip !== 'month' && month && (!s.deadline || monthKey(s.deadline) !== month)) return false
     return matches(s, q)
   }
-  const deps = [all, q, cat, st, fit, funding, country, month, showClosed, hideLow]
+  const deps = [all, q, cat, st, fit, funding, country, lang, month, showClosed, hideLow]
 
   const rows = useMemo(() => sortItems(all.filter((s) => pass(s)), sort, order), [...deps, sort, order])
 
@@ -161,7 +204,7 @@ export default function App() {
   }, [all, top])
 
   const reset = () => {
-    setQ(''); setCat('all'); setSt('all'); setFit('all'); setHideLow(true); setFunding('all'); setCountry('all'); setMonth(null)
+    setQ(''); setCat('all'); setSt('all'); setFit('all'); setHideLow(true); setFunding('all'); setCountry('all'); setLang('all'); setMonth(null)
   }
 
   if (error) return <main className="wrap"><p className="empty">Couldn't load scholarships.json ({error}).</p></main>
@@ -173,7 +216,7 @@ export default function App() {
         <div>
           <p className="eyebrow">Fall 2027 intake · {data.count} opportunities · checked {fmt(data.generated)}</p>
           <h1>Scholarship desk</h1>
-          <p className="sub">Fully funded master's, Erasmus Mundus programmes and research awards for a CS graduate, with deadlines checked on the official pages.</p>
+          <p className="sub">Fully funded master's, Erasmus Mundus, government awards and summer research internships open to Pakistani CS students, with deadlines checked on the official pages.</p>
         </div>
         <dl className="stats">
           {stats.map(([k, v]) => (<div key={k}><dt>{k}</dt><dd>{v}</dd></div>))}
@@ -253,6 +296,12 @@ export default function App() {
               {countries.map((c) => <option key={c}>{c}</option>)}
             </select>
           </label>
+          <label>English test
+            <select value={lang} onChange={(e) => setLang(e.target.value)}>
+              <option value="all">Any</option>
+              {Object.entries(LANG_FILTERS).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
+            </select>
+          </label>
           <label>Sort
             <select value={sort} onChange={(e) => setSort(e.target.value)}>
               <option value="deadline">Deadline</option><option value="fit">Fit</option><option value="name">Name</option>
@@ -278,7 +327,7 @@ export default function App() {
               <div key={s.id} id={`row-${s.id}`} role="listitem" className={`row ${isOpen ? 'expanded' : ''} ${x === 'closed' ? 'is-closed' : ''}`}>
                 <button className="tr" aria-expanded={isOpen} onClick={() => setOpen(isOpen ? null : s.id)}>
                   <span className="c-date"><DueDate s={s} /></span>
-                  <span className="c-name"><b>{s.name}</b><small>{s.provider} · {s.country}</small></span>
+                  <span className="c-name"><b>{s.name}</b><small>{s.provider} · {s.country}</small><small className="lang-hint">{langHint(s)}</small></span>
                   <span className={`c-cat pill c-${s.category}`}>{CAT_LABEL[s.category]}</span>
                   <span className="c-fund">{s.funding}</span>
                   <span className={`c-fit fit-${s.fit}`}><i />{s.fit}</span>

@@ -1,0 +1,747 @@
+[
+ {
+  "id": "aga-khan-foundation-isp",
+  "name": "Aga Khan Foundation International Scholarship Programme (ISP)",
+  "provider": "Aga Khan Foundation (AKDN)",
+  "category": "masters",
+  "country": "Multiple countries",
+  "levels": [
+   "Masters",
+   "PhD"
+  ],
+  "funding": "Partial",
+  "funding_details": "Tuition and living costs for the full master's; awarded as 50% grant / 50% loan (loan repaid with service charge from 6 months after graduation, guarantor required). International travel not covered.",
+  "deadline": "2027-03-31",
+  "deadline_precision": "estimated",
+  "opens": null,
+  "deadline_note": "Official page: 2026-27 cycle closed, 'next cycle will open in early 2027'. No closing date published; past cycles closed ~31 March (aggregator pattern, unverified). Applications go through AKF Pakistan local ISP contact, who may set its own date.",
+  "eligibility": "Nationals of listed developing countries incl. Pakistan; excellent academic record, demonstrated financial need, admission to a reputable postgraduate programme, multi-source funding plan. Master's priority; preference for those under 30. Must be in first year of study.",
+  "documents": [
+   "Application form (via AKF Pakistan)",
+   "Transcripts",
+   "Admission letter or applications in progress",
+   "Financial need documentation",
+   "Reference letters",
+   "Funding plan",
+   "Guarantor details"
+  ],
+  "english_test": "Not specified by AKF; host university requirements apply",
+  "official_url": "https://the.akdn/en/international-scholarships",
+  "source_urls": [
+   "https://the.akdn/en/international-scholarships"
+  ],
+  "verified": false,
+  "fit": "medium",
+  "fit_note": "Pakistan explicitly eligible and any field allowed, but half the award is a loan and it is need-based.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Foundation",
+   "Need-based",
+   "Loan-grant",
+   "Pakistan"
+  ],
+  "language": {
+   "required": "unknown",
+   "when": "unknown",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "AKF sets no test itself; the host university's English requirement applies.",
+   "source": "https://the.akdn/en/international-scholarships"
+  }
+ },
+ {
+  "id": "adb-japan-scholarship-program",
+  "name": "Asian Development Bank-Japan Scholarship Program (ADB-JSP)",
+  "provider": "Asian Development Bank / Government of Japan",
+  "category": "masters",
+  "country": "Multiple (Asia-Pacific; 17 institutions in Japan)",
+  "levels": [
+   "Masters"
+  ],
+  "funding": "Full",
+  "funding_details": "Full tuition, monthly subsistence incl. housing, books, medical insurance and travel at one of 27 partner institutions.",
+  "deadline": null,
+  "deadline_precision": "rolling",
+  "opens": null,
+  "deadline_note": "No central deadline; apply via the chosen partner institution, each with its own date (often Dec-Mar for Fall entry).",
+  "eligibility": "Citizens of ADB borrowing members incl. Pakistan; bachelor's with excellent record; at least 2 years full-time professional work experience after the degree at time of application; under 35 typically.",
+  "documents": [
+   "Partner-institution application",
+   "JSP information sheet",
+   "Transcripts",
+   "Reference letters",
+   "Employment certificate",
+   "English proficiency proof"
+  ],
+  "english_test": "Required; set by partner institution",
+  "official_url": "https://www.adb.org/work-with-us/careers/japan-scholarship-program",
+  "source_urls": [
+   "https://www.adb.org/work-with-us/careers/japan-scholarship-program"
+  ],
+  "verified": false,
+  "fit": "low",
+  "fit_note": "Blocker for Fall 2027: requires 2 years of post-degree full-time work experience; revisit after ~2029.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Multilateral",
+   "Japan",
+   "Work experience required"
+  ],
+  "language": {
+   "required": "yes",
+   "when": "at_application",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "ADB requires English proficiency; accepted tests depend on the partner institution.",
+   "source": "https://www.adb.org/work-with-us/careers/japan-scholarship-program"
+  }
+ },
+ {
+  "id": "eeml-summer-school-2027",
+  "name": "Eastern European Machine Learning Summer School (EEML 2027)",
+  "provider": "EEML (Brasov, Romania)",
+  "category": "internship",
+  "country": "Romania",
+  "levels": [
+   "Non-degree"
+  ],
+  "funding": "Varies",
+  "funding_details": "Registration ~100 EUR for students (2026) covers meals; travel grants for those without institutional support waive the fee and can cover travel fully or partially, plus dorm accommodation if needed.",
+  "deadline": "2027-03-31",
+  "deadline_precision": "estimated",
+  "opens": null,
+  "deadline_note": "EEML 2027 confirmed for 12-17 July 2027 in Brasov; call not yet published. 2026 deadline was 31 March 2026 23:59 AoE.",
+  "eligibility": "Open to applicants from all over the world; student status or ML expertise not required. Selection on CV, research statement and extended abstract.",
+  "documents": [
+   "CV (PDF)",
+   "Research interests statement (500-2000 chars)",
+   "Extended abstract (max 2 pages)",
+   "Travel grant request (optional)"
+  ],
+  "english_test": "Not required",
+  "official_url": "https://www.eeml.eu/",
+  "source_urls": [
+   "https://www.eeml.eu/",
+   "https://www.eeml.eu/previous-editions/eeml2026/application",
+   "https://www.eeml.eu/previous-editions/eeml2026/registration"
+  ],
+  "verified": false,
+  "fit": "high",
+  "fit_note": "Top-tier ML school open worldwide with travel grants; July 2027 timing fits after graduation.",
+  "pakistan_eligible": true,
+  "tags": [
+   "AI",
+   "Machine Learning",
+   "Summer school",
+   "Travel grant"
+  ],
+  "language": {
+   "required": "no",
+   "when": "not_required",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "No language test; school taught in English.",
+   "source": "https://www.eeml.eu/previous-editions/eeml2026/application"
+  }
+ },
+ {
+  "id": "oxml-2027-scholarship",
+  "name": "Oxford Machine Learning Summer School (OxML 2027) - registration scholarships",
+  "provider": "AI for Global Goals / OxML",
+  "category": "internship",
+  "country": "United Kingdom",
+  "levels": [
+   "Non-degree"
+  ],
+  "funding": "Fee waiver",
+  "funding_details": "Full or partial registration-fee scholarships for applicants needing financial support (student fees GBP 200 online / 550 in Oxford). Travel and accommodation not covered.",
+  "deadline": null,
+  "deadline_precision": "unknown",
+  "opens": null,
+  "deadline_note": "No deadline published; scholarship form open (forms.gle link on FAQ). Programmes: Foundation Models 3-4 & 10-11 June 2027 (online); Biomedical AI 10-12 Aug; Frontier AI 13-15 Aug 2027.",
+  "eligibility": "Professionals, researchers, students worldwide; student rate needs full-time status and a current academic reference. Scholarships judged on experience, course fit and financial need.",
+  "documents": [
+   "Registration form",
+   "Academic reference (students)",
+   "CV (optional)",
+   "Scholarship form"
+  ],
+  "english_test": "Not required",
+  "official_url": "https://www.oxfordml.school/",
+  "source_urls": [
+   "https://www.oxfordml.school/",
+   "https://www.oxfordml.school/2027/register",
+   "https://www.oxfordml.school/faq"
+  ],
+  "verified": false,
+  "fit": "medium",
+  "fit_note": "Online track is cheap and accessible; in-person scholarship covers fee only, not travel/visa.",
+  "pakistan_eligible": true,
+  "tags": [
+   "AI",
+   "LLMs",
+   "Health AI",
+   "Summer school",
+   "Online"
+  ],
+  "language": {
+   "required": "no",
+   "when": "not_required",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "No language test mentioned.",
+   "source": "https://www.oxfordml.school/2027/register"
+  }
+ },
+ {
+  "id": "lxmls-2027",
+  "name": "Lisbon Machine Learning School (LxMLS 2027)",
+  "provider": "Instituto Superior Tecnico / IT / Unbabel / ELLIS Unit Lisbon",
+  "category": "internship",
+  "country": "Portugal",
+  "levels": [
+   "Non-degree"
+  ],
+  "funding": "Varies",
+  "funding_details": "Student fee ~EUR 400 (2026). Limited sponsor scholarships cover the registration fee and may reimburse travel/lodging up to the grant amount.",
+  "deadline": "2027-05-08",
+  "deadline_precision": "estimated",
+  "opens": null,
+  "deadline_note": "2027 edition not yet announced. 2026: deadline 8 May 2026, school 20-25 July 2026; 2025 deadline ~end April. Expect spring 2027 deadline, July school.",
+  "eligibility": "Graduate students, researchers and CS students interested in ML/NLP worldwide; basic math and programming assumed. ~30% acceptance. Requesting a scholarship may lower acceptance odds.",
+  "documents": [
+   "Online application form",
+   "CV",
+   "Motivation",
+   "Scholarship request (optional)"
+  ],
+  "english_test": "Not required",
+  "official_url": "https://lxmls.github.io/2026/",
+  "source_urls": [
+   "https://lxmls.github.io/2026/"
+  ],
+  "verified": false,
+  "fit": "high",
+  "fit_note": "Strong NLP/LLM-focused school matching her LLM interests; scholarship for worldwide students who cannot otherwise attend.",
+  "pakistan_eligible": true,
+  "tags": [
+   "NLP",
+   "Machine Learning",
+   "LLMs",
+   "Summer school"
+  ],
+  "language": {
+   "required": "no",
+   "when": "not_required",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "No language test mentioned.",
+   "source": "https://lxmls.github.io/2026/"
+  }
+ },
+ {
+  "id": "heidelberg-laureate-forum-2027",
+  "name": "14th Heidelberg Laureate Forum (HLF 2027) - Young Researchers",
+  "provider": "Heidelberg Laureate Forum Foundation",
+  "category": "internship",
+  "country": "Germany",
+  "levels": [
+   "Non-degree"
+  ],
+  "funding": "Full",
+  "funding_details": "Hotel with breakfast (11-18 Sep 2027) and all meals at venue paid by HLFF; no fee. Travel/visa covered by HLFF travel grant if home institution/agency declines (rejection letter needed).",
+  "deadline": "2027-02-11",
+  "deadline_precision": "exact",
+  "opens": "2026-11-11",
+  "deadline_note": "Application open 11 Nov 2026 to 11 Feb 2027 23:59 Berlin time (CET). Forum 12-17 Sep 2027. Decisions end of April 2027.",
+  "eligibility": "Math/CS students: undergraduates (enrolled in Bachelor's or Master's, no Master's yet), PhD students, postdocs (PhD within 5 yrs). No nationality restriction stated.",
+  "documents": [
+   "CV",
+   "Motivational statement",
+   "Letter of recommendation (uploaded by referee)",
+   "Awards/achievements",
+   "Transcripts/diplomas with English translation"
+  ],
+  "english_test": "Not required",
+  "official_url": "https://www.heidelberg-laureate-forum.org/young-researchers/faq/",
+  "source_urls": [
+   "https://www.heidelberg-laureate-forum.org/young-researchers/faq/"
+  ],
+  "verified": true,
+  "fit": "high",
+  "fit_note": "Eligible as current BSc CS student at time of application; meets Turing laureates, mostly funded; note Sept 2027 may clash with master's start.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Computer Science",
+   "Networking",
+   "Women in STEM",
+   "Funded event"
+  ],
+  "language": {
+   "required": "no",
+   "when": "not_required",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "English is the forum language; no proficiency test, diplomas need English translation.",
+   "source": "https://www.heidelberg-laureate-forum.org/young-researchers/faq/"
+  }
+ },
+ {
+  "id": "neurips-financial-assistance",
+  "name": "NeurIPS Financial Assistance",
+  "provider": "Neural Information Processing Systems Foundation",
+  "category": "other",
+  "country": "Multiple (conference venue)",
+  "levels": [
+   "Non-degree"
+  ],
+  "funding": "Partial",
+  "funding_details": "Free registration (in-person or virtual) and/or up to 7 hotel nights. Flights, meals and per diem not covered.",
+  "deadline": "2027-10-06",
+  "deadline_precision": "estimated",
+  "opens": "2027-09-07",
+  "deadline_note": "2026 cycle: opened 7 Sep, closed 6 Oct 23:59 AoE (now closed). 2027 expected on similar dates; verify on neurips.cc.",
+  "eligibility": "Priority to students and junior postdocs who are primary contributors to accepted NeurIPS work; others considered case by case. No country restriction stated.",
+  "documents": [
+   "Online application",
+   "Details of accepted paper/workshop contribution",
+   "Budget/need statement"
+  ],
+  "english_test": "Not required",
+  "official_url": "https://neurips.cc/Conferences/2026/FinancialAssistance",
+  "source_urls": [
+   "https://neurips.cc/Conferences/2026/FinancialAssistance"
+  ],
+  "verified": false,
+  "fit": "medium",
+  "fit_note": "Useful only if she has an accepted NeurIPS paper/workshop paper; does not cover flights.",
+  "pakistan_eligible": true,
+  "tags": [
+   "AI",
+   "Conference travel",
+   "Machine Learning"
+  ],
+  "language": {
+   "required": "no",
+   "when": "not_required",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "No language requirement.",
+   "source": "https://neurips.cc/Conferences/2026/FinancialAssistance"
+  }
+ },
+ {
+  "id": "british-council-women-in-stem-2027",
+  "name": "British Council Scholarships for Women in STEM (2027-28)",
+  "provider": "British Council with host UK universities (e.g. University of Manchester)",
+  "category": "masters",
+  "country": "United Kingdom",
+  "levels": [
+   "Masters"
+  ],
+  "funding": "Full",
+  "funding_details": "Tuition, monthly stipend (Manchester: GBP 21,805/yr), return economy flights, visa and IHS costs, IELTS fee if needed; one-year taught master's.",
+  "deadline": "2027-04-30",
+  "deadline_precision": "exact",
+  "opens": "2027-01-15",
+  "deadline_note": "Deadlines set by each host university. Manchester: closes 30 Apr 2027, forms sent to offer holders from mid-Jan, results by 12 Jun 2027. Imperial reportedly needs an offer by ~3 Mar 2027 (page blocked, unverified). Brunel reportedly 23 Apr 2027.",
+  "eligibility": "Women from Pakistan (South Asia cohort: Bangladesh, India, Nepal, Pakistan, Sri Lanka) with an offer for an eligible one-year STEM master's starting autumn 2027; active in STEM with work experience or proven interest; must return home for 2 years after.",
+  "documents": [
+   "University offer for eligible master's",
+   "Scholarship application form",
+   "Personal statement",
+   "CV",
+   "Transcripts",
+   "English test (or IELTS funded by award)"
+  ],
+  "english_test": "University entry requirement (score not stated on scholarship page)",
+  "official_url": "https://www.manchester.ac.uk/study/international/finance-and-scholarships/funding/women-in-stem-scholarships/",
+  "source_urls": [
+   "https://www.manchester.ac.uk/study/international/finance-and-scholarships/funding/women-in-stem-scholarships/",
+   "https://opportunities-insight.britishcouncil.org/short-articles/opportunities/apply-grants-host-women-stem-scholars"
+  ],
+  "verified": true,
+  "fit": "high",
+  "fit_note": "Pakistani women explicitly eligible; Manchester's MSc Artificial Intelligence and Health Data Science and AI are eligible; requires a 2-year return to Pakistan.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Women in STEM",
+   "AI",
+   "UK",
+   "Fully funded"
+  ],
+  "language": {
+   "required": "yes",
+   "when": "unknown",
+   "tests": [
+    "IELTS"
+   ],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "Must meet host university English entry requirements; award pays IELTS fee if no valid test held.",
+   "source": "https://www.manchester.ac.uk/study/international/finance-and-scholarships/funding/women-in-stem-scholarships/"
+  }
+ },
+ {
+  "id": "hec-overseas-scholarship-ms-phase3",
+  "name": "HEC Overseas Scholarships Phase-III (MS/MPhil) - Top 200 universities",
+  "provider": "Higher Education Commission (HEC) Pakistan",
+  "category": "masters",
+  "country": "Multiple countries",
+  "levels": [
+   "Masters",
+   "PhD"
+  ],
+  "funding": "Full",
+  "funding_details": "Stipend, tuition and health insurance per project provisions at a QS/THE Top-200 university; candidate must secure a fee waiver if tuition exceeds the allocation.",
+  "deadline": "2027-08-31",
+  "deadline_precision": "estimated",
+  "opens": null,
+  "deadline_note": "Batch-IV closed 28 Aug 2026 (registration opened 9 Aug 2026; HAT Sep 2026). Next batch not announced; date estimated from Batch-IV pattern. Bachelor's must be complete by the closing date.",
+  "eligibility": "Pakistani/AJK nationals with 16 years education (BS) CGPA >= 3.0; max age 30 (35 public sector) on closing date; selection by HAT score and interview; unconditional Top-200 admission exempts HAT/interview.",
+  "documents": [
+   "Online HEC e-portal application",
+   "Degree and transcripts",
+   "HAT score",
+   "Admission letter (if held)",
+   "CNIC/domicile",
+   "NOC if employed"
+  ],
+  "english_test": "Not required by HEC; host university's IELTS/TOEFL/GRE apply",
+  "official_url": "https://www.hec.gov.pk/english/scholarshipsgrants/OSSPHase-III",
+  "source_urls": [
+   "https://www.hec.gov.pk/english/scholarshipsgrants/OSSPHase-III"
+  ],
+  "verified": false,
+  "fit": "medium",
+  "fit_note": "Fully funded and Pakistan-specific, but she can only apply after graduating, so it likely funds a 2028 start; HEC normally imposes a return/service bond.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Pakistan government",
+   "Top 200",
+   "Fully funded"
+  ],
+  "language": {
+   "required": "no",
+   "when": "not_required",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "HEC selection uses HAT only; host university may require IELTS/TOEFL.",
+   "source": "https://www.hec.gov.pk/english/scholarshipsgrants/OSSPHase-III"
+  }
+ },
+ {
+  "id": "rotary-global-grant-scholarship",
+  "name": "Rotary Foundation Global Grant Scholarships",
+  "provider": "The Rotary Foundation (via local Rotary clubs/districts)",
+  "category": "masters",
+  "country": "Multiple countries",
+  "levels": [
+   "Masters"
+  ],
+  "funding": "Varies",
+  "funding_details": "Club/district-sponsored global grants fund graduate study abroad in a Rotary area of focus (e.g. basic education, economic development, disease prevention); budget typically from USD 30,000.",
+  "deadline": "2027-06-30",
+  "deadline_precision": "rolling",
+  "opens": null,
+  "deadline_note": "Sponsoring clubs must submit the grant by 30 June for Aug-Oct study start; clubs set earlier internal deadlines, so contact a Rotary club in Lahore and in the host city months earlier.",
+  "eligibility": "Any nationality incl. Pakistan; requires a sponsoring Rotary club/district at home and in the host location; study must align with a Rotary area of focus.",
+  "documents": [
+   "Club/district-created Grant Center application",
+   "University admission letter",
+   "Study plan aligned with area of focus",
+   "Budget",
+   "CV",
+   "Interview with club"
+  ],
+  "english_test": "Host university requirement",
+  "official_url": "https://my.rotary.org/take-action/apply-grants/global-grants",
+  "source_urls": [
+   "https://my.rotary.org/take-action/apply-grants/global-grants",
+   "https://my.rotary.org/en/document/guide-global-grants"
+  ],
+  "verified": false,
+  "fit": "medium",
+  "fit_note": "Open to Pakistanis but depends on finding sponsor clubs; AI for health/agriculture could fit disease-prevention or economic-development focus areas.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Foundation",
+   "Rotary",
+   "Networking needed"
+  ],
+  "language": {
+   "required": "unknown",
+   "when": "unknown",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "Rotary sets no test; host university rules apply.",
+   "source": "https://my.rotary.org/en/document/guide-global-grants"
+  }
+ },
+ {
+  "id": "ictp-youth-in-high-dimensions-2027",
+  "name": "ICTP Youth in High-Dimensions: Machine Learning, High-Dimensional Statistics and Inference (2027)",
+  "provider": "Abdus Salam International Centre for Theoretical Physics (ICTP)",
+  "category": "internship",
+  "country": "Italy",
+  "levels": [
+   "Non-degree"
+  ],
+  "funding": "Varies",
+  "funding_details": "No registration fee; limited grants for selected participants with priority to participants from developing countries.",
+  "deadline": "2027-03-31",
+  "deadline_precision": "estimated",
+  "opens": null,
+  "deadline_note": "ICTP calendar lists a 2027 edition (smr 4360) on 14-17 June 2027; call not yet seen. 2026 edition (20-23 Jul): 30 Apr 2026 for those requesting financial/visa support, 31 May for others. Estimate ~10 weeks before event.",
+  "eligibility": "Young researchers and students working on ML theory/high-dimensional statistics; developing-country (incl. Pakistan) participants prioritised for grants; poster abstract encouraged.",
+  "documents": [
+   "Indico online application",
+   "CV",
+   "Poster abstract (ICTP template)",
+   "Request for financial/visa support"
+  ],
+  "english_test": "Not required",
+  "official_url": "https://indico.ictp.it/event/11153",
+  "source_urls": [
+   "https://indico.ictp.it/event/11153"
+  ],
+  "verified": false,
+  "fit": "medium",
+  "fit_note": "Free and supports developing-country participants, but content is theoretical ML/statistics rather than applied AI.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Machine Learning theory",
+   "ICTP",
+   "Developing countries",
+   "Workshop"
+  ],
+  "language": {
+   "required": "no",
+   "when": "not_required",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "No language test; ICTP activities are in English.",
+   "source": "https://indico.ictp.it/event/11153"
+  }
+ },
+ {
+  "id": "m2l-summer-school-2027",
+  "name": "Mediterranean Machine Learning Summer School (M2L 2027)",
+  "provider": "M2L summer school",
+  "category": "internship",
+  "country": "Spain",
+  "levels": [
+   "Non-degree"
+  ],
+  "funding": "Varies",
+  "funding_details": "Scholarships offered to promote diversity; amounts and coverage (fee, travel, accommodation) not published for 2027.",
+  "deadline": "2027-03-31",
+  "deadline_precision": "estimated",
+  "opens": null,
+  "deadline_note": "M2L 2027 confirmed for 30 Aug-3 Sep 2027 in Barcelona; call not yet published. Past editions closed ~late March (2025: 28 Mar per secondary sources).",
+  "eligibility": "Mainly PhD students and exceptional master's students, plus academics/practitioners worldwide with focus on the Mediterranean; merit-based; prior hands-on ML experience preferred.",
+  "documents": [
+   "Online application",
+   "CV",
+   "Research/motivation statement"
+  ],
+  "english_test": "Not required",
+  "official_url": "https://www.m2lschool.org/",
+  "source_urls": [
+   "https://www.m2lschool.org/",
+   "https://www.m2lschool.org/home"
+  ],
+  "verified": false,
+  "fit": "medium",
+  "fit_note": "Strong ML school, but targets PhD/master's students so a fresh BSc graduate is a stretch; dates may clash with master's start.",
+  "pakistan_eligible": true,
+  "tags": [
+   "AI",
+   "Machine Learning",
+   "Summer school"
+  ],
+  "language": {
+   "required": "no",
+   "when": "not_required",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "No language test required; event taught in English.",
+   "source": "https://www.m2lschool.org/home"
+  }
+ },
+ {
+  "id": "icml-financial-aid",
+  "name": "ICML Financial Aid",
+  "provider": "International Conference on Machine Learning (IMLS)",
+  "category": "other",
+  "country": "Multiple (conference venue)",
+  "levels": [
+   "Non-degree"
+  ],
+  "funding": "Partial",
+  "funding_details": "In-person award: registration + 7-night hotel; virtual award: virtual registration. No travel support.",
+  "deadline": "2027-05-18",
+  "deadline_precision": "estimated",
+  "opens": "2027-02-09",
+  "deadline_note": "2026 cycle opened 9 Feb, closed 18 May 2026 AoE, decisions 1 Jun. 2027 expected similar; verify on icml.cc.",
+  "eligibility": "Authors with accepted ICML paper(s) for whom attendance is a financial burden; ICML.cc account email must be linked to the accepted paper. No country restriction stated.",
+  "documents": [
+   "ICML.cc account linked to accepted paper",
+   "Online financial aid form"
+  ],
+  "english_test": "Not required",
+  "official_url": "https://icml.cc/Conferences/2026/FinancialAid",
+  "source_urls": [
+   "https://icml.cc/Conferences/2026/FinancialAid"
+  ],
+  "verified": false,
+  "fit": "low",
+  "fit_note": "Only usable with an accepted ICML paper; no flights covered.",
+  "pakistan_eligible": true,
+  "tags": [
+   "AI",
+   "Conference travel"
+  ],
+  "language": {
+   "required": "no",
+   "when": "not_required",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "No language requirement.",
+   "source": "https://icml.cc/Conferences/2026/FinancialAid"
+  }
+ },
+ {
+  "id": "iclr-financial-assistance",
+  "name": "ICLR Financial Assistance",
+  "provider": "International Conference on Learning Representations",
+  "category": "other",
+  "country": "Multiple (conference venue)",
+  "levels": [
+   "Non-degree"
+  ],
+  "funding": "Partial",
+  "funding_details": "Prepaid registration and/or up to 6 hotel nights, or reimbursement of travel (transport, visa, food, lodging) up to near-equivalent value; virtual registration option.",
+  "deadline": "2027-03-01",
+  "deadline_precision": "estimated",
+  "opens": "2027-02-05",
+  "deadline_note": "2026: opened 5 Feb, closed 1 Mar 2026 AoE, decisions ~9 Mar. ICLR 2027 FA page not yet posted; workshop paper notifications due 26 Feb 2027.",
+  "eligibility": "Students and early-career contributors: main-track, workshop and tiny-paper authors and reviewers; priority for students, underrepresented groups/regions, first-time attendees, financial hardship.",
+  "documents": [
+   "Online application",
+   "Accepted paper/workshop/reviewer details",
+   "Financial need statement"
+  ],
+  "english_test": "Not required",
+  "official_url": "https://iclr.cc/Conferences/2026/FinancialAssistance",
+  "source_urls": [
+   "https://iclr.cc/Conferences/2026/FinancialAssistance"
+  ],
+  "verified": false,
+  "fit": "medium",
+  "fit_note": "Workshop/tiny-paper authors qualify and travel can be reimbursed; underrepresented regions prioritised.",
+  "pakistan_eligible": true,
+  "tags": [
+   "AI",
+   "Conference travel",
+   "Workshop papers"
+  ],
+  "language": {
+   "required": "no",
+   "when": "not_required",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "No language requirement.",
+   "source": "https://iclr.cc/Conferences/2026/FinancialAssistance"
+  }
+ },
+ {
+  "id": "acm-w-conference-scholarship",
+  "name": "ACM-W Scholarships for Attending Research Conferences",
+  "provider": "ACM-W (ACM Council on Women in Computing)",
+  "category": "other",
+  "country": "Multiple (any CS research conference)",
+  "levels": [
+   "Non-degree"
+  ],
+  "funding": "Partial",
+  "funding_details": "Up to USD 600 (same continent) or USD 1,200 (intercontinental) toward conference travel; one-time award.",
+  "deadline": "2027-02-15",
+  "deadline_precision": "exact",
+  "opens": null,
+  "deadline_note": "Six recurring deadlines by conference date: 15 Feb (Apr-May conf), 15 Apr (Jun-Jul), 15 Jun (Aug-Sep), 15 Aug (Oct-Nov), 15 Oct (Dec-Jan), 15 Dec (Feb-Mar).",
+  "eligibility": "Women undergraduate/graduate students in CS or related fields; any CS research conference except GHC/Tapia; presenting a paper not required; no nationality restriction stated.",
+  "documents": [
+   "ACM web account application",
+   "Conference details",
+   "Statement of why attending",
+   "Advisor support letter (by deadline)"
+  ],
+  "english_test": "Not required",
+  "official_url": "https://women.acm.org/scholarships/",
+  "source_urls": [
+   "https://women.acm.org/scholarships/"
+  ],
+  "verified": true,
+  "fit": "high",
+  "fit_note": "Women CS students worldwide eligible; use before graduation (mid-2027) or once enrolled in a master's.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Women in STEM",
+   "Conference travel",
+   "Computer Science"
+  ],
+  "language": {
+   "required": "no",
+   "when": "not_required",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "No language requirement.",
+   "source": "https://women.acm.org/scholarships/"
+  }
+ }
+]

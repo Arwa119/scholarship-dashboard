@@ -1,0 +1,736 @@
+[
+ {
+  "id": "cern-summer-student-programme",
+  "name": "CERN Summer Student Programme 2027 (Member and Non-Member State)",
+  "provider": "CERN",
+  "category": "internship",
+  "country": "Switzerland",
+  "levels": [
+   "Research",
+   "Non-degree"
+  ],
+  "funding": "Full",
+  "funding_details": "Net subsistence allowance of 94 CHF per calendar day (health insurance deducted); travel to Geneva may be covered depending on circumstances; help finding accommodation on or near site.",
+  "deadline": "2027-01-21",
+  "deadline_precision": "exact",
+  "opens": null,
+  "deadline_note": "Apply before 21 Jan 2027 23:59 Geneva time via careers.cern (SUMM-2027). Ideal start 14 Jun 2027, 2-month onsite contract. Pakistan is a CERN Associate Member State.",
+  "eligibility": "Bachelor's or Master's student (not PhD) in physics, engineering, computer science or maths with at least 6 semesters of full-time study by the start; must remain enrolled full-time for the whole summer. Must not have worked at CERN >3 months or done the programme before.",
+  "documents": [
+   "CV (English or French)",
+   "Academic reference letter",
+   "Enrolment certificate",
+   "Official transcripts"
+  ],
+  "english_test": "Not required (good knowledge of English expected)",
+  "official_url": "https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/",
+  "source_urls": [
+   "https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/",
+   "https://careers.cern/summer"
+  ],
+  "verified": true,
+  "fit": "medium",
+  "fit_note": "Funded and open to Pakistanis with CS projects, but she must stay enrolled full-time through Jun-Aug 2027 while UET ends ~June 2027, so she needs written confirmation of enrolment for the summer.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Physics",
+   "Computing",
+   "Data Science",
+   "Engineering",
+   "CERN"
+  ],
+  "language": {
+   "required": "no",
+   "when": "not_required",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "Only 'good knowledge of English' is required; no test certificate requested; French not mandatory.",
+   "source": "https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/"
+  }
+ },
+ {
+  "id": "cern-openlab-summer-student",
+  "name": "CERN openlab Summer Student Programme 2027",
+  "provider": "CERN openlab",
+  "category": "internship",
+  "country": "Switzerland",
+  "levels": [
+   "Research",
+   "Non-degree"
+  ],
+  "funding": "Full",
+  "funding_details": "94 CHF per calendar day net allowance (health insurance deducted) plus travel allowance paid as lump sum at end of stay; help with accommodation.",
+  "deadline": "2027-01-21",
+  "deadline_precision": "exact",
+  "opens": null,
+  "deadline_note": "Apply before 21 Jan 2027 23:59 Geneva time on careers.cern. 9 weeks, start 21 or 28 Jun 2027; replies by early April 2027.",
+  "eligibility": "Bachelor's or Master's student (not PhD) in CS/IT, maths, engineering or physics with strong computing profile and at least 3 years (6 semesters) of full-time study by June 2027; must remain enrolled for the whole stay. Non-member-state nationals possible; Pakistan is a CERN Associate Member State.",
+  "documents": [
+   "CV (English)",
+   "Official transcript",
+   "Academic reference letter (within 12 months)",
+   "Enrolment certificate",
+   "Optional motivation letter"
+  ],
+  "english_test": "Not required",
+  "official_url": "https://openlab.cern/cern-openlab-summer-student-programme/",
+  "source_urls": [
+   "https://openlab.cern/cern-openlab-summer-student-programme/",
+   "https://careers.cern/jobs/cern-openlab-summer-student-programme-2027/"
+  ],
+  "verified": true,
+  "fit": "high",
+  "fit_note": "Computing/AI-focused CERN projects with full allowance; catch: must remain enrolled through the summer while UET graduation is ~June 2027.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Computer Science",
+   "AI",
+   "ML",
+   "HPC",
+   "Data Science",
+   "CERN"
+  ],
+  "language": {
+   "required": "no",
+   "when": "not_required",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "Documents in English or French; good English expected, no test certificate requested.",
+   "source": "https://careers.cern/jobs/cern-openlab-summer-student-programme-2027/"
+  }
+ },
+ {
+  "id": "summer-at-epfl",
+  "name": "Summer@EPFL Research Internship (IC School)",
+  "provider": "EPFL School of Computer and Communication Sciences",
+  "category": "internship",
+  "country": "Switzerland",
+  "levels": [
+   "Research",
+   "Non-degree"
+  ],
+  "funding": "Full",
+  "funding_details": "Paid summer research fellowship in an EPFL lab; stipend amount and duration not stated on the apply page (ask summer@epfl.ch).",
+  "deadline": "2027-11-28",
+  "deadline_precision": "exact",
+  "opens": null,
+  "deadline_note": "Summer 2027 round closed (Nov/Dec 2026). Next deadline Sun 28 Nov 2027 23:59 AoE for summer 2028; portal opens a few weeks before.",
+  "eligibility": "Bachelor's or Master's students (not EPFL students, not PhD) in computer and communication sciences who are still enrolled at the time of the fellowship; students finishing their Master before summer are ineligible. No nationality restriction stated.",
+  "documents": [
+   "CV",
+   "All university transcripts (PDF)",
+   "Motivation letter (1-2 pages)",
+   "Choice of up to 3 domains/professors"
+  ],
+  "english_test": "Not required",
+  "official_url": "https://summer.epfl.ch/",
+  "source_urls": [
+   "http://summer.epfl.ch/apply/"
+  ],
+  "verified": true,
+  "fit": "medium",
+  "fit_note": "Top CS/AI internship, but the 2027 round is closed; she is eligible for summer 2028 only if enrolled in a Master's then.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Computer Science",
+   "AI",
+   "ML",
+   "Systems",
+   "Communications"
+  ],
+  "language": {
+   "required": "no",
+   "when": "not_required",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "Apply page lists no English test; recommendation letters are not considered.",
+   "source": "http://summer.epfl.ch/apply/"
+  }
+ },
+ {
+  "id": "max-planck-cis-internships",
+  "name": "Max Planck Center for Computer and Information Science (CIS) Internship Program (MPI-INF / MPI-SWS / MPI-SP)",
+  "provider": "Max Planck Institutes for Informatics, Software Systems, and Security and Privacy",
+  "category": "internship",
+  "country": "Germany",
+  "levels": [
+   "Research",
+   "Non-degree"
+  ],
+  "funding": "Full",
+  "funding_details": "Monthly stipend sufficient to cover living costs (amount not published), housing costs covered, round-trip travel from home covered; typically 12-14 weeks.",
+  "deadline": "2027-11-01",
+  "deadline_precision": "exact",
+  "opens": null,
+  "deadline_note": "Summer-2027 (May-Aug start) deadline was 1 Nov 2026 (strict); next summer deadline 1 Nov 2027 for summer 2028. Non-summer starts accepted year-round: apply at least 5 months before start (e.g. by ~Apr 2027 for a Sep 2027 start).",
+  "eligibility": "Bachelor's, Master's and doctoral students worldwide with roughly 3 years of a CS Bachelor's done by start and an excellent record; no nationality restriction. Enrolment not strictly required: recent graduates who have not yet started their next programme are eligible.",
+  "documents": [
+   "CV",
+   "Transcripts (unofficial + English translation OK)",
+   "Contact for at least one reference",
+   "Optional motivation letter",
+   "Preferred faculty and period"
+  ],
+  "english_test": "Not required (professional English fluency; may be interviewed)",
+  "official_url": "https://www.cis.mpg.de/internships/",
+  "source_urls": [
+   "https://www.cis.mpg.de/internships/",
+   "https://www.mpi-sws.org/research-careers/"
+  ],
+  "verified": true,
+  "fit": "high",
+  "fit_note": "Top CS/ML research institutes, fully funded, fresh graduates explicitly eligible; summer-2027 round closed, but off-summer starts are rolling.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Computer Science",
+   "AI",
+   "ML",
+   "Systems",
+   "Security",
+   "Germany"
+  ],
+  "language": {
+   "required": "no",
+   "when": "not_required",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "Professional English fluency required but no certificate; ability assessed in interview; German not required.",
+   "source": "https://www.cis.mpg.de/internships/"
+  }
+ },
+ {
+  "id": "ista-scientific-internship",
+  "name": "ISTA Scientific Internship (year-round)",
+  "provider": "Institute of Science and Technology Austria (ISTA)",
+  "category": "internship",
+  "country": "Austria",
+  "levels": [
+   "Research",
+   "Non-degree"
+  ],
+  "funding": "Partial",
+  "funding_details": "Employment contract with minimum EUR 1,583 gross/month; no travel, relocation or visa cost support; ISTA housing may be available at own cost.",
+  "deadline": null,
+  "deadline_precision": "rolling",
+  "opens": null,
+  "deadline_note": "No central deadline: email a group leader, then complete the portal at least 2 months (recommended 4 months) before start; stays of 2 months to 1 year. The summer ISTernship programme is paused for the 2026 and 2027 cycles.",
+  "eligibility": "Bachelor's/Master's students or recent graduates (up to 1-2 years after graduation) in natural sciences, CS, maths or related fields, from anywhere in the world; typically top quartile. Must not be employed or funded elsewhere during the internship.",
+  "documents": [
+   "Email to PI with introduction and motivation",
+   "CV (PDF)",
+   "Possible start dates",
+   "Portal application if invited"
+  ],
+  "english_test": "Not required (assessed by PI at interview)",
+  "official_url": "https://phd.ista.ac.at/scientific-internships/",
+  "source_urls": [
+   "https://phd.ista.ac.at/scientific-internships/"
+  ],
+  "verified": true,
+  "fit": "high",
+  "fit_note": "Strong ML/CS groups, open to non-European fresh graduates with no enrolment rule; salary is modest and travel is not covered.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Computer Science",
+   "ML",
+   "AI",
+   "Mathematics",
+   "Austria"
+  ],
+  "language": {
+   "required": "no",
+   "when": "not_required",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "No English certificate or test required; English assessed by the PI at interview.",
+   "source": "https://phd.ista.ac.at/scientific-internships/"
+  }
+ },
+ {
+  "id": "desy-summer-student-programme",
+  "name": "DESY Summer Student Programme 2027",
+  "provider": "Deutsches Elektronen-Synchrotron DESY",
+  "category": "internship",
+  "country": "Germany",
+  "levels": [
+   "Research",
+   "Non-degree"
+  ],
+  "funding": "Full",
+  "funding_details": "EUR 28.50 per day allowance, free DESY hostel accommodation for the full period, at least partial travel reimbursement.",
+  "deadline": "2027-01-31",
+  "deadline_precision": "exact",
+  "opens": null,
+  "deadline_note": "Application deadline 31 Jan 2027; programme 20 Jul - 9 Sep 2027 in Hamburg and Zeuthen.",
+  "eligibility": "Students with at least 3 years of full-time study in physics, related natural sciences or computing (ideally finishing a Bachelor's or in a Master's); those holding/finishing a Master's excluded. Must remain enrolled for the whole programme (no exceptions); non-EU applicants need a German work permit; students at Russian/Belarusian universities excluded.",
+  "documents": [
+   "Online application form",
+   "Certificate of enrolment covering the full period",
+   "Declaration for the Central Work Agency (Bonn)",
+   "CV and transcripts (via form)"
+  ],
+  "english_test": "Not required (good working knowledge of English)",
+  "official_url": "https://summerstudents.desy.de/",
+  "source_urls": [
+   "https://summerstudents.desy.de/",
+   "https://summerstudents.desy.de/conditions/"
+  ],
+  "verified": true,
+  "fit": "low",
+  "fit_note": "Physics-centred with some computing projects; she must be enrolled until 9 Sep 2027, which conflicts with UET graduation ~June 2027.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Physics",
+   "Computing",
+   "Data Science",
+   "Germany"
+  ],
+  "language": {
+   "required": "no",
+   "when": "not_required",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "Applicants need good working knowledge of English; lectures in English; no certificate requested.",
+   "source": "https://summerstudents.desy.de/conditions/"
+  }
+ },
+ {
+  "id": "aalto-asci-summer-research",
+  "name": "Aalto Science Institute (AScI) International Summer Research Programme 2027",
+  "provider": "Aalto University",
+  "category": "internship",
+  "country": "Finland",
+  "levels": [
+   "Research",
+   "Non-degree"
+  ],
+  "funding": "Full",
+  "funding_details": "Employed full-time as a researcher on a regular salary for ~12 weeks plus a travel bonus (paid after arrival) and relocation help; amounts not published.",
+  "deadline": "2027-01-31",
+  "deadline_precision": "exact",
+  "opens": "2027-01-07",
+  "deadline_note": "Call open 7-31 Jan 2027, closes 23:59 UTC+2 (strict); projects published ~10 Dec 2026; interviews Feb, results mid-March; internship Jun-Aug 2027.",
+  "eligibility": "Current Bachelor's or Master's students (ideally 2nd year+) or those who graduated at the end of the previous academic year or later; some projects open to PhD students. No nationality restriction (EU sanctions apply to Russian/Belarusian institution affiliation).",
+  "documents": [
+   "Single PDF: motivation letter (1-2 pages)",
+   "CV",
+   "Official transcript + English translation + grading scale explanation",
+   "Letter of recommendation (mandatory)",
+   "Proof of English skills",
+   "Optional supporting docs"
+  ],
+  "english_test": "Not required (TOEFL/IELTS recommended; statement of English-medium studies accepted)",
+  "official_url": "https://www.aalto.fi/en/aalto-university-science-institute-asci/aalto-university-science-institute-international-summer-research-programme",
+  "source_urls": [
+   "https://www.aalto.fi/en/aalto-university-science-institute-asci/how-to-apply-for-the-asci-international-summer-research-programme",
+   "https://www.aalto.fi/en/aalto-university-science-institute-asci/faq"
+  ],
+  "verified": true,
+  "fit": "high",
+  "fit_note": "Many CS/ML projects, paid, open worldwide and to fresh graduates, so finishing at UET in June 2027 is not a blocker; very competitive (5,500+ applicants).",
+  "pakistan_eligible": true,
+  "tags": [
+   "Computer Science",
+   "AI",
+   "ML",
+   "Engineering",
+   "Finland"
+  ],
+  "language": {
+   "required": "waivable",
+   "when": "at_application",
+   "tests": [
+    "IELTS",
+    "TOEFL",
+    "MOI"
+   ],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": true,
+   "note": "Proof of English goes in the PDF; TOEFL/IELTS recommended but a statement that studies were in English, a language course or a written assignment is accepted.",
+   "source": "https://www.aalto.fi/en/aalto-university-science-institute-asci/how-to-apply-for-the-asci-international-summer-research-programme"
+  }
+ },
+ {
+  "id": "juelich-jsc-guest-student-programme",
+  "name": "JSC Guest Student Programme on Scientific Computing",
+  "provider": "Juelich Supercomputing Centre, Forschungszentrum Juelich",
+  "category": "internship",
+  "country": "Germany",
+  "levels": [
+   "Research",
+   "Non-degree"
+  ],
+  "funding": "Partial",
+  "funding_details": "Expense allowance (amount not published); participants pay their own travel and accommodation (JSC helps find housing).",
+  "deadline": "2027-04-30",
+  "deadline_precision": "estimated",
+  "opens": null,
+  "deadline_note": "2026 round closed 30 Apr 2026 (programme 3 Aug - 9 Oct 2026); site says 2027 applications open end of 2026; 30 Apr 2027 estimated from the 2024-2026 pattern.",
+  "eligibility": "Students of natural sciences, engineering, CS or maths who have completed a first degree but not yet a Master's, familiar with computer-oriented parts of their field. Nationality and enrolment rules not stated.",
+  "documents": [
+   "Online application",
+   "Letter of recommendation from a lecturer/professor"
+  ],
+  "english_test": "Not required (programme in English)",
+  "official_url": "https://www.fz-juelich.de/en/jsc/education/master-students/guest-student-programme",
+  "source_urls": [
+   "https://www.fz-juelich.de/en/jsc/education/master-students/guest-student-programme",
+   "https://www.fz-juelich.de/en/jsc/education/master-students/guest-student-programme/apply-for-the-next-programme",
+   "https://www.fz-juelich.de/en/jsc/education/master-students/guest-student-programme/scope"
+  ],
+  "verified": false,
+  "fit": "medium",
+  "fit_note": "HPC/scientific computing for fresh Bachelor's graduates fits her timing, but funding is only an allowance and Aug-Oct dates clash with a Fall 2027 Master's start.",
+  "pakistan_eligible": true,
+  "tags": [
+   "HPC",
+   "Scientific Computing",
+   "Computer Science",
+   "Germany"
+  ],
+  "language": {
+   "required": "no",
+   "when": "not_required",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "Programme held in English; applications in English or German; no certificate mentioned.",
+   "source": "https://www.fz-juelich.de/en/jsc/education/master-students/guest-student-programme/apply-for-the-next-programme"
+  }
+ },
+ {
+  "id": "cispa-summer-research-internship",
+  "name": "CISPA Summer Research (CSR) Internship Program",
+  "provider": "CISPA Helmholtz Center for Information Security",
+  "category": "internship",
+  "country": "Germany",
+  "levels": [
+   "Research",
+   "Non-degree"
+  ],
+  "funding": "Full",
+  "funding_details": "Paid contract of approx. EUR 2,569-2,672 per month before taxes for 2-3 months; help with contract, visa and onboarding; travel/housing support not specified.",
+  "deadline": "2027-11-30",
+  "deadline_precision": "estimated",
+  "opens": null,
+  "deadline_note": "CSR'27 (May/Jun 2027 starts) closed 30 Nov 2026 23:59 AoE; next cycle (summer 2028) expected ~30 Nov 2027 based on this pattern.",
+  "eligibility": "Bachelor's or Master's students in CS, computer/electrical engineering, telecom or equivalent with at least 4 completed semesters by start; must remain enrolled for the full internship. Not open to PhD students or Master's graduates seeking a PhD position; nationality not restricted on the page.",
+  "documents": [
+   "Motivation letter (1-2 pages)",
+   "CV (1-2 pages)",
+   "Latest transcript in English (PDF)",
+   "English language assessment",
+   "Degree certificates (Master's applicants: Bachelor's certificate)",
+   "Optional referee contacts"
+  ],
+  "english_test": "Proof required: test result or statement of English-medium study/work",
+  "official_url": "https://career.cispa.de/internship",
+  "source_urls": [
+   "https://career.cispa.de/internship"
+  ],
+  "verified": false,
+  "fit": "medium",
+  "fit_note": "Very well-paid security/privacy/AI research internship, but summer 2027 is closed and the enrolment rule means she can only use it for summer 2028 as a Master's student.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Security",
+   "Privacy",
+   "AI",
+   "ML",
+   "Computer Science",
+   "Germany"
+  ],
+  "language": {
+   "required": "waivable",
+   "when": "at_application",
+   "tests": [
+    "IELTS",
+    "TOEFL",
+    "MOI"
+   ],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": true,
+   "note": "English assessment can be a test result or a statement of study or work experience in English; no minimum score stated.",
+   "source": "https://career.cispa.de/internship"
+  }
+ },
+ {
+  "id": "epfl-sv-summer-research-program",
+  "name": "EPFL School of Life Sciences Summer Research Program",
+  "provider": "EPFL School of Life Sciences",
+  "category": "internship",
+  "country": "Switzerland",
+  "levels": [
+   "Research",
+   "Non-degree"
+  ],
+  "funding": "Full",
+  "funding_details": "Stipend CHF 3,600 (housing in Lausanne arranged and paid from it, ~CHF 1,700 left), travel reimbursed up to CHF 1,000 overseas; 8 weeks.",
+  "deadline": "2027-11-15",
+  "deadline_precision": "estimated",
+  "opens": null,
+  "deadline_note": "Summer 2027 round (5 Jul - 27 Aug 2027) closed 15 Nov 2026 23:59 CET; next deadline expected ~15 Nov 2027 for summer 2028.",
+  "eligibility": "International students from anywhere who have completed at least 2 years of a Bachelor's up to first-year Master's in biology, bioengineering, bioinformatics, quantitative biology or related fields; must be enrolled throughout; PhD students ineligible.",
+  "documents": [
+   "Transcripts (official or unofficial)",
+   "Bachelor's transcript (Master's applicants)",
+   "Six short personal essays",
+   "Three short scientific essays per lab",
+   "Reference letter (uploaded by referee)"
+  ],
+  "english_test": "Not required (possible Zoom check)",
+  "official_url": "https://www.epfl.ch/schools/sv/education/summer-research-program/",
+  "source_urls": [
+   "https://epfl.ch/schools/sv/education/summer-research-program",
+   "https://epfl.ch/schools/sv/education/summer-research-program/faqs/"
+  ],
+  "verified": false,
+  "fit": "low",
+  "fit_note": "Generously funded but life-sciences focused (only bioinformatics/computational labs suit her) and she could only apply for summer 2028 as a first-year Master's student.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Bioinformatics",
+   "Computational Biology",
+   "Life Sciences",
+   "Switzerland"
+  ],
+  "language": {
+   "required": "no",
+   "when": "not_required",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "No proof of English needed at application; applicants may be invited to a Zoom call to verify English.",
+   "source": "https://epfl.ch/schools/sv/education/summer-research-program/faqs/"
+  }
+ },
+ {
+  "id": "insait-surf",
+  "name": "INSAIT Summer Undergraduate Research Fellowship (SURF)",
+  "provider": "INSAIT - Institute for Computer Science, AI and Technology, Sofia University",
+  "category": "internship",
+  "country": "Bulgaria",
+  "levels": [
+   "Research",
+   "Non-degree"
+  ],
+  "funding": "Full",
+  "funding_details": "EUR 1,500 monthly stipend, accommodation arranged and paid by INSAIT, travel costs covered, visa support; 8-12 weeks in person in Sofia.",
+  "deadline": "2027-03-08",
+  "deadline_precision": "estimated",
+  "opens": "2027-02-04",
+  "deadline_note": "2027 call not yet announced; 2026 edition opened 4 Feb and closed 8 Mar 2026 23:59 EET, so ~early Mar 2027 estimated. Projects run Jun-Aug.",
+  "eligibility": "Bachelor's students in a STEM major (CS, maths, physics, engineering) at any accredited university, any nationality; minimum GPA 3.5/4.0. In 2026, students graduating that spring were explicitly eligible.",
+  "documents": [
+   "CV (PDF)",
+   "Unofficial transcript (PDF)",
+   "One-page motivation letter"
+  ],
+  "english_test": "Not required",
+  "official_url": "https://insait.ai/surf/",
+  "source_urls": [
+   "https://insait.ai/surf/"
+  ],
+  "verified": false,
+  "fit": "high",
+  "fit_note": "AI/ML-centred, fully funded, open to all nationalities and to spring graduates, so her June 2027 graduation is not a blocker; 2027 dates still to be confirmed.",
+  "pakistan_eligible": true,
+  "tags": [
+   "AI",
+   "ML",
+   "Computer Vision",
+   "NLP",
+   "Computer Science",
+   "Bulgaria"
+  ],
+  "language": {
+   "required": "no",
+   "when": "not_required",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "The SURF page states no English test requirement.",
+   "source": "https://insait.ai/surf/"
+  }
+ },
+ {
+  "id": "cactus-tuebingen-internship",
+  "name": "CaCTuS - Computation and Cognition Tuebingen Summer Internship",
+  "provider": "Max Planck Institutes for Biological Cybernetics and Intelligent Systems, Tuebingen AI Center",
+  "category": "internship",
+  "country": "Germany",
+  "levels": [
+   "Research",
+   "Non-degree"
+  ],
+  "funding": "Full",
+  "funding_details": "Paid 3-month internship (Jul-Sep) in Tuebingen or Stuttgart; stipend amount not stated on the official page reached.",
+  "deadline": "2027-11-16",
+  "deadline_precision": "estimated",
+  "opens": "2027-10-21",
+  "deadline_note": "2027 cohort portal opened 21 Oct 2026 and closed 16 Nov 2026 (interviews Jan, offers Feb 2027); next cohort (summer 2028) expected with a similar mid-Nov 2027 deadline.",
+  "eligibility": "Bachelor's or Master's students held back by personal, financial, regional or societal constraints; applicants from low- and middle-income countries explicitly encouraged. Students who need the internship for course credit are ineligible; apply only via portal, not by contacting labs.",
+  "documents": [
+   "Online portal application (details on portal)"
+  ],
+  "english_test": "Not stated",
+  "official_url": "https://www.projects.tuebingen.mpg.de/",
+  "source_urls": [
+   "https://www.kyb.tuebingen.mpg.de/701943/cactues",
+   "https://www.projects.tuebingen.mpg.de/"
+  ],
+  "verified": false,
+  "fit": "medium",
+  "fit_note": "ML/computational neuroscience at Max Planck Tuebingen, aimed at LMIC students like her, but the 2027 round closed in Nov 2026; next usable cycle is summer 2028.",
+  "pakistan_eligible": true,
+  "tags": [
+   "ML",
+   "AI",
+   "Computational Neuroscience",
+   "Robotics",
+   "Germany"
+  ],
+  "language": {
+   "required": "unknown",
+   "when": "unknown",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "Official pages reached do not state a language rule; programme runs in English.",
+   "source": "https://www.kyb.tuebingen.mpg.de/701943/cactues"
+  }
+ },
+ {
+  "id": "embl-techdev-internship",
+  "name": "EMBL TechDev Internship Programme",
+  "provider": "European Molecular Biology Laboratory (EMBL)",
+  "category": "internship",
+  "country": "Multiple (EU)",
+  "levels": [
+   "Research",
+   "Non-degree"
+  ],
+  "funding": "Varies",
+  "funding_details": "No dedicated programme funding; financial terms agreed individually with the host group at EMBL sites (Heidelberg, Grenoble, Barcelona, Hamburg, Hinxton, Rome).",
+  "deadline": null,
+  "deadline_precision": "rolling",
+  "opens": null,
+  "deadline_note": "Rolling applications for listed open positions; assessment can take up to 3 months.",
+  "eligibility": "Bachelor's or Master's students in engineering, physics, maths, CS or related fields at a recognised university, or unaffiliated recent graduates (with degree completion certificate). No nationality rule stated.",
+  "documents": [
+   "CV",
+   "Application form with two references",
+   "Degree completion certificate (recent graduates)"
+  ],
+  "english_test": "Not stated",
+  "official_url": "https://www.embl.org/about/info/scientific-visitor-programme/fellowships/techdev/",
+  "source_urls": [
+   "https://www.embl.org/about/info/scientific-visitor-programme/fellowships/techdev/"
+  ],
+  "verified": true,
+  "fit": "medium",
+  "fit_note": "Open to CS students and fresh graduates for technology-development work (imaging, software, ML for biology), but funding is not guaranteed.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Bioinformatics",
+   "Software",
+   "ML",
+   "Imaging",
+   "Engineering"
+  ],
+  "language": {
+   "required": "unknown",
+   "when": "unknown",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "TechDev page states no language requirement; EMBL works in English.",
+   "source": "https://www.embl.org/about/info/scientific-visitor-programme/fellowships/techdev/"
+  }
+ },
+ {
+  "id": "vienna-biocenter-summer-school",
+  "name": "Vienna BioCenter Summer School 2027 (Open Program)",
+  "provider": "Vienna BioCenter (IMP, IMBA, GMI, Max Perutz Labs)",
+  "category": "internship",
+  "country": "Austria",
+  "levels": [
+   "Research",
+   "Non-degree"
+  ],
+  "funding": "Full",
+  "funding_details": "About EUR 820 net/month stipend, student housing in Vienna, reimbursed travel, visa costs and Vienna transport card; Open Program 1 Jul - 31 Aug 2027.",
+  "deadline": "2027-01-11",
+  "deadline_precision": "exact",
+  "opens": "2026-11-17",
+  "deadline_note": "Apply by 11 Jan 2027 23:00 CET (opened 17 Nov 2026). Pakistan is NOT on the Talents for Future country list, so Pakistani students use the Open Program.",
+  "eligibility": "Mid-degree students (year 3-4 Bachelor's or first-year Master's) with 2+ years completed by 30 Jun 2027 and 3+ months lab/research experience; life sciences or computational/AI work connected to molecular or cellular biology. Must still be enrolled at programme start; graduates not in a further programme are ineligible. No nationality restriction.",
+  "documents": [
+   "Online form (Part 1)",
+   "Uploaded PDF (Part 2)",
+   "Enrollment certificate",
+   "Transcript (unofficial OK)",
+   "Evidence of next-year enrollment or explanatory note"
+  ],
+  "english_test": "Not required (good working English)",
+  "official_url": "https://training.vbc.ac.at/summer-school/",
+  "source_urls": [
+   "https://training.vbc.ac.at/how-to-apply/",
+   "https://training.vbc.ac.at/summer-school/talents-for-future/",
+   "https://training.vbc.ac.at/summer-school/housing/benefits/"
+  ],
+  "verified": true,
+  "fit": "low",
+  "fit_note": "Only computational-biology labs suit her and she must still be enrolled at the July 2027 start, which UET graduation may prevent.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Computational Biology",
+   "Bioinformatics",
+   "Life Sciences",
+   "Austria"
+  ],
+  "language": {
+   "required": "no",
+   "when": "not_required",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "A good working level of English is required; no certificate requested on the application page.",
+   "source": "https://training.vbc.ac.at/summer-school/talents-for-future/"
+  }
+ }
+]

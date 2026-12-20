@@ -1,6 +1,6 @@
 # Scholarship Desk
 
-A dashboard of funded master's programmes, Erasmus Mundus Joint Masters and research awards for a CS graduate (Fall 2027 intake), with deadlines checked on official pages. A daily email lists the next 5 deadlines to work on.
+A dashboard of funded master's programmes, Erasmus Mundus Joint Masters, government scholarships, summer research internships and other funding open to Pakistani CS students (Fall 2027 intake), with deadlines checked on official pages. A daily email lists the next 5 deadlines to work on.
 
 - **Live site:** GitHub Pages (built by `.github/workflows/deploy.yml` on every push to `main`)
 - **Daily email:** `.github/workflows/reminder.yml`, 08:00 Pakistan time
@@ -10,9 +10,12 @@ A dashboard of funded master's programmes, Erasmus Mundus Joint Masters and rese
 | Path | What |
 |---|---|
 | `data/raw/*.json` | Research output, one file per batch (schema in `data/raw/SCHEMA.md`) |
+| `data/raw/lang_*.json` | English-language requirements per id (test needed?, when, IELTS/TOEFL/Duolingo minimums, MOI letter) |
+| `data/overrides.json` | Master review decisions on top of the raw data, each with a `_why` |
+| `data/raw/QUEUE.md` | Research queue: which batch covered what, and known gaps |
 | `data/scholarships.json` | Merged dataset the site and the email both read |
 | `backend/core.py` | Status rules and the "next 5" picker |
-| `backend/main.py` | FastAPI: `/api/scholarships`, `/api/scholarships/{id}`, `/api/digest` |
+| `backend/main.py` | FastAPI: `/api/scholarships?category=&status=&fit=&lang=&sort=deadline|fit|name&order=`, `/api/scholarships/{id}`, `/api/digest` |
 | `backend/remind.py` | Builds and sends the email |
 | `frontend/` | React + Vite dashboard |
 
@@ -29,6 +32,10 @@ Frontend-only dev: `cd frontend && npm run dev` (run `python -m backend.merge` f
 Preview the email without sending it: `python -m backend.remind --dry-run`
 
 Tests: `python -m backend.test_core` and `cd frontend && npm test`
+
+## English test filter
+
+`lang` (API) and the "English test" dropdown (site) take: `none` (no English test; French-taught programmes excluded), `moi` (English-medium letter from a Pakistani university accepted), `duolingo`, `later` (score can follow the offer), `strict` (only IELTS/TOEFL), `unknown`.
 
 ## Update a deadline
 

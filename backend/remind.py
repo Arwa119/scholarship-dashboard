@@ -8,9 +8,9 @@ from datetime import date
 from email.message import EmailMessage
 from html import escape
 
-from backend.core import load, next_up, days_left
+from backend.core import load, next_up, days_left, lang_hint
 
-LABEL = {"erasmus": "Erasmus Mundus", "masters": "Master's", "research": "Research", "other": "Other funding"}
+LABEL = {"erasmus": "Erasmus Mundus", "masters": "Master's", "research": "Research", "internship": "Research internship", "other": "Other funding"}
 
 
 def when(d):
@@ -35,7 +35,7 @@ def build(items, url, today=None):
             due = "~" + due
         if not s.get("verified"):
             approx += " [unconfirmed]"
-        lines.append(f"- {s['name']}: {due}{approx}, {when(d)}\n  {s['official_url']}")
+        lines.append(f"- {s['name']}: {due}{approx}, {when(d)}\n  English: {lang_hint(s)}\n  {s['official_url']}")
         color = "#b4432b" if d <= 7 else "#a66b00" if d <= 30 else "#2f5d50"
         rows.append(
             '<tr><td style="padding:12px 0;border-bottom:1px solid #e7e2d8">'
@@ -43,11 +43,12 @@ def build(items, url, today=None):
             f'{LABEL.get(s["category"], "")} &middot; {escape(s.get("country", ""))}</div>'
             f'<a href="{escape(s["official_url"])}" style="font-size:16px;color:#1d2a3a;font-weight:600;text-decoration:none">'
             f'{escape(s["name"])}</a>'
-            f'<div style="font-size:13px;color:#4a463e;margin-top:2px">{escape(s.get("deadline_note", "")[:180])}</div></td>'
+            f'<div style="font-size:13px;color:#4a463e;margin-top:2px">{escape(s.get("deadline_note", "")[:180])}</div>'
+            f'<div style="font-size:12px;color:#6b6557;margin-top:4px">English: {escape(lang_hint(s))}</div></td>'
             '<td style="padding:12px 0 12px 16px;border-bottom:1px solid #e7e2d8;text-align:right;white-space:nowrap;vertical-align:top">'
             f'<div style="font-size:20px;font-weight:700;color:{color}">{d}d</div>'
             f'<div style="font-size:12px;color:#6b6557">{due}{approx}</div></td></tr>')
-    text = "Your next scholarship deadlines:\n\n" + "\n".join(lines) + f"\n\nDashboard: {url}\n"
+    text = "Your next scholarship deadlines:\n\n" + "\n".join(lines) + (f"\n\nDashboard: {url}\n" if url else "\n")
     link = f'<a href="{escape(url)}" style="color:#2f5d50">Open the dashboard</a> for documents and eligibility. ' if url else ""
     html = ('<div style="font-family:Georgia,serif;max-width:600px;margin:auto;color:#1d2a3a">'
             '<p style="font-size:15px">Good morning. Here is what to work on next:</p>'

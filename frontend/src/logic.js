@@ -56,3 +56,42 @@ export function matches(s, q) {
   const hay = fold(`${s.name} ${s.provider} ${s.country} ${s.tags.join(' ')}`)
   return words.every((w) => new RegExp(`(^|[^a-z0-9])${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`).test(hay))
 }
+
+// Language-test filters and one-line hint. Mirrors backend/core.py (LANG_FILTERS, lang_match, lang_hint).
+export const LANG_FILTERS = {
+  none: 'No English test needed',
+  moi: 'English-medium (MOI) letter accepted',
+  duolingo: 'Duolingo accepted',
+  later: 'Test can follow the offer',
+  strict: 'Only IELTS / TOEFL',
+  unknown: 'Not stated',
+}
+
+export function langMatch(s, key) {
+  const L = s.language || {}
+  const tests = L.tests || []
+  switch (key) {
+    case 'none': return L.required === 'no' && !L.taught_in
+    case 'moi': return L.moi_accepted === true
+    case 'duolingo': return tests.includes('Duolingo')
+    case 'later': return L.when === 'after_selection'
+    case 'strict': return L.required === 'yes' && tests.length > 0
+      && tests.every((t) => t === 'IELTS' || t === 'TOEFL') && L.moi_accepted !== true
+    case 'unknown': return !s.language || !L.required || L.required === 'unknown'
+    default: return true
+  }
+}
+
+export function langHint(s) {
+  const L = s.language || {}
+  const tests = L.tests || []
+  if (L.taught_in) return `Taught in ${L.taught_in}: ${L.taught_in} proof needed, no English test`
+  if (L.required === 'no') return tests.length ? 'No English test required (scores optional)' : 'No English test needed'
+  const bits = []
+  if (L.moi_accepted === true) bits.push('English-medium letter accepted')
+  if (L.duolingo) bits.push(`Duolingo ${String(L.duolingo).match(/\d+/)?.[0] ?? L.duolingo}`)
+  if (L.when === 'after_selection') bits.push('test can follow the offer')
+  else if (L.when === 'at_application' && L.moi_accepted !== true) bits.push('test score needed by the deadline')
+  if (!bits.length && tests.length) bits.push(`${tests.slice(0, 2).join(' / ')} required`)
+  return bits.join(', ') || 'Language rules: check the official page'
+}
