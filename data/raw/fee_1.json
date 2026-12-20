@@ -1,0 +1,450 @@
+{
+  "em-aiss": {
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://aissprogram.eu/application-procedure/"
+    }
+  },
+  "em-dream": {
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://master-dream.ec-nantes.fr/admission/students/fees-scholarships"
+    }
+  },
+  "em-emmah": {
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://master-emmah.eu/application-and-admission/application"
+    }
+  },
+  "em-geotech": {
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://mastergeotech.info/how-to-apply/application-submission/"
+    }
+  },
+  "em-ipsrs-photonics": {
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://master-photonics4security.eu/faqs/"
+    }
+  },
+  "em-morphophen": {
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": "Site rate-limited (HTTP 429) on every attempt; earlier research noted the UAB online application as 'no fee' but this could not be re-confirmed.",
+      "source": "https://morphophen.eu/"
+    }
+  },
+  "em-unite-codas": {
+    "application_fee": {
+      "required": false,
+      "amount": "EUR 0",
+      "waiver": "Studyinfo (Finnish national application service, used by CoDaS) exempts degree programmes taking part in Erasmus Mundus from the EUR 100 Finnish application fee (read via official-domain search snippet); the programme site itself does not mention a fee.",
+      "source": "https://opintopolku.fi/konfo/en/sivu/application-fee"
+    }
+  },
+  "emjm-digicrea": {
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://master-digicrea.univ-st-etienne.fr/en/useful-info/faq-1.html"
+    }
+  },
+  "emjm-europubhealth-plus": {
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.europubhealth.org/f-a-q-questions-answers/"
+    }
+  },
+  "emjm-ifros": {
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://ifrosmaster.org/ifros-applicants/fees-grants"
+    }
+  },
+  "emjm-quarmen": {
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://master-quarmen.eu/apply/application-procedure"
+    }
+  },
+  "emjm-sustagri": {
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www2.unavarra.es/gesadj/Estudios/master/sustagri/FAQ%20FEES_SCHOLARSHIPS.pdf"
+    }
+  },
+  "vienna-biocenter-summer-school": {
+    "application_fee": {
+      "required": false,
+      "amount": "EUR 0",
+      "waiver": null,
+      "source": "https://training.vbc.ac.at/summer-school/"
+    }
+  },
+  "cactus-tuebingen-internship": {
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.projects.tuebingen.mpg.de/"
+    }
+  },
+  "juelich-jsc-guest-student-programme": {
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.fz-juelich.de/en/jsc/education/master-students/guest-student-programme"
+    }
+  },
+  "oist-research-internship": {
+    "application_fee": {
+      "required": true,
+      "amount": "JPY 5000",
+      "waiver": "Non-refundable; no waivers for personal financial situations. Applicants unable to pay due to international sanctions may contact OIST.",
+      "source": "https://www.oist.jp/admissions/research-internship/apply-research-internship"
+    }
+  },
+  "embl-techdev-internship": {
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": "Not stated; programme has no dedicated funding (terms agreed with host).",
+      "source": "https://www.embl.org/about/info/scientific-visitor-programme/fellowships/techdev/"
+    }
+  },
+  "ntu-global-connect-fellowship": {
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.ntu.edu.sg/about-us/global/global-connect-fellowship/faqs"
+    }
+  },
+  "cern-summer-student-programme": {
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/"
+    }
+  },
+  "academia-sinica-tiip": {
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://tigpsip.apps.sinica.edu.tw/pageProgram.php"
+    }
+  },
+  "australia-awards-pakistan": {
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://australiaawardspakistan.org/"
+    }
+  },
+  "brunei-bdgs": {
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": "Not stated; separate UBD/UTB university online applications are also required and may carry their own fee.",
+      "source": "https://www.mfa.gov.bn/Pages/online-bdgs.aspx"
+    }
+  },
+  "brock-msc-computer-science-thesis": {
+    "application_fee": {
+      "required": true,
+      "amount": "CAD 120",
+      "waiver": "CAD 120 for MA/MSc/PhD programs, paid to OUAC (from Brock graduate FAQ via official-domain search snippet; site blocked direct fetch).",
+      "source": "https://brocku.ca/graduate-studies/future-students/faq/"
+    }
+  },
+  "ets-maitrise-avec-memoire": {
+    "application_fee": {
+      "required": true,
+      "amount": "CAD 141",
+      "waiver": "International applicants CAD 141 (Canadians/PR CAD 57); non-refundable. Exempt: exchange students, lab research interns, holders of a Université du Québec network diploma.",
+      "source": "https://www.etsmtl.ca/etudier-a-lets/admission"
+    }
+  },
+  "lakehead-msc-computer-science-thesis": {
+    "application_fee": {
+      "required": true,
+      "amount": "CAD 125",
+      "waiver": null,
+      "source": "https://www.lakeheadu.ca/programs/graduate/programs/masters/computer-science"
+    }
+  },
+  "mcgill-msc-computer-science-thesis": {
+    "application_fee": {
+      "required": true,
+      "amount": "CAD 143.82",
+      "waiver": "Non-refundable (Summer/Fall 2027); covers a second programme application at no extra cost. No waiver described.",
+      "source": "https://www.mcgill.ca/gradapplicants/how-apply/application-steps"
+    }
+  },
+  "polymtl-maitrise-recherche-genie-informatique": {
+    "application_fee": {
+      "required": true,
+      "amount": "CAD 106.91",
+      "waiver": "Non-refundable (Fall 2026 onward). Applicants with studies outside Canada also pay CAD 287.32 for the first equivalence file (read via official-domain search snippet; site blocked direct fetch).",
+      "source": "https://etudiant.polymtl.ca/etudes/droits-de-scolarite/frais-administratifs"
+    }
+  },
+  "stfx-msc-computer-science-thesis": {
+    "application_fee": {
+      "required": true,
+      "amount": null,
+      "waiver": "StFX calendar says a non-refundable application fee is due on application; an older official graduate form lists CAD 100 but the current amount could not be confirmed (site blocked fetching).",
+      "source": "https://www.stfx.ca/sites/default/files/documents/2026-2027%20Academic%20Calendar_Jun19.pdf"
+    }
+  },
+  "ualberta-msc-computing-science-thesis": {
+    "application_fee": {
+      "required": true,
+      "amount": "CAD 135",
+      "waiver": "University offers no fee exemptions, but the Computing Science department may fund waivers for a small number of students from underdeveloped countries via its 2027/28 Fee Waiver Application form (amount listed is for Fall 2026 admission).",
+      "source": "https://www.ualberta.ca/en/computing-science/graduate-studies/programs-and-admissions/applications-and-admissions/index.html"
+    }
+  },
+  "udem-maitrise-informatique": {
+    "application_fee": {
+      "required": true,
+      "amount": "CAD 106.75",
+      "waiver": "CAD 83.40 base fee per term (paid once even for several programmes) + CAD 23.35 per programme (Winter 2027 rates). No other waivers.",
+      "source": "https://admission.umontreal.ca/admission/depot-de-la-demande/payer-les-frais-dadmission/"
+    }
+  },
+  "umoncton-msc-informatique": {
+    "application_fee": {
+      "required": true,
+      "amount": "CAD 300",
+      "waiver": "Non-refundable file-review fee for international applicants; CAD 230 is credited against university fees at first registration.",
+      "source": "https://www.umoncton.ca/processus-d%E2%80%99admission-pour-%C3%A9tudiants-internationaux"
+    }
+  },
+  "uottawa-mcs-computer-science-thesis": {
+    "application_fee": {
+      "required": true,
+      "amount": "CAD 110",
+      "waiver": "Non-refundable fee paid to OUAC; CAD 110 is stated for most uOttawa graduate programmes (some faculties CAD 125); not confirmed on the MCS page itself (uottawa.ca blocked fetching, read via official-domain search snippets).",
+      "source": "https://www.uottawa.ca/study/graduate-studies/how-to-apply"
+    }
+  },
+  "uqar-maitrise-informatique-recherche": {
+    "application_fee": {
+      "required": true,
+      "amount": "CAD 90.28",
+      "waiver": "Non-refundable, payable by credit card when submitting; no separate international rate stated (from UQAR admission form PDF, Aug 2025).",
+      "source": "https://www.uqar.ca/app/uploads/2025/08/Demande-dadmission_2025-08.pdf"
+    }
+  },
+  "usask-msc-computer-science-thesis": {
+    "application_fee": {
+      "required": true,
+      "amount": "CAD 145",
+      "waiver": "Non-refundable; CAD 145 for international (CAD 125 domestic). No waiver mentioned.",
+      "source": "https://grad.usask.ca/admissions/how-to-apply.php"
+    }
+  },
+  "western-msc-computer-science-thesis": {
+    "application_fee": {
+      "required": true,
+      "amount": "CAD 185",
+      "waiver": null,
+      "source": "https://csd.uwo.ca/graduate/future/faq.html"
+    }
+  },
+  "csc-chinese-government-hec": {
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.hec.gov.pk/english/HECAnnouncements/Pages/cgs.aspx"
+    }
+  },
+  "helsinki-masters-scholarship": {
+    "application_fee": {
+      "required": true,
+      "amount": "EUR 100",
+      "waiver": "One-time national Finnish application fee for non-EU/EEA/Swiss applicants (covers all applications for the same term); no waivers on financial grounds. Exempt only e.g. EU/EEA citizens, certain Finnish residence permits, Erasmus Mundus programmes. The scholarship itself has no separate fee.",
+      "source": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-international-masters-programmes/how-apply"
+    }
+  },
+  "hku-mphil-computer-science-pgs": {
+    "application_fee": {
+      "required": true,
+      "amount": "HKD 780",
+      "waiver": "Non-refundable per application; HKU states 'a waiver of application fee will not be considered'. PGS is considered via the same RPg application.",
+      "source": "https://gradsch.hku.hk/prospective_students/application/faq_on_application"
+    }
+  },
+  "government-of-ireland-ies": {
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://hea.ie/policy/internationalisation/goi-ies/"
+    }
+  },
+  "kazakhstan-government-grant-foreign-citizens": {
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://oq.gov.kz/en/b-ship"
+    }
+  },
+  "adb-japan-scholarship-program": {
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": "Not stated by ADB; the partner institution's own admission application may carry a fee.",
+      "source": "https://www.adb.org/work-with-us/careers/japan-scholarship-program"
+    }
+  },
+  "isdb-scholarships": {
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.isdb.org/scholarships"
+    }
+  },
+  "nl-scholarship": {
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": "Not stated for the scholarship; the required Dutch master's application may carry the institution's own fee.",
+      "source": "https://www.studyinnl.org/finances/nl-scholarship"
+    }
+  },
+  "utwente-uts": {
+    "application_fee": {
+      "required": true,
+      "amount": "EUR 100",
+      "waiver": "No fee for the UTS form itself, but UTS requires admission to a UT master's; EEMCS programmes (incl. Computer Science) charge a non-refundable EUR 100 to applicants with a non-Dutch degree (paid once for several programmes). No financial waivers.",
+      "source": "https://www.utwente.nl/en/education/master/how-to-apply/application-fee/"
+    }
+  },
+  "russia-government-quota-pakistan": {
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://education-in-russia.com/"
+    }
+  },
+  "chalmers-ipoet-adlerbert-scholarships": {
+    "application_fee": {
+      "required": true,
+      "amount": "SEK 900",
+      "waiver": "Fee is for the universityadmissions.se programme application (required before the scholarship); paid by most non-EU/EEA/Swiss citizens incl. Pakistanis; non-refundable, no waiver.",
+      "source": "https://universityadmissions.se/en/apply-to-masters/pay-your-application-fee-non-eueea-masters/"
+    }
+  },
+  "uppsala-global-scholarship": {
+    "application_fee": {
+      "required": true,
+      "amount": "SEK 900",
+      "waiver": "Scholarship eligibility requires the universityadmissions.se application fee to be paid by the deadline; scholarship covers tuition only, not the application fee.",
+      "source": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships"
+    }
+  },
+  "thailand-tipp-tica": {
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://tica-thaigov.mfa.go.th/en/page/long-term-scholarships"
+    }
+  },
+  "cambridge-trust-masters-studentship": {
+    "application_fee": {
+      "required": true,
+      "amount": "GBP 85",
+      "waiver": "No separate Trust fee; you pay the Cambridge postgraduate course application fee (GBP 85 per application, rate from Sept 2025). Automatic country waiver list does NOT include Pakistan.",
+      "source": "https://www.postgraduate.study.cam.ac.uk/apply/how/application-fee"
+    }
+  },
+  "commonwealth-shared-scholarship": {
+    "application_fee": {
+      "required": false,
+      "amount": "GBP 0",
+      "waiver": "CSC charges nothing to apply; the separate UK university course application may carry that university's own fee (not stated by CSC).",
+      "source": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/"
+    }
+  },
+  "ucl-global-masters-scholarship": {
+    "application_fee": {
+      "required": true,
+      "amount": "GBP 90",
+      "waiver": "Fee is for the UCL master's application (standard online fee GBP 90 for most taught courses). Waiver only for hardship from conflict/displacement or UK asylum/refugee status; explicitly not for scholarship applicants.",
+      "source": "https://www.ucl.ac.uk/study/prospective-students/graduate/how-apply/application-fees"
+    }
+  },
+  "schwarzman-scholars": {
+    "application_fee": {
+      "required": false,
+      "amount": "USD 0",
+      "waiver": null,
+      "source": "https://www.schwarzmanscholars.org/frequently-asked-questions/"
+    }
+  },
+  "iclr-financial-assistance": {
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://iclr.cc/Conferences/2026/FinancialAssistance"
+    }
+  },
+  "aauw-international-fellowship": {
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.aauw.org/resources/programs/fellowships-grants/aauw-international-fellowships/"
+    }
+  },
+  "australia-rtp-anu": {
+    "application_fee": {
+      "required": false,
+      "amount": "AUD 0",
+      "waiver": "ANU HDR admissions procedure s.22: 'There is no fee for applications for admission to HDR programs.' RTP is considered automatically with the admission application.",
+      "source": "https://policies.anu.edu.au/ppl/document/ANUP_7869072"
+    }
+  },
+  "swiss-government-excellence-eskas": {
+    "application_fee": {
+      "required": false,
+      "amount": "CHF 0",
+      "waiver": null,
+      "source": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships"
+    }
+  }
+}

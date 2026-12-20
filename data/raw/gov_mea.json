@@ -1,0 +1,696 @@
+[
+  {
+    "id": "khalifa-university-msc-scholarship",
+    "name": "Khalifa University Graduate Scholarship - MSc (Computer Science / Computational Data Science / Robotics)",
+    "provider": "Khalifa University of Science and Technology (Abu Dhabi)",
+    "category": "masters",
+    "country": "United Arab Emirates",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Varies",
+    "funding_details": "Full or partial tuition; may include accommodation, textbooks, medical insurance, visa support and travel to/from UAE for students residing abroad. No MSc stipend amount published.",
+    "deadline": null,
+    "deadline_precision": "unknown",
+    "opens": null,
+    "deadline_note": "Fall 2027 window currently open for PhD only (until 1 Feb 2027); Master's applications 'not yet open' as of 20 Dec 2026 - register interest to be notified. Scholarship considered automatically if interest ticked in admission form.",
+    "eligibility": "Bachelor's in a relevant discipline with min CGPA 3.0/4.0 from an accredited institution; interview required. Open to international applicants; no nationality restriction stated. Awards based on academic merit, research potential and strategic fit.",
+    "documents": [
+      "Online application",
+      "Degree certificate",
+      "Official transcript with grading scale",
+      "UAE MoE equivalency certificate (for non-UAE degrees)",
+      "IELTS/TOEFL score",
+      "CV",
+      "Statement of purpose (500-1000 words)",
+      "2 online references",
+      "Passport copy",
+      "Photo",
+      "Interview"
+    ],
+    "english_test": "IELTS 6.5 overall / TOEFL iBT 91 (test-centre only)",
+    "official_url": "https://www.ku.ac.ae/postgraduate-admission",
+    "source_urls": [
+      "https://www.ku.ac.ae/postgraduate-admission",
+      "https://www.ku.ac.ae/scholarships-graduate",
+      "https://www.ku.ac.ae/admissions/graduate-admissions/graduate-admissions-requirements",
+      "https://www.ku.ac.ae/master"
+    ],
+    "verified": false,
+    "fit": "high",
+    "fit_note": "MSc Computer Science (AI concentration) and Computational Data Science match her ML profile and CGPA; catch is that Master's deadline is not yet published and funding may be partial.",
+    "pakistan_eligible": true,
+    "tags": [
+      "AI",
+      "Computer Science",
+      "Data Science",
+      "Robotics",
+      "UAE"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "at_application",
+      "tests": [
+        "IELTS",
+        "TOEFL"
+      ],
+      "ielts": "6.5 overall (Academic)",
+      "toefl": "91 iBT (no Home Edition)",
+      "duolingo": null,
+      "moi_accepted": false,
+      "note": "English-medium graduates may get a waiver only if they show IELTS 6.0 / TOEFL 79 from their Bachelor's admission; she has no test, so a test is effectively needed. Instruction in English.",
+      "source": "https://www.ku.ac.ae/admissions/graduate-admissions/graduate-admissions-requirements"
+    },
+    "application_fee": {
+      "required": true,
+      "amount": "AED 200 (incl. VAT)",
+      "waiver": null,
+      "source": "https://www.ku.ac.ae/postgraduate-admission"
+    }
+  },
+  {
+    "id": "qatar-university-msc-computing-full-scholarship",
+    "name": "Qatar University Graduate Scholarship (Full Scholarship Package) - MSc in Computing",
+    "provider": "Qatar University",
+    "category": "masters",
+    "country": "Qatar",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Full",
+    "funding_details": "Full tuition waiver + QAR 6,000/month stipend for international Master's students, QAR 4,000/month housing allowance, airfare and healthcare (full-time study required).",
+    "deadline": "2027-02-28",
+    "deadline_precision": "exact",
+    "opens": "2026-12-01",
+    "deadline_note": "Fall 2027 window 1 Dec 2026 - 28 Feb 2027 via online portal; original documents due 21 Apr 2027; decisions 2 May 2027; classes start 22 Aug 2027.",
+    "eligibility": "Bachelor's with CGPA >= 2.80/4.00; final unconditional admission to MSc Computing, interview pass and full-time study. International students are eligible only for the Full Scholarship Package; no nationality restriction stated.",
+    "documents": [
+      "Online application",
+      "Graduation statement",
+      "Official transcripts",
+      "IELTS/TOEFL or English-medium proof",
+      "2 recommendation letters",
+      "Passport copy",
+      "2 photos",
+      "Interview"
+    ],
+    "english_test": "IELTS Academic 6.0 / TOEFL iBT 68, or degree taught in English",
+    "official_url": "https://www.qu.edu.qa/en-us/newsroom/newsdetails/33938",
+    "source_urls": [
+      "https://www.qu.edu.qa/en-us/newsroom/newsdetails/33938",
+      "https://www.qu.edu.qa/en-us/students/admission/graduate/application-timeline"
+    ],
+    "verified": true,
+    "fit": "high",
+    "fit_note": "Fully funded CS master's with stipend, open now, low English bar with MOI route; Pakistani applicants eligible as internationals.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "Computing",
+      "AI",
+      "Qatar",
+      "Fully funded"
+    ],
+    "language": {
+      "required": "waivable",
+      "when": "at_application",
+      "tests": [
+        "IELTS",
+        "TOEFL",
+        "MOI"
+      ],
+      "ielts": "6.0 (Academic)",
+      "toefl": "68 iBT",
+      "duolingo": null,
+      "moi_accepted": true,
+      "note": "A prior degree from an accredited institution taught in English satisfies the requirement; test scores must be within 2 years. Instruction in English.",
+      "source": "https://www.qu.edu.qa/en-us/students/admission/graduate/application-timeline"
+    },
+    "application_fee": {
+      "required": true,
+      "amount": "QAR 350",
+      "waiver": null,
+      "source": "https://www.qu.edu.qa/en-us/students/admission/graduate/application-timeline"
+    }
+  },
+  {
+    "id": "aus-graduate-assistantship",
+    "name": "American University of Sharjah Graduate Assistantship (Master's, e.g. MS Computer Engineering)",
+    "provider": "American University of Sharjah",
+    "category": "masters",
+    "country": "United Arab Emirates",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Varies",
+    "funding_details": "Full or partial tuition waiver and/or stipend, awarded competitively semester by semester (not summer), up to four semesters for master's students.",
+    "deadline": "2027-05-27",
+    "deadline_precision": "exact",
+    "opens": null,
+    "deadline_note": "Deadline for Fall 2027 applicants seeking a Graduate Assistantship (AUS calls dates tentative); non-assistantship deadline 22 Jul 2027. Read via official-domain search snippet (site blocks fetching).",
+    "eligibility": "Four-year bachelor's with CGPA >= 3.0/4.0; tick the assistantship box in the application and submit transcripts and references by the deadline. No nationality restriction stated.",
+    "documents": [
+      "Online application (assistantship box ticked)",
+      "Transcripts",
+      "CV",
+      "2 reference letters",
+      "IELTS/TOEFL/EmSAT score"
+    ],
+    "english_test": "IELTS Academic 6.5 / TOEFL iBT 80 / TOEFL ITP 550 / EmSAT 1550 (conditional admission with IELTS 6.0 / TOEFL 71-79)",
+    "official_url": "https://www.aus.edu/admissions/masters-degrees/deadlines-and-important-dates-for-masters-admissions",
+    "source_urls": [
+      "https://www.aus.edu/admissions/masters-degrees/deadlines-and-important-dates-for-masters-admissions",
+      "https://www.aus.edu/admissions/masters-degrees/application-requirements",
+      "https://www.aus.edu/admissions/financial-grants-and-scholarships"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "Engineering/computing master's in English with possible full waiver + stipend, but funding is competitive and may be partial; university scheme, not government.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Engineering",
+      "UAE",
+      "Assistantship"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "at_application",
+      "tests": [
+        "IELTS",
+        "TOEFL",
+        "EmSAT"
+      ],
+      "ielts": "6.5 (Academic)",
+      "toefl": "80 iBT",
+      "duolingo": null,
+      "moi_accepted": false,
+      "note": "Only AUS graduates are exempt; English-medium degree not listed as a waiver. Some programmes may set higher scores.",
+      "source": "https://www.aus.edu/admissions/masters-degrees/application-requirements"
+    },
+    "application_fee": {
+      "required": true,
+      "amount": "AED 450 + 5% VAT",
+      "waiver": null,
+      "source": "https://www.aus.edu/admissions/masters-degrees/application-requirements"
+    }
+  },
+  {
+    "id": "kfupm-graduate-scholarship-ms",
+    "name": "KFUPM Graduate Scholarship - MS (Thesis-Based)",
+    "provider": "King Fahd University of Petroleum and Minerals (KFUPM)",
+    "category": "masters",
+    "country": "Saudi Arabia",
+    "levels": [
+      "Masters",
+      "PhD"
+    ],
+    "funding": "Full",
+    "funding_details": "No tuition, monthly stipend (by category, amount not published), free furnished on-campus housing, air tickets for internationals, medical/dental care, textbooks, conference support; RA-MS roles possible.",
+    "deadline": "2027-12-15",
+    "deadline_precision": "estimated",
+    "opens": null,
+    "deadline_note": "MS (Thesis-Based)/PhD window 1 Nov - 15 Dec 2026 is already closed (5 days ago); next expected ~Nov-Dec 2027. Project-based MS window 3 Jan - 7 Feb 2027 (self-funded/cohort).",
+    "eligibility": "Four-year bachelor's in science/engineering with GPA >= 3.00/4.00; 'distinguished applicants with high GPA'. Scholarships cover all PhD programmes but only select MS programmes without a corresponding PhD track - MS Computer Science likely not covered (KFUPM has a CS PhD); Direct-Entry PhD is the funded route. Open to international applicants.",
+    "documents": [
+      "Online application (apply.kfupm.edu.sa)",
+      "Transcripts",
+      "Degree certificate",
+      "English test score",
+      "Recommendation letters",
+      "Possible interview"
+    ],
+    "english_test": "MS: IELTS 6.0 / TOEFL iBT 70 / Duolingo 105; PhD: IELTS 6.5 / TOEFL 80 / Duolingo 120",
+    "official_url": "https://cgis.kfupm.edu.sa/admission/kfupm-scholarship",
+    "source_urls": [
+      "https://cgis.kfupm.edu.sa/",
+      "https://cgis.kfupm.edu.sa/admission/kfupm-scholarship",
+      "https://kfupm.edu.sa/study/international-students/fees-and-scholarships",
+      "https://kfupm.edu.sa/study/international-students/apply-as-an-international-student"
+    ],
+    "verified": false,
+    "fit": "low",
+    "fit_note": "Generous package and English instruction, but the Fall 2027 window just closed and MS scholarships exclude programmes with PhD tracks (likely incl. CS); Direct-Entry PhD would be the funded path.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "Saudi Arabia",
+      "Fully funded"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "at_application",
+      "tests": [
+        "IELTS",
+        "TOEFL",
+        "Duolingo"
+      ],
+      "ielts": "6.0 (MS) / 6.5 (PhD)",
+      "toefl": "70 iBT (MS) / 80 iBT (PhD)",
+      "duolingo": "105 (MS) / 120 (PhD)",
+      "moi_accepted": false,
+      "note": "Waiver only for KFUPM graduates and graduates from native English-speaking countries (USA, Canada, UK, Australia, NZ). Instruction in English.",
+      "source": "https://kfupm.edu.sa/study/international-students/apply-as-an-international-student"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://kfupm.edu.sa/study/international-students/apply-as-an-international-student"
+    }
+  },
+  {
+    "id": "study-in-saudi-kau-international-scholarship",
+    "name": "Saudi Government Scholarships for International Students (Study in Saudi) - e.g. King Abdulaziz University Master's",
+    "provider": "Saudi Ministry of Education / King Abdulaziz University (via Study in Saudi platform)",
+    "category": "masters",
+    "country": "Saudi Arabia",
+    "levels": [
+      "Masters",
+      "PhD",
+      "Bachelor"
+    ],
+    "funding": "Full",
+    "funding_details": "Fully funded seat: tuition, monthly stipend, arrival allowance, healthcare, housing (subject to availability), subsidized meals, thesis printing allowance, annual return airfare, graduation shipping allowance.",
+    "deadline": "2027-10-06",
+    "deadline_precision": "estimated",
+    "opens": "2027-09-16",
+    "deadline_note": "KAU window for non-Saudi applicants (inside and outside KSA) was 16 Sep - 6 Oct 2026 via StudyInSaudi - closed; next round expected ~Sep-Oct 2027 (likely for 2028 entry). Other universities (KSU, IMSIU, IU Madinah) use the same platform with their own windows.",
+    "eligibility": "Non-Saudi applicants living outside the Kingdom without residency; age max 30 for Master's (35 PhD); prior degree graded at least 'Very Good'; good conduct and medical fitness. No nationality exclusions stated.",
+    "documents": [
+      "StudyInSaudi online application",
+      "Degree and transcripts",
+      "2 academic recommendation letters",
+      "English test score",
+      "Good conduct certificate",
+      "Medical fitness",
+      "Passport"
+    ],
+    "english_test": "TOEFL iBT 61 / IELTS 5.0 (KAU)",
+    "official_url": "https://kau.edu.sa/en/page-legacy/international-student-scholarships",
+    "source_urls": [
+      "https://kau.edu.sa/en/page-legacy/international-student-scholarships",
+      "https://kau.edu.sa/en/announcement/the-date-for-opening-admission-applications-for-non-saudi-students-residing-both-inside-and-outside-the-kingdom-for-undergraduate-and-postgraduate-programs"
+    ],
+    "verified": false,
+    "fit": "medium",
+    "fit_note": "Fully funded and Pakistan-eligible, but the 2026 window just closed so earliest realistic entry is 2028; language of instruction for KAU CS master's not confirmed (some Saudi graduate programmes teach in Arabic).",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "Saudi Arabia",
+      "Government",
+      "Fully funded"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "at_application",
+      "tests": [
+        "IELTS",
+        "TOEFL"
+      ],
+      "ielts": "5.0",
+      "toefl": "61 iBT",
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "KAU scholarship page lists English test minimums; no MOI waiver stated; Arabic requirement not mentioned but programme language should be checked per programme.",
+      "source": "https://kau.edu.sa/en/page-legacy/international-student-scholarships"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://kau.edu.sa/en/page-legacy/international-student-scholarships"
+    }
+  },
+  {
+    "id": "brazil-pec-pg",
+    "name": "PEC-PG - Programa de Estudantes-Convenio de Pos-Graduacao (Brazil) - Mestrado Pleno",
+    "provider": "CAPES / Brazilian Ministry of Foreign Affairs (MRE) / CNPq",
+    "category": "masters",
+    "country": "Brazil",
+    "levels": [
+      "Masters",
+      "PhD"
+    ],
+    "funding": "Full",
+    "funding_details": "Monthly CAPES scholarship and health-insurance allowance for up to 24 months (full master's); tuition-free public universities. Outbound airfare NOT covered (MRE pays return ticket on graduation).",
+    "deadline": "2027-10-08",
+    "deadline_precision": "estimated",
+    "opens": null,
+    "deadline_note": "Latest call Edital 12/2025: candidate applications 14 Aug - 8 Oct 2025 (after extension) for studies starting 2026. No newer call published as of Dec 2026; next call expected ~Jul-Oct 2027 for 2028 entry.",
+    "eligibility": "Non-Brazilian citizens residing in a participating country - Pakistan is listed among the 10 Asian countries in Edital 12/2025. Completed bachelor's; must not already hold a master's; needs ORCID ID and Lattes CV; nominated vacancy at a Brazilian graduate programme.",
+    "documents": [
+      "Photo ID / passport",
+      "Proof of residence abroad",
+      "ORCID ID",
+      "Lattes CV",
+      "Research project (Portuguese, Spanish or English)",
+      "Personal statement (max 600 words)",
+      "Bachelor's diploma and transcripts",
+      "Employment letter if applicable"
+    ],
+    "english_test": "Not required by CAPES; language proficiency set by each host programme (Portuguese often required)",
+    "official_url": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-de-estudantes-convenio-de-pos-graduacao-pec-pg",
+    "source_urls": [
+      "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-de-estudantes-convenio-de-pos-graduacao-pec-pg",
+      "https://formeditais.campusvirtual.fiocruz.br/editais/public-call-capes-122025-pec-pg-program-english-version"
+    ],
+    "verified": false,
+    "fit": "low",
+    "fit_note": "Pakistan eligible and funded, but needs a bachelor's already completed (next call ~2027 for 2028 entry), most programmes teach in Portuguese and travel to Brazil is self-paid.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "Brazil",
+      "Government",
+      "Portuguese"
+    ],
+    "language": {
+      "required": "unknown",
+      "when": "at_application",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Applicants declare language proficiency in the form; each host programme applies its own language rules - many CS master's are taught in Portuguese, so Portuguese study is likely required.",
+      "source": "https://formeditais.campusvirtual.fiocruz.br/editais/public-call-capes-122025-pec-pg-program-english-version"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://formeditais.campusvirtual.fiocruz.br/editais/public-call-capes-122025-pec-pg-program-english-version"
+    }
+  },
+  {
+    "id": "mexico-amexcid-becas-excelencia",
+    "name": "Becas de Excelencia del Gobierno de Mexico para Extranjeros (AMEXCID) - Maestria",
+    "provider": "Secretaria de Relaciones Exteriores (SRE) / AMEXCID",
+    "category": "masters",
+    "country": "Mexico",
+    "levels": [
+      "Masters",
+      "PhD",
+      "Research"
+    ],
+    "funding": "Full",
+    "funding_details": "Monthly stipend of 4x UMA for master's (MXN 13,202 in 2024 call; ~MXN 14,264 reported for 2026), tuition per host-university agreement, IMSS health insurance from month 7, visa fee exemption, return airfare at end, domestic transport. Up to 24 months.",
+    "deadline": "2027-06-30",
+    "deadline_precision": "estimated",
+    "opens": "2027-05-15",
+    "deadline_note": "2024 call ran 16 May - 28 Jun 2024 on SIGCA; 2026 call reportedly closed 22 Jun 2026 (secondary source). Next call expected ~May-Jun 2027; awards start Sep-Dec, so realistic entry Fall 2027/early 2028.",
+    "eligibility": "Foreign nationals of 180+ eligible countries (list in Annex 5 - Pakistan not confirmed from the annex). Must already hold an acceptance letter from a participating Mexican university and a GPA >= 85/100 (8.5/10) on the last transcript; completed bachelor's degree required. Selection partly first-come-first-served.",
+    "documents": [
+      "Passport copy",
+      "Signed declaration letter (Formato 1)",
+      "CV (Formato 2, max 4 pages)",
+      "Medical certificate (< 3 months)",
+      "Acceptance letter from Mexican university (< 60 days, stating GPA >= 85)",
+      "Bachelor's degree certificate",
+      "Transcript with GPA >= 85/100",
+      "Tutoring-language commitment letter if not studying in Spanish",
+      "Spanish translations of all documents"
+    ],
+    "english_test": "Not required; application in Spanish",
+    "official_url": "https://www.gob.mx/amexcid",
+    "source_urls": [
+      "https://www.gob.mx/cms/uploads/attachment/file/916570/2024_Convocatoria_Beca_de_Excelencia_2024_ESP_.pdf"
+    ],
+    "verified": false,
+    "fit": "low",
+    "fit_note": "Government-funded, but requires a prior acceptance letter, a completed degree at application, and Spanish (registration and most programmes in Spanish); Pakistan's presence in Annex 5 not confirmed.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Mexico",
+      "Government",
+      "Spanish"
+    ],
+    "language": {
+      "required": "no",
+      "when": "not_required",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "No English test; registration must be in Spanish and documents translated to Spanish. Study is normally in Spanish - if not, the host must commit in writing to tutoring in another language.",
+      "source": "https://www.gob.mx/cms/uploads/attachment/file/916570/2024_Convocatoria_Beca_de_Excelencia_2024_ESP_.pdf"
+    },
+    "application_fee": {
+      "required": false,
+      "amount": null,
+      "waiver": "No fee mentioned in the call; costs not listed are not covered",
+      "source": "https://www.gob.mx/cms/uploads/attachment/file/916570/2024_Convocatoria_Beca_de_Excelencia_2024_ESP_.pdf"
+    }
+  },
+  {
+    "id": "sabanci-gsens-graduate-scholarship-ms-cs",
+    "name": "Sabanci University Graduate Scholarship - MSc Computer Science and Engineering (thesis)",
+    "provider": "Sabanci University, Graduate School of Engineering and Natural Sciences (GSENS)",
+    "category": "masters",
+    "country": "Turkiye",
+    "levels": [
+      "Masters",
+      "PhD"
+    ],
+    "funding": "Full",
+    "funding_details": "Full Scholarship: 100% tuition exemption (intl tuition USD 24,500/yr), 43,500 TL/month stipend for 10 months, free double dorm room, health insurance, laptop, conference support (2026-27 rates). Project and tuition-waiver-only variants also exist.",
+    "deadline": "2027-06-04",
+    "deadline_precision": "exact",
+    "opens": "2027-01-22",
+    "deadline_note": "Fall 2027-28: early application window 22 Jan - 5 Apr 2027, regular period 6 Apr - 4 Jun 2027 (academic calendar). Scholarship decided by Admissions Committee with admission.",
+    "eligibility": "Bachelor's degree (final-term students may apply; must complete by enrolment); last institution must be YOK-recognised; ALES 65 / GRE Q 153 / GAT (Pakistan NTS) 65; interviews in English. Open to international applicants.",
+    "documents": [
+      "Online application",
+      "Official transcript",
+      "Statement of purpose (1-2 pages)",
+      "CV",
+      "2 recommendation letters (online)",
+      "GRE/ALES/GAT score",
+      "English proficiency certificate or ELAE eligibility",
+      "Degree proof or final-term enrolment letter"
+    ],
+    "english_test": "TOEFL iBT 80 / PTE 69 / CAE B / CPE C (no IELTS listed), or Sabanci ELAE exam",
+    "official_url": "https://www.sabanciuniv.edu/en/graduate-scholarships",
+    "source_urls": [
+      "https://www.sabanciuniv.edu/en/academic-calendar",
+      "https://www.sabanciuniv.edu/en/graduate-scholarships",
+      "https://www.sabanciuniv.edu/en/academic/university-registration-scholarships-and-fees/graduate-applications-requirements-2026-2027",
+      "https://fens.sabanciuniv.edu/en/graduate-application"
+    ],
+    "verified": true,
+    "fit": "high",
+    "fit_note": "Funded thesis MSc in CS taught in English, accepts Pakistani GAT in place of GRE and final-year applicants; modest TL stipend.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "Turkiye",
+      "Fully funded"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "at_application",
+      "tests": [
+        "TOEFL",
+        "PTE",
+        "Cambridge"
+      ],
+      "ielts": null,
+      "toefl": "80 iBT (no Home Edition, no MyBest)",
+      "duolingo": null,
+      "moi_accepted": false,
+      "note": "English-medium degree is not a waiver (only Sabanci graduates); without a score you can be admitted conditionally via the in-house ELAE exam after the deadline, else English prep (not covered by scholarship).",
+      "source": "https://www.sabanciuniv.edu/en/academic/university-registration-scholarships-and-fees/graduate-applications-requirements-2026-2027"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.sabanciuniv.edu/en/academic/university-registration-scholarships-and-fees/graduate-applications-requirements-2026-2027"
+    }
+  },
+  {
+    "id": "koc-university-graduate-fellowship-ms-cse",
+    "name": "Koc University Graduate Fellowship - MSc Computer Sciences and Engineering (thesis)",
+    "provider": "Koc University, Graduate School of Sciences and Engineering (GSSE)",
+    "category": "masters",
+    "country": "Turkiye",
+    "levels": [
+      "Masters",
+      "PhD"
+    ],
+    "funding": "Full",
+    "funding_details": "Thesis MS tuition listed as fully funded (0 TL); KU Graduate Fellowship adds a monthly stipend (39,000 TL per GSSE page, Oct 2026), dorm or housing allowance, health insurance and meal card. Separate Presidential Fellowship (higher stipend, deadline 15 May in last seen cycle).",
+    "deadline": null,
+    "deadline_precision": "unknown",
+    "opens": null,
+    "deadline_note": "Spring 2026/27 deadline was 5 Dec 2026; Fall 2026/27 period has ended; Fall 2027/28 dates not yet shown on apply.ku.edu.tr. Official GSSE pages block automated fetching; scholarship offered automatically with admission.",
+    "eligibility": "Undergraduate degree, preferably engineering or relevant science; ALES 75 or GRE 155; English test for non-native speakers. Open to international applicants.",
+    "documents": [
+      "Online application",
+      "CV",
+      "2 recommendation letters (referee forms)",
+      "ALES/GRE score",
+      "English test score",
+      "Official transcripts",
+      "Statement of purpose",
+      "Motivation letter"
+    ],
+    "english_test": "TOEFL iBT 80 (or YDS/e-YDS/YOKDIL 80)",
+    "official_url": "https://apply.ku.edu.tr/courses/course/60-msc-computer-sciences-and-engineering---thesis",
+    "source_urls": [
+      "https://apply.ku.edu.tr/courses/course/60-msc-computer-sciences-and-engineering---thesis"
+    ],
+    "verified": false,
+    "fit": "medium",
+    "fit_note": "Strong fully funded CS thesis MSc in English, but GRE 155 required and Fall 2027 deadline not yet published.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "Turkiye",
+      "Fully funded"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "at_application",
+      "tests": [
+        "TOEFL"
+      ],
+      "ielts": null,
+      "toefl": "80 iBT",
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Programme page lists TOEFL iBT 80 (or Turkish YDS-family exams); IELTS, Duolingo and MOI waivers not mentioned.",
+      "source": "https://apply.ku.edu.tr/courses/course/60-msc-computer-sciences-and-engineering---thesis"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": "Fee of TRY 1,000 shown only for the non-thesis track",
+      "source": "https://apply.ku.edu.tr/courses/course/60-msc-computer-sciences-and-engineering---thesis"
+    }
+  },
+  {
+    "id": "bilkent-graduate-scholarship-ms-computer-engineering",
+    "name": "Bilkent University Graduate Scholarship / Assistantship - MS Computer Engineering",
+    "provider": "Bilkent University, Graduate School of Engineering and Science",
+    "category": "masters",
+    "country": "Turkiye",
+    "levels": [
+      "Masters",
+      "PhD"
+    ],
+    "funding": "Full",
+    "funding_details": "All accepted full-time Computer Engineering graduate students receive tuition scholarships; almost all are offered teaching/research assistantships with monthly stipend, health insurance and on-campus housing.",
+    "deadline": "2027-06-01",
+    "deadline_precision": "estimated",
+    "opens": null,
+    "deadline_note": "Fall 2027 deadline not yet published; Fall 2026 regular deadline was 1 Jun 2026 (late 1 Jul 2026), so ~1 Jun 2027 expected. Spring 2027 round closed 9 Nov 2026.",
+    "eligibility": "Bachelor's degree (proof if already obtained; conditional admission possible with pending scores); GRE General required for foreign students (Quant >= 157); interview if invited. Open to international applicants.",
+    "documents": [
+      "Online application",
+      "Transcripts",
+      "Proof of degree (if obtained)",
+      "Statement of purpose",
+      "2 recommendation letters",
+      "GRE score",
+      "IELTS/TOEFL score"
+    ],
+    "english_test": "IELTS Academic 6.5 (min 5.5 each) / TOEFL iBT 87 / Bilkent PAE C",
+    "official_url": "https://mfbe.bilkent.edu.tr/?page_id=17",
+    "source_urls": [
+      "https://mfbe.bilkent.edu.tr/?page_id=17",
+      "https://w3.cs.bilkent.edu.tr/graduate-programs/"
+    ],
+    "verified": false,
+    "fit": "medium",
+    "fit_note": "Strong funded CS MS in English, but GRE Quant 157 is required of foreign applicants and the Fall 2027 deadline is an estimate.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "Turkiye",
+      "Assistantship"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "after_selection",
+      "tests": [
+        "IELTS",
+        "TOEFL"
+      ],
+      "ielts": "6.5 overall (5.5 each)",
+      "toefl": "87 iBT",
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Conditional admission possible with pending scores; official scores required by registration. Duolingo and MOI waiver not mentioned.",
+      "source": "https://mfbe.bilkent.edu.tr/?page_id=17"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://mfbe.bilkent.edu.tr/?page_id=17"
+    }
+  },
+  {
+    "id": "kyrgyzstan-state-funded-scholarship-pakistan",
+    "name": "Kyrgyz Republic State-Funded Scholarships for Pakistani Students (via HEC)",
+    "provider": "Ministry of Science, Higher Education and Innovation of the Kyrgyz Republic (circulated by HEC Pakistan)",
+    "category": "masters",
+    "country": "Kyrgyzstan",
+    "levels": [
+      "Bachelor",
+      "Masters",
+      "PhD"
+    ],
+    "funding": "Full",
+    "funding_details": "Five fully funded seats for Pakistani students at Kyrgyz universities (2026-27 round); detailed benefits not published in the notice.",
+    "deadline": "2027-07-31",
+    "deadline_precision": "estimated",
+    "opens": null,
+    "deadline_note": "2026-27 round deadline was 31 Jul 2026 (HEC notice); portal shows Kyrgyz-hosted competitions typically May-July. Next round expected ~mid-2027 for 2027-28 entry.",
+    "eligibility": "Pakistani students; only 5 seats across all levels. Further criteria are in each competition announcement on student.edu.gov.kg.",
+    "documents": [
+      "Online application on student.edu.gov.kg",
+      "Documents per competition announcement (not published in notice)"
+    ],
+    "english_test": "Unknown",
+    "official_url": "http://student.edu.gov.kg/",
+    "source_urls": [
+      "https://www.neduet.edu.pk/sites/default/files/users/student_affairs/5%20state%20funded%20scholarship.pdf",
+      "http://student.edu.gov.kg/"
+    ],
+    "verified": false,
+    "fit": "low",
+    "fit_note": "Explicitly for Pakistanis but only 5 seats, unclear CS master's offer and instruction likely Russian/Kyrgyz.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Kyrgyzstan",
+      "Government",
+      "HEC",
+      "Russian"
+    ],
+    "language": {
+      "required": "unknown",
+      "when": "unknown",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Language of instruction not stated; most Kyrgyz state programmes teach in Russian or Kyrgyz, so host-language study is likely required.",
+      "source": "http://student.edu.gov.kg/"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "http://student.edu.gov.kg/"
+    }
+  }
+]

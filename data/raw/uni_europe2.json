@@ -1,0 +1,1276 @@
+[
+  {
+    "id": "saarbruecken-graduate-school-cs-prep-phase",
+    "name": "Saarbrücken Graduate School of Computer Science - Preparatory Phase (fast-track after Bachelor's, with scholarship)",
+    "provider": "Saarland University / Saarland Informatics Campus (Graduate School of Computer Science)",
+    "category": "masters",
+    "country": "Germany",
+    "levels": [
+      "Masters",
+      "PhD"
+    ],
+    "funding": "Full",
+    "funding_details": "Admitted candidates are fully funded in the preparatory phase: EUR 992 per month for up to 18 months; no tuition at Saarland University (semester fee approx. EUR 350). A Master's degree can be obtained after the preparatory phase plus a Master's thesis, then continuation to PhD.",
+    "deadline": "2027-04-30",
+    "deadline_precision": "month",
+    "opens": null,
+    "deadline_note": "Graduate School page: materials due by end of April for October (winter) start, end of October for April start. Page copyright 2022 - reconfirm on application portal.",
+    "eligibility": "Excellent Bachelor's in computer science or related field with strong mathematical background; school advises applying only if roughly in the top 10% of class. No nationality restriction stated.",
+    "documents": [
+      "Online application",
+      "Transcripts",
+      "Statement of purpose",
+      "Recommendation letters (sent by referees)",
+      "TOEFL or equivalent / personal English statement"
+    ],
+    "english_test": "TOEFL or equivalent; may be waived if English is very good (personal statement required)",
+    "official_url": "https://www.graduateschool-computerscience.de/",
+    "source_urls": [
+      "https://www.graduateschool-computerscience.de/financial-matters/",
+      "https://www.graduateschool-computerscience.de/?p=43",
+      "https://www.graduateschool-computerscience.de/?p=221"
+    ],
+    "verified": true,
+    "fit": "high",
+    "fit_note": "CS research-track funding straight after a Bachelor's; her top-1% record matches the top-10% bar.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "Fast-track PhD",
+      "Germany",
+      "Stipend"
+    ],
+    "language": {
+      "required": "waivable",
+      "when": "at_application",
+      "tests": [
+        "TOEFL"
+      ],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "FAQ: TOEFL or any equivalent test; if no score by deadline submit a personal statement and send certificate later; school may waive the test if English is very good.",
+      "source": "https://www.graduateschool-computerscience.de/?p=43"
+    },
+    "application_fee": {
+      "required": false,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.graduateschool-computerscience.de/?p=43"
+    }
+  },
+  {
+    "id": "ista-phd-program-direct-from-bachelors",
+    "name": "ISTA PhD Program (direct entry with Bachelor's)",
+    "provider": "Institute of Science and Technology Austria (ISTA)",
+    "category": "research",
+    "country": "Austria",
+    "levels": [
+      "PhD"
+    ],
+    "funding": "Full",
+    "funding_details": "Funded doctoral programme with rotations; applicants with a Bachelor's degree are encouraged. Salary/funding amounts are on the ISTA Funding & Awards page (not read in this task).",
+    "deadline": "2027-01-08",
+    "deadline_precision": "exact",
+    "opens": null,
+    "deadline_note": "Application deadline 8 Jan 2027, 15:00 CET; reference letters due 12 Jan 2027 23:59 CET. Classes start 15 Sep 2027. PhD (not Master's) route.",
+    "eligibility": "Bachelor's or Master's in computer science, mathematics, data science, physics, biology etc. are encouraged to apply. Selection via interviews and lab rotations.",
+    "documents": [
+      "CV",
+      "Statement of purpose",
+      "Answers to 3 additional questions",
+      "Transcripts and diplomas (English + original)",
+      "3 referees"
+    ],
+    "english_test": "No test score listed; all documents in English",
+    "official_url": "https://phd.pages.ista.ac.at/phd-application-admission/",
+    "source_urls": [
+      "https://phd.pages.ista.ac.at/phd-application-admission/"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "Excellent funded CS/ML route directly from a Bachelor's, but it is a PhD, not a Master's, and the deadline is in 3 weeks.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "Machine Learning",
+      "PhD",
+      "Austria"
+    ],
+    "language": {
+      "required": "unknown",
+      "when": "unknown",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Admission page lists no English test requirement; only that all documents must be in English.",
+      "source": "https://phd.pages.ista.ac.at/phd-application-admission/"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://phd.pages.ista.ac.at/phd-application-admission/"
+    }
+  },
+  {
+    "id": "groningen-eric-bleumink-fellowship",
+    "name": "Eric Bleumink Fellowship (University of Groningen)",
+    "provider": "University of Groningen (Eric Bleumink Fund)",
+    "category": "masters",
+    "country": "Netherlands",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Full",
+    "funding_details": "Covers tuition, international travel, subsistence, books and health insurance. Max four awards per year; nominated by faculties (no direct application).",
+    "deadline": "2027-12-01",
+    "deadline_precision": "estimated",
+    "opens": null,
+    "deadline_note": "Only applicants whose Master's application is submitted in Studielink and the Progress Portal before 1 December are considered; 1 Dec 2026 has passed for 2027 intake, so next is ~1 Dec 2027 for Sept 2028.",
+    "eligibility": "Citizens of listed countries (Pakistan is listed); excellent grades; provisional/unconditional admission to a UG Master's by 1 February; strong English. Nominated by Admissions Office (up to two per faculty).",
+    "documents": [
+      "Full UG Master's application (Studielink + Progress Portal)",
+      "Transcripts",
+      "Motivation letter",
+      "References",
+      "English test"
+    ],
+    "english_test": "Per programme (UG Master's English requirements)",
+    "official_url": "https://www.rug.nl/education/scholarships/eric-bleumink-fellowship?lang=en",
+    "source_urls": [
+      "https://www.rug.nl/education/scholarships/eric-bleumink-fellowship?lang=en"
+    ],
+    "verified": true,
+    "fit": "low",
+    "fit_note": "Full funding and Pakistan eligible, but the 1 Dec 2026 cut-off for Fall 2027 has passed and only ~4 awards exist university-wide.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computing Science",
+      "AI",
+      "Netherlands",
+      "Full scholarship"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "at_application",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Fellowship page requires strong English proficiency; exact test scores are set by each UG Master's programme (not read).",
+      "source": "https://www.rug.nl/education/scholarships/eric-bleumink-fellowship?lang=en"
+    },
+    "application_fee": {
+      "required": true,
+      "amount": null,
+      "waiver": "Fellowship page: regular UG application fee must be paid, no waiver",
+      "source": "https://www.rug.nl/education/scholarships/eric-bleumink-fellowship?lang=en"
+    }
+  },
+  {
+    "id": "maastricht-nl-high-potential-scholarship",
+    "name": "Maastricht University NL-High Potential Scholarship",
+    "provider": "Maastricht University (with Dutch Ministry of Education)",
+    "category": "masters",
+    "country": "Netherlands",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Full",
+    "funding_details": "Tuition at cost, living expenses EUR 20,150 (13 months, EUR 1,550/month) or EUR 38,750 (25 months), insurance, visa costs, pre-academic training; air tickets not included.",
+    "deadline": "2027-12-10",
+    "deadline_precision": "estimated",
+    "opens": "2027-10-01",
+    "deadline_note": "2027-28 cycle: programme application must be complete in Studielink by 10 Dec 2026 (passed); scholarship form 1 Oct 2026 - 1 Feb 2027. Next cycle (2028-29) opens 1 Oct 2027.",
+    "eligibility": "Non-EU/EEA nationals (no EU dual nationality) applying to a participating full-time UM Master's; excellent academic record (official GPA document required). Participating programme list not confirmed for CS/AI in this task.",
+    "documents": [
+      "Complete Master's application via Studielink",
+      "Scholarship application form",
+      "Official GPA document + grading system explanation"
+    ],
+    "english_test": "Per programme admission requirements",
+    "official_url": "https://www.maastrichtuniversity.nl/support/your-studies-begin/coming-maastricht-university-abroad/scholarships/maastricht-university",
+    "source_urls": [
+      "https://www.maastrichtuniversity.nl/support/your-studies-begin/coming-maastricht-university-abroad/scholarships/maastricht-university"
+    ],
+    "verified": true,
+    "fit": "low",
+    "fit_note": "Full award open to Pakistanis, but the 10 Dec 2026 programme-application prerequisite for Fall 2027 has passed; CS/AI participation not confirmed.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Data Science",
+      "AI",
+      "Netherlands",
+      "Full scholarship"
+    ],
+    "language": {
+      "required": "unknown",
+      "when": "unknown",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Language rules are set per Master's programme; not read for a CS/AI programme in this task.",
+      "source": "https://www.maastrichtuniversity.nl/support/your-studies-begin/coming-maastricht-university-abroad/scholarships/maastricht-university"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": "Some programmes charge a handling fee (payable by 10 Dec), not covered by the scholarship",
+      "source": "https://www.maastrichtuniversity.nl/support/your-studies-begin/coming-maastricht-university-abroad/scholarships/maastricht-university"
+    }
+  },
+  {
+    "id": "unil-masters-grant",
+    "name": "UNIL Master's Scholarship (Master's grants for foreign graduates)",
+    "provider": "Université de Lausanne (UNIL)",
+    "category": "masters",
+    "country": "Switzerland",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Partial",
+    "funding_details": "CHF 1,600 per month for the statutory programme length; holders pay only CHF 80 semester fee. 10 awards per year; does not fully cover Lausanne living costs (~CHF 2,000/month).",
+    "deadline": "2027-11-01",
+    "deadline_precision": "estimated",
+    "opens": "2027-09-01",
+    "deadline_note": "2027/28 application closed 1 Nov 2026; 2028/29 application opens Sept 2027, deadline 1 November (pattern).",
+    "eligibility": "Foreign university degree equivalent to a 180-ECTS Bachelor's with outstanding results; no nationality or age limit stated. Scholarship application doubles as Master's admission. Some programmes excluded (medicine, most law, etc.).",
+    "documents": [
+      "CV with photo",
+      "Cover letter (1-2 pages)",
+      "Diplomas and transcripts",
+      "Secondary school diploma",
+      "Passport copy",
+      "Language certificate (if required)",
+      "Proof of fee payment",
+      "2 recommendation letters (emailed by referees)"
+    ],
+    "english_test": "C1 English for English-taught programmes (C1 French for French-taught); waived if Bachelor's fully taught in that language",
+    "official_url": "https://www.unil.ch/unil/en/home/menuinst/etudier/mobilite-et-echange/etudiantes-et-etudiants-internationaux/etudiantes-internationaux-reguliers/bourse-de-master.html",
+    "source_urls": [
+      "https://www.unil.ch/unil/en/home/menuinst/etudier/mobilite-et-echange/etudiantes-et-etudiants-internationaux/etudiantes-internationaux-reguliers/bourse-de-master.html"
+    ],
+    "verified": true,
+    "fit": "low",
+    "fit_note": "Fall 2027 cycle closed, and UNIL has no core CS Master's (only adjacent data/IS programmes).",
+    "pakistan_eligible": true,
+    "tags": [
+      "Switzerland",
+      "Data Science",
+      "Merit scholarship"
+    ],
+    "language": {
+      "required": "waivable",
+      "when": "at_application",
+      "tests": [
+        "MOI"
+      ],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": true,
+      "note": "C1 certificate (max 2 years old) unless the Bachelor's was taught entirely in the programme language; specific tests not listed.",
+      "source": "https://www.unil.ch/unil/en/home/menuinst/etudier/mobilite-et-echange/etudiantes-et-etudiants-internationaux/etudiantes-internationaux-reguliers/bourse-de-master.html"
+    },
+    "application_fee": {
+      "required": true,
+      "amount": "CHF 200",
+      "waiver": "Non-refundable and non-waivable",
+      "source": "https://www.unil.ch/unil/en/home/menuinst/etudier/mobilite-et-echange/etudiantes-et-etudiants-internationaux/etudiantes-internationaux-reguliers/bourse-de-master.html"
+    }
+  },
+  {
+    "id": "unige-excellence-master-fellowships",
+    "name": "Excellence Master Fellowships - Faculty of Science, University of Geneva",
+    "provider": "Université de Genève (Faculty of Science)",
+    "category": "masters",
+    "country": "Switzerland",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Partial",
+    "funding_details": "CHF 10,000 to 15,000 per year, renewed for the regular programme duration on success; covers Faculty of Science Master's including computer science.",
+    "deadline": "2027-02-28",
+    "deadline_precision": "estimated",
+    "opens": null,
+    "deadline_note": "UNIGE pages blocked automated reading; recent official snippets give 28 February each year (older cycles 15 March). Unverified for 2027.",
+    "eligibility": "Excellent students holding a Bachelor's (or equivalent) applying to a Faculty of Science Master's (incl. Computer Science). Details not read.",
+    "documents": [
+      "Online application form",
+      "CV",
+      "Transcripts",
+      "Motivation letter",
+      "Recommendation letters"
+    ],
+    "english_test": "Unknown (not read)",
+    "official_url": "https://www.unige.ch/sciences/en/enseignements/formations/masters/excellencemasterfellowships/",
+    "source_urls": [],
+    "verified": false,
+    "fit": "medium",
+    "fit_note": "Covers CS Master's and past winners include CS, but deadline and requirements could not be read on the official page.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "Switzerland",
+      "Merit scholarship"
+    ],
+    "language": {
+      "required": "unknown",
+      "when": "unknown",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Official page blocks automated access; language rules not read.",
+      "source": "https://www.unige.ch/sciences/en/enseignements/formations/masters/excellencemasterfellowships/"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.unige.ch/sciences/en/enseignements/formations/masters/excellencemasterfellowships/"
+    }
+  },
+  {
+    "id": "ip-paris-phd-track-excellence-scholarship",
+    "name": "IP Paris PhD Track excellence scholarship (Computer Science / Data & AI tracks)",
+    "provider": "Institut Polytechnique de Paris",
+    "category": "masters",
+    "country": "France",
+    "levels": [
+      "Masters",
+      "PhD"
+    ],
+    "funding": "Partial",
+    "funding_details": "Best admitted PhD Track students get an excellence scholarship of up to EUR 10,000/year during the Master's phase (possible doctoral funding after); all PhD Track students pay reduced fees (EUR 243-255/yr Master's phase).",
+    "deadline": "2027-01-14",
+    "deadline_precision": "exact",
+    "opens": "2026-10-28",
+    "deadline_note": "PhD Track has a single admission session 28 Oct 2026 - 14 Jan 2027; scholarship assessed automatically on admission.",
+    "eligibility": "Holders of a Bachelor's degree (or equivalent 3-year degree); any nationality. Tracks include Computer Science and Data & Artificial Intelligence.",
+    "documents": [
+      "Degrees and transcripts",
+      "2 academic references (online)",
+      "CV",
+      "Motivation letter",
+      "English proof (B2)"
+    ],
+    "english_test": "B2 English: TOEIC, IELTS, TOEFL or Cambridge; exempt if previous programme taught in English",
+    "official_url": "https://www.ip-paris.fr/en/education/phd-track",
+    "source_urls": [
+      "https://www.ip-paris.fr/en/education/phd-track",
+      "https://www.ip-paris.fr/en/news/masters-and-phd-tracks-your-guide-2027-admissions",
+      "https://www.ip-paris.fr/en/education/useful-information/admissions"
+    ],
+    "verified": true,
+    "fit": "high",
+    "fit_note": "5-year CS/AI research track open to Bachelor's grads with funding and near-zero fees; English-medium degree exempts the test.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "Data Science",
+      "France",
+      "PhD Track"
+    ],
+    "language": {
+      "required": "waivable",
+      "when": "at_application",
+      "tests": [
+        "TOEIC",
+        "IELTS",
+        "TOEFL",
+        "Cambridge",
+        "MOI"
+      ],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": true,
+      "note": "B2 level; native speakers and those who completed a programme taught in English are exempt; minimum scores not given.",
+      "source": "https://www.ip-paris.fr/en/education/useful-information/admissions"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.ip-paris.fr/en/education/useful-information/admissions"
+    }
+  },
+  {
+    "id": "paris-saclay-international-masters-scholarship",
+    "name": "Université Paris-Saclay International Master's Scholarship Program",
+    "provider": "Université Paris-Saclay",
+    "category": "masters",
+    "country": "France",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Partial",
+    "funding_details": "EUR 10,000 per year paid monthly Sep-June, plus up to EUR 900 for travel/visa; renewed for M2 if progressing. Not cumulable with Eiffel or Erasmus Mundus.",
+    "deadline": "2027-03-31",
+    "deadline_precision": "estimated",
+    "opens": null,
+    "deadline_note": "2026 cycle: coordinator selection by 25 Mar, scholarship form 31 Mar, results mid-May. 2027 dates not yet published. Must first be admitted to a Master's before that programme's deadline.",
+    "eligibility": "Foreign nationals under 30 in the application year, first-time enrolment in French higher education, admitted to a Paris-Saclay Master's (all fields incl. computer science/AI). Ineligible if other funding over EUR 600/month.",
+    "documents": [
+      "Master's application and admission",
+      "Online scholarship form (after coordinator nomination)",
+      "2 references (for some applicants)",
+      "Statement of purpose"
+    ],
+    "english_test": "Per Master's programme",
+    "official_url": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+    "source_urls": [
+      "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program"
+    ],
+    "verified": false,
+    "fit": "high",
+    "fit_note": "Strong CS/AI Master's (e.g. M1 AI, Data Science) with a sizeable stipend; nomination depends on early admission.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "Data Science",
+      "France"
+    ],
+    "language": {
+      "required": "unknown",
+      "when": "unknown",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Scholarship page states no language rule; requirements set by each Master's programme (not read).",
+      "source": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program"
+    }
+  },
+  {
+    "id": "uga-idex-master-scholarship",
+    "name": "Université Grenoble Alpes IdEx Master Scholarships",
+    "provider": "Université Grenoble Alpes (IdEx)",
+    "category": "masters",
+    "country": "France",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Partial",
+    "funding_details": "EUR 9,000 for an M1 year, EUR 5,500 for an M2 year; one year at a time, reapply for year two.",
+    "deadline": null,
+    "deadline_precision": "rolling",
+    "opens": null,
+    "deadline_note": "No separate scholarship deadline: faculties select from Master's applicants; calendars vary by degree. 2026-27 call ran 11 Dec 2025 - 31 Jul 2026; 2027-28 call not yet published.",
+    "eligibility": "International students enrolled at, or graduated from, a non-French university; admitted to an eligible UGA / Grenoble INP Master's (not all degrees eligible - check e.g. MoSIG / Data Science).",
+    "documents": [
+      "Master's application (per degree)",
+      "Academic records"
+    ],
+    "english_test": "Per Master's programme",
+    "official_url": "https://international.univ-grenoble-alpes.fr/come-to-uga/scholarships-and-funding/call-for-applications-idex-master-scholarships-2026-2027-academic-year-1545508.kjsp",
+    "source_urls": [
+      "https://international.univ-grenoble-alpes.fr/come-to-uga/scholarships-and-funding/call-for-applications-idex-master-scholarships-2026-2027-academic-year-1545508.kjsp"
+    ],
+    "verified": false,
+    "fit": "medium",
+    "fit_note": "Grenoble has strong CS/AI Master's, but award is partial and degree eligibility must be checked.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "France"
+    ],
+    "language": {
+      "required": "unknown",
+      "when": "unknown",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Set by each degree; not read.",
+      "source": "https://international.univ-grenoble-alpes.fr/come-to-uga/scholarships-and-funding/call-for-applications-idex-master-scholarships-2026-2027-academic-year-1545508.kjsp"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://international.univ-grenoble-alpes.fr/come-to-uga/scholarships-and-funding/call-for-applications-idex-master-scholarships-2026-2027-academic-year-1545508.kjsp"
+    }
+  },
+  {
+    "id": "kuleuven-inspiring-the-outstanding-scholarship",
+    "name": "KU Leuven Inspiring the Outstanding Scholarship",
+    "provider": "KU Leuven",
+    "category": "masters",
+    "country": "Belgium",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Full",
+    "funding_details": "Full tuition waiver (pay only ~EUR 140 admin fee) plus EUR 13,200 allowance per year for up to two years. Only one award available university-wide.",
+    "deadline": "2027-01-15",
+    "deadline_precision": "exact",
+    "opens": "2026-10-15",
+    "deadline_note": "Programme application (with Scholarships & Master Mind Candidacy Form annexed) and online candidacy both by 15 Jan 2027 23:59 CET; nominees notified by 10 Mar, 1-min video by 16 Mar 2027.",
+    "eligibility": "All nationalities; high GPA; previous degrees from outside Flanders; not currently enrolled at a Flemish institution. Eligible programmes include Master of Engineering: Computer Science (Leuven).",
+    "documents": [
+      "Complete KU Leuven Master's application",
+      "KU Leuven Scholarships & Master Mind Candidacy Form",
+      "Online candidacy registration",
+      "English test (taken before 15 Jan)",
+      "Motivational video (if nominated)"
+    ],
+    "english_test": "Engineering Science: IELTS 7.0 (no sub-score below 6.5) / TOEFL iBT (new scale) 5 (no sub-score below 4.5) / CAE 185",
+    "official_url": "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship",
+    "source_urls": [
+      "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship",
+      "https://www.kuleuven.be/scholarships/year/2027-2028/eligible-programmes-2027-2028",
+      "https://eng.kuleuven.be/en/study/prospective-students/degree-seeking-students/prerequisites-for-degree-seeking-students"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "Fully funded and CS-eligible, but just one award and she must sit IELTS/TOEFL before 15 Jan 2027.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "Belgium",
+      "Full scholarship"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "at_application",
+      "tests": [
+        "IELTS",
+        "TOEFL",
+        "Cambridge"
+      ],
+      "ielts": "7.0 overall (6.5 each)",
+      "toefl": "iBT new scale 5 (4.5 each); older iBT 94 per exchange page",
+      "duolingo": null,
+      "moi_accepted": false,
+      "note": "Test must be taken before 15 Jan (results may follow); exemption only for English-taught degrees from AU, English Canada, IE, NZ, UK, US.",
+      "source": "https://eng.kuleuven.be/en/study/prospective-students/degree-seeking-students/prerequisites-for-degree-seeking-students"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.kuleuven.be/english/application"
+    }
+  },
+  {
+    "id": "kuleuven-science-at-leuven-scholarship",
+    "name": "Science@Leuven Scholarship (e.g. Master of Statistics and Data Science)",
+    "provider": "KU Leuven Faculty of Science",
+    "category": "masters",
+    "country": "Belgium",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Partial",
+    "funding_details": "EUR 12,000 allowance per year for up to two years; non-EEA holders also get a partial fee waiver (pay EUR 3,252.72 in 2026-27; 2027-28 amount TBD).",
+    "deadline": "2027-02-15",
+    "deadline_precision": "exact",
+    "opens": "2026-10-01",
+    "deadline_note": "KU Leuven programme application must be complete and valid before 15 Feb 2027; then submit scholarship registration form. Results early May 2027.",
+    "eligibility": "All non-Belgian nationalities; non-Belgian Bachelor's with at least Distinction-equivalent results; no prior KU Leuven study, no Master's/PhD. Eligible programmes are Faculty of Science only (Statistics and Data Science, Mathematics, Physics, etc.) - Computer Science and AI are not eligible.",
+    "documents": [
+      "KU Leuven Master's application",
+      "Transcript with courses/ECTS/grades",
+      "0.5-1 page description of most relevant courses",
+      "2 reference letters",
+      "Motivation letter",
+      "TOEFL/IELTS"
+    ],
+    "english_test": "TOEFL or IELTS minimums per selection criteria (not read)",
+    "official_url": "https://www.kuleuven.be/scholarships/year/2027-2028/science-leuven-scholarship",
+    "source_urls": [
+      "https://www.kuleuven.be/scholarships/year/2027-2028/science-leuven-scholarship"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "Only Statistics and Data Science is relevant (CS/AI excluded); strong stipend and Pakistan eligible.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Data Science",
+      "Statistics",
+      "Belgium"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "at_application",
+      "tests": [
+        "TOEFL",
+        "IELTS"
+      ],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Scholarship page sets TOEFL/IELTS minimums in its selection criteria; exact scores not read.",
+      "source": "https://www.kuleuven.be/scholarships/year/2027-2028/science-leuven-scholarship"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.kuleuven.be/english/application"
+    }
+  },
+  {
+    "id": "bocconi-graduate-merit-award",
+    "name": "Bocconi Graduate Merit Awards 2027-28 (MSc, e.g. AI / Data Science programmes)",
+    "provider": "Università Bocconi",
+    "category": "masters",
+    "country": "Italy",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Fee waiver",
+    "funding_details": "100% waiver of Bocconi ordinary tuition and fees; no cash stipend stated. Awarded with admission results; no separate application.",
+    "deadline": "2027-01-26",
+    "deadline_precision": "exact",
+    "opens": "2026-10-30",
+    "deadline_note": "MSc rounds: II closes 26 Jan 2027, III 11 Mar, IV 29 Apr 2027. Most merit awards go in earlier rounds. Need-based Bocconi4Access is separate.",
+    "eligibility": "First-year MSc applicants in International category assessed on academic standing and dossier; Bachelor's needed by Oct 2027. GMAT/GRE or online Bocconi test compulsory.",
+    "documents": [
+      "Apply2B online application",
+      "Transcripts / GPA",
+      "Dossier and motivation (English)",
+      "GMAT/GRE or Bocconi online test",
+      "Optional video presentation"
+    ],
+    "english_test": "Not required for selection; valid certificate by enrolment deadline and by end of June 2027",
+    "official_url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-graduate-merit-awards-ay-2027-28",
+    "source_urls": [
+      "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-graduate-merit-awards-ay-2027-28",
+      "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/timeline",
+      "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "Tuition-only award and requires GMAT/GRE/Bocconi test; Bocconi's AI/data MSc offerings not confirmed in this task.",
+    "pakistan_eligible": true,
+    "tags": [
+      "AI",
+      "Data Science",
+      "Italy",
+      "Fee waiver"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "after_selection",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "English certification not required to apply; must be submitted by enrolment deadline, at latest end of June 2027; accepted tests on separate page (not read).",
+      "source": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions"
+    },
+    "application_fee": {
+      "required": true,
+      "amount": "EUR 100",
+      "waiver": null,
+      "source": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions"
+    }
+  },
+  {
+    "id": "unibo-international-talents-scholarship",
+    "name": "International Talents @Unibo - Scholarships for international students in Second Cycle (Master's) degrees",
+    "provider": "Università di Bologna",
+    "category": "masters",
+    "country": "Italy",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Partial",
+    "funding_details": "30 grants of EUR 6,500 per year for 2 years plus full tuition waiver (pay ~EUR 157 taxes/insurance) - 2025-26 terms.",
+    "deadline": "2027-05-31",
+    "deadline_precision": "estimated",
+    "opens": null,
+    "deadline_note": "2025-26 call ran 17 Jan - 30 May 2025 (12:00 CEST). 2027-28 call not yet published; expect Jan-May 2027. Unibo Action 1/2 scheme has ended.",
+    "eligibility": "Admission qualification from outside the Italian system (any citizenship); under 30 at deadline; ISEE EUR 16,000-35,000 or equivalent foreign documents; ranked on GRE General (V+Q at least 290, AW at least 3.0).",
+    "documents": [
+      "Studenti Online application",
+      "Passport",
+      "Unofficial GRE report + official ETS report",
+      "Family financial documents for ISEE-equivalent"
+    ],
+    "english_test": "Per Master's programme admission",
+    "official_url": "https://www.unibo.it/en/study/study-grants-and-subsidies/international-talents-unibo-scholarships-for-international-students",
+    "source_urls": [
+      "https://bandi.unibo.it/s/diri/bando-international-talents-unibo-borse-di-studio-per-studenti-internazionali-che-si-immatricolano-ai-corsi-di-laurea-magistrale-dell-universita-di-bologna-per-l-a-a-2025-26/call-for-application/en-bando_international-talents-2526_17-1-25.pdf/@@download/file/EN%20BANDO_INTERNATIONAL%20TALENTS%202526_17-1-25.pdf"
+    ],
+    "verified": false,
+    "fit": "medium",
+    "fit_note": "Usable for Unibo's AI / Computer Science Master's, but requires a GRE and a middle-income ISEE band; 2027 call unpublished.",
+    "pakistan_eligible": true,
+    "tags": [
+      "AI",
+      "Computer Science",
+      "Italy",
+      "GRE"
+    ],
+    "language": {
+      "required": "unknown",
+      "when": "unknown",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Call itself has no language rule; programme admission sets it (not read).",
+      "source": "https://bandi.unibo.it/s/diri/bando-international-talents-unibo-borse-di-studio-per-studenti-internazionali-che-si-immatricolano-ai-corsi-di-laurea-magistrale-dell-universita-di-bologna-per-l-a-a-2025-26/call-for-application/en-bando_international-talents-2526_17-1-25.pdf/@@download/file/EN%20BANDO_INTERNATIONAL%20TALENTS%202526_17-1-25.pdf"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://bandi.unibo.it/s/diri/bando-international-talents-unibo-borse-di-studio-per-studenti-internazionali-che-si-immatricolano-ai-corsi-di-laurea-magistrale-dell-universita-di-bologna-per-l-a-a-2025-26/call-for-application/en-bando_international-talents-2526_17-1-25.pdf/@@download/file/EN%20BANDO_INTERNATIONAL%20TALENTS%202526_17-1-25.pdf"
+    }
+  },
+  {
+    "id": "unitn-international-student-scholarship",
+    "name": "University of Trento scholarships for non-EU Master's applicants (e.g. MSc Computer Science, Data Science, AI Systems)",
+    "provider": "Università di Trento",
+    "category": "masters",
+    "country": "Italy",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Partial",
+    "funding_details": "Top-ranked non-EU applicants living abroad receive a tuition fee waiver plus a yearly grant (EUR 7,200 per university guide; higher for women in STEM), renewable for 2 years on credit progress.",
+    "deadline": "2027-03-04",
+    "deadline_precision": "estimated",
+    "opens": null,
+    "deadline_note": "2026/27 non-EU session ran 17 Dec 2025 - 4 Mar 2026 noon CET. 2027/28 call not yet seen; same pattern expected. No separate scholarship application - based on admission ranking.",
+    "eligibility": "Non-EU applicants residing abroad, ranked at the top of the admission ranking with a minimum score (90/100 in DISI calls). Scholarship paid only after arrival in Italy.",
+    "documents": [
+      "Online admission application",
+      "Transcripts",
+      "CV",
+      "Motivation letter",
+      "English certificate"
+    ],
+    "english_test": "Unknown (UniTrento site blocks automated reading)",
+    "official_url": "https://corsi.unitn.it/en/computer-science-master/enrollment/admission-non-europeans",
+    "source_urls": [],
+    "verified": false,
+    "fit": "high",
+    "fit_note": "Strong CS/AI Master's with automatic merit funding for top non-EU applicants; she would likely rank high.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "Data Science",
+      "Italy"
+    ],
+    "language": {
+      "required": "unknown",
+      "when": "unknown",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "UniTrento pages returned 403/405 to automated fetch; not read.",
+      "source": "https://corsi.unitn.it/en/computer-science-master/enrollment/admission-non-europeans"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://corsi.unitn.it/en/computer-science-master/enrollment/admission-non-europeans"
+    }
+  },
+  {
+    "id": "dsu-toscana-pisa-scholarship",
+    "name": "DSU Toscana regional scholarship (University of Pisa Master's, e.g. Computer Science / AI and Data Engineering)",
+    "provider": "Azienda Regionale DSU Toscana / Università di Pisa",
+    "category": "masters",
+    "country": "Italy",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Full",
+    "funding_details": "Need-based: tuition exemption, free residence (or rent subsidy), free canteen meals and a cash allowance; amount depends on economic status. One year, renewable on merit/economic requirements.",
+    "deadline": "2027-09-06",
+    "deadline_precision": "estimated",
+    "opens": null,
+    "deadline_note": "2026-27 call closed 7 Sep 2026 13:00; next call for 2027-28 expected ~early Sept 2027. Pisa admission deadlines for non-EU vary by programme (e.g. 1 Feb 2027 for Computer Engineering/Cybersecurity).",
+    "eligibility": "Any nationality enrolling in a Pisa degree. Pakistan is not on the 'particularly poor countries' list, so family income/property documents must be translated into Italian and legalised by the Italian embassy.",
+    "documents": [
+      "DSU online application",
+      "Family composition, income and property documents (translated, legalised by Italian embassy)"
+    ],
+    "english_test": "Per Master's programme admission",
+    "official_url": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/dsu-scholarship-university-of-pisa/",
+    "source_urls": [
+      "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/dsu-scholarship-university-of-pisa/",
+      "https://www.unibo.it/en/attachments/particularlypoorordevelopingcountries.pdf/@@download/file/Elenco Paesi Particolarmente Poveri 2026.pdf"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "Generous and open to Pakistanis for CS Master's in Pisa, but need-based with heavy embassy legalisation paperwork.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "Italy",
+      "Need-based",
+      "Regional DSU"
+    ],
+    "language": {
+      "required": "unknown",
+      "when": "unknown",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "DSU grant has no language rule; Pisa Master's admission sets it (not read).",
+      "source": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/dsu-scholarship-university-of-pisa/"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/dsu-scholarship-university-of-pisa/"
+    }
+  },
+  {
+    "id": "ucph-danish-government-scholarship",
+    "name": "University of Copenhagen - Danish Government Scholarship (e.g. MSc Computer Science)",
+    "provider": "University of Copenhagen",
+    "category": "masters",
+    "country": "Denmark",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Full",
+    "funding_details": "Full tuition waiver plus monthly living allowance for 22 months (DKK 11,225/month at 2026 level). Competitive; partial waivers also possible.",
+    "deadline": "2027-01-15",
+    "deadline_precision": "exact",
+    "opens": "2026-11-15",
+    "deadline_note": "Fee-paying (non-EU) applicants: 15 Jan 23:59 CET; portal opens 15 Nov. No separate scholarship application - admitted non-EU applicants are considered automatically. English test must be passed by the deadline.",
+    "eligibility": "Non-EU/EEA/Swiss citizens admitted to a UCPH Master's (e.g. Computer Science), with outstanding academic records; merit-based, no need assessment.",
+    "documents": [
+      "Online Master's application",
+      "Transcripts and diploma",
+      "Course descriptions",
+      "English test (by deadline)",
+      "Application fee receipt"
+    ],
+    "english_test": "IELTS 6.5 (min 6.0 each) / TOEFL iBT 83 (min 20 each) or new-scale 4.5 / Cambridge 180",
+    "official_url": "https://www.ku.dk/studies/masters/application-and-admission/scholarships",
+    "source_urls": [
+      "https://www.ku.dk/studies/masters/application-and-admission/scholarships",
+      "https://www.ku.dk/studies/masters/important-dates-and-deadlines-master-of-science-programmes",
+      "https://www.ku.dk/studies/admission/masters/language-requirements"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "Full award covering CS, but she needs IELTS/TOEFL results by 15 Jan 2027 and MOI is not accepted.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "Data Science",
+      "Denmark",
+      "Full scholarship"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "at_application",
+      "tests": [
+        "IELTS",
+        "TOEFL",
+        "Cambridge"
+      ],
+      "ielts": "6.5 overall (6.0 each)",
+      "toefl": "83 iBT (20 each); new scale 4.5 (4.5 each)",
+      "duolingo": null,
+      "moi_accepted": false,
+      "note": "English-medium Bachelor's is explicitly not accepted as proof; tests passed after the deadline are rejected; MyBest not accepted.",
+      "source": "https://www.ku.dk/studies/admission/masters/language-requirements"
+    },
+    "application_fee": {
+      "required": true,
+      "amount": "DKK 1,120 (covers up to 3 applications); older pages say DKK 750",
+      "waiver": "Only holders of Danish qualifying degree or certain Danish residence permits",
+      "source": "https://www.ku.dk/studies/admission/application-and-tuition-fees"
+    }
+  },
+  {
+    "id": "aarhus-tuition-waiver-scholarship",
+    "name": "Aarhus University Danish State Scholarship / tuition waiver (MSc Computer Science)",
+    "provider": "Aarhus University",
+    "category": "masters",
+    "country": "Denmark",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Fee waiver",
+    "funding_details": "Full (or partial) tuition waiver for the programme; Natural and Technical Sciences (incl. Computer Science) give tuition waiver only, no monthly grant.",
+    "deadline": "2027-01-15",
+    "deadline_precision": "exact",
+    "opens": null,
+    "deadline_note": "Must apply for the Master's by 15 Jan (summer admission) to be considered; waivers may be offered until 1 April acceptance deadline. Automatic consideration.",
+    "eligibility": "Non-EU/EEA applicants liable for tuition, with excellent academic qualifications; tied to the specific programme. Some scholarships reserved for certain nationalities.",
+    "documents": [
+      "Online Master's application",
+      "Transcripts",
+      "English test",
+      "Application fee"
+    ],
+    "english_test": "English B: IELTS 6.5 (6.0 each) / TOEFL iBT 83 (20 each) or new-scale 4.5 (4.0 each)",
+    "official_url": "https://masters.au.dk/scholarships-and-grants",
+    "source_urls": [
+      "https://masters.au.dk/scholarships-and-grants",
+      "https://masters.au.dk/computerscience"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "CS-relevant and automatic, but covers tuition only (no living costs) and needs a test by 15 Jan 2027.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "Denmark",
+      "Fee waiver"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "at_application",
+      "tests": [
+        "IELTS",
+        "TOEFL"
+      ],
+      "ielts": "6.5 overall (6.0 each)",
+      "toefl": "83 iBT (20 each); new scale 4.5 (4.0 each)",
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "AU language page (search snippet) mentions an English-taught-degree exemption, but it is unclear whether it applies to degree applicants from Pakistan.",
+      "source": "https://international.au.dk/education/admissions/exchange/admission-to-aarhus-university/language-requirements"
+    },
+    "application_fee": {
+      "required": true,
+      "amount": "EUR 150",
+      "waiver": null,
+      "source": "https://masters.au.dk/tuitionfees"
+    }
+  },
+  {
+    "id": "uca-idex-msc-scholarship",
+    "name": "Université Côte d'Azur IdEx Academic Excellence Scholarship (e.g. MSc Data Science and AI)",
+    "provider": "Université Côte d'Azur (IdEx UCA JEDI)",
+    "category": "masters",
+    "country": "France",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Partial",
+    "funding_details": "10 awards per year: tuition fee exemption plus EUR 5,000 stipend (two instalments), one year only.",
+    "deadline": "2027-05-10",
+    "deadline_precision": "estimated",
+    "opens": "2027-04-01",
+    "deadline_note": "Form opens each April; 2026 cycle ran 1 Apr - 10 May 2026, 2025 closed 11 May. Results mid-June. Must already have applied to the MSc (eCandidat number).",
+    "eligibility": "Any age or nationality; applicants to UCA international MSc programmes (e.g. Data Science and Artificial Intelligence); academic excellence; not current UCA students; not cumulable.",
+    "documents": [
+      "MSc application (eCandidat number)",
+      "IdEx scholarship form with requested uploads"
+    ],
+    "english_test": "Per MSc (DSAI Eiffel route requires C1 English attestation)",
+    "official_url": "https://univ-cotedazur.eu/msc-programs/tuition-fees/are-you-an-international-student/academic-excellence-scholarships",
+    "source_urls": [
+      "https://univ-cotedazur.eu/msc-programs/tuition-fees/are-you-an-international-student/academic-excellence-scholarships"
+    ],
+    "verified": false,
+    "fit": "medium",
+    "fit_note": "Relevant DS&AI MSc, but modest one-year award and the 2027 window is not yet published.",
+    "pakistan_eligible": true,
+    "tags": [
+      "AI",
+      "Data Science",
+      "France"
+    ],
+    "language": {
+      "required": "unknown",
+      "when": "unknown",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Set by each MSc; the DSAI page asks for a C1 English attestation for Eiffel candidates; tests not specified.",
+      "source": "https://univ-cotedazur.eu/msc-programs/tuition-fees/are-you-an-international-student/academic-excellence-scholarships"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://univ-cotedazur.eu/msc-programs/tuition-fees/are-you-an-international-student/academic-excellence-scholarships"
+    }
+  },
+  {
+    "id": "vu-amsterdam-fellowship-programme",
+    "name": "VU Amsterdam Fellowship Programme (VUFP) - e.g. MSc Artificial Intelligence / Computer Science",
+    "provider": "Vrije Universiteit Amsterdam",
+    "category": "masters",
+    "country": "Netherlands",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Fee waiver",
+    "funding_details": "Covers tuition fees only (no living costs); a few VUFP awardees also receive the one-time EUR 5,000 NL Scholarship. Very small share of applicants funded.",
+    "deadline": "2027-02-01",
+    "deadline_precision": "exact",
+    "opens": "2026-11-01",
+    "deadline_note": "VUFP form due 1 Feb 2027 23:59 CET via VU dashboard; must already be (conditionally) admitted. VU advised programme application by 1 Dec 2026. Results mid-March 2027.",
+    "eligibility": "Non-EU/EEA passport holders paying the higher fee, Bachelor's GPA equivalent to Dutch 8, admitted to a full-time English-taught VU Master's starting Sept 2027; no Dutch degree; one programme only.",
+    "documents": [
+      "VUFP-NLS application form (current version)",
+      "GPA proof / transcript",
+      "Grading scale explanation",
+      "Single PDF via VU dashboard"
+    ],
+    "english_test": "IELTS 6.5 / TOEFL iBT 92 (new scale 4.5); exact sub-scores vary by programme",
+    "official_url": "https://vu.nl/en/education/more-about/incoming-master-scholarships",
+    "source_urls": [
+      "https://vu.nl/en/education/more-about/incoming-master-scholarships",
+      "https://vu.nl/en/education/more-about/apply-masters-programme"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "VU has AI and CS Master's and her GPA fits, but it is tuition-only and admission is needed before 1 Feb.",
+    "pakistan_eligible": true,
+    "tags": [
+      "AI",
+      "Computer Science",
+      "Netherlands",
+      "Fee waiver"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "after_selection",
+      "tests": [
+        "IELTS",
+        "TOEFL",
+        "PTE",
+        "LanguageCert"
+      ],
+      "ielts": "6.5 overall",
+      "toefl": "92 iBT (new scale 4.5)",
+      "duolingo": null,
+      "moi_accepted": false,
+      "note": "Can apply first and submit test later (by 1 June for visa students); exemption only for education in CA, US, UK, IE, NZ, AU (search snippet of VU language page).",
+      "source": "https://vu.nl/en/education/more-about/language-proficiency-requirements-master"
+    },
+    "application_fee": {
+      "required": true,
+      "amount": "EUR 100",
+      "waiver": null,
+      "source": "https://vu.nl/en/education/more-about/apply-masters-programme"
+    }
+  },
+  {
+    "id": "polytechnique-msct-foundation-scholarship",
+    "name": "Ecole Polytechnique MSc&T - Foundation Excellence Scholarships and tuition waivers (e.g. AI & Advanced Visual Computing, Trustworthy AI)",
+    "provider": "Ecole Polytechnique (Institut Polytechnique de Paris)",
+    "category": "masters",
+    "country": "France",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Partial",
+    "funding_details": "Foundation Excellence Scholarship EUR 8,000/year (paid after validating year 1); industrial partner scholarships EUR 4,000-15,000/year; new need-based partial tuition waivers up to EUR 12,300 from the 2027 intake. EUR 3,200 deposit always payable.",
+    "deadline": "2027-01-11",
+    "deadline_precision": "exact",
+    "opens": "2026-09-16",
+    "deadline_note": "Round 2 closes 11 Jan 2027 noon CET - the last round in which scholarships can be applied for. Admitted candidates considered automatically.",
+    "eligibility": "Any nationality admitted to an MSc&T programme (Bachelor's in relevant field); awards on academic excellence and diversity; waivers based on family resources.",
+    "documents": [
+      "Online application per checklist",
+      "Transcripts",
+      "CV",
+      "Motivation letter",
+      "Recommendations",
+      "English test (can follow)"
+    ],
+    "english_test": "TOEFL iBT 95 / IELTS 7.0 / Cambridge C1; waived if last degree taught entirely in English",
+    "official_url": "https://programmes.polytechnique.edu/en/master/admissions-msct/scholarships-and-financial-aid",
+    "source_urls": [
+      "https://programmes.polytechnique.edu/en/master/admissions-msct/scholarships-and-financial-aid",
+      "https://programmes.polytechnique.edu/en/master/admissions-msct/application-deadlines-procedure"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "Excellent AI MSc&T options, but tuition is high and awards are partial; 3 weeks to the last scholarship round.",
+    "pakistan_eligible": true,
+    "tags": [
+      "AI",
+      "Computer Vision",
+      "Data Science",
+      "France"
+    ],
+    "language": {
+      "required": "waivable",
+      "when": "after_selection",
+      "tests": [
+        "TOEFL",
+        "IELTS",
+        "Cambridge",
+        "MOI"
+      ],
+      "ielts": "7.0 Academic",
+      "toefl": "95 iBT",
+      "duolingo": null,
+      "moi_accepted": true,
+      "note": "Offer conditional on score if missing; waived if last degree was taught entirely in English and the certificate/transcript states it (search snippet of official language page).",
+      "source": "https://programmes.polytechnique.edu/en/master/admissions-msct/language-academic-requirements"
+    },
+    "application_fee": {
+      "required": true,
+      "amount": "EUR 95",
+      "waiver": null,
+      "source": "https://programmes.polytechnique.edu/en/master/admissions-msct/application-deadlines-procedure"
+    }
+  },
+  {
+    "id": "ens-psl-international-selection-sciences",
+    "name": "ENS-PSL International Selection (Sciences track incl. Computing Science)",
+    "provider": "Ecole normale supérieure - PSL",
+    "category": "masters",
+    "country": "France",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Partial",
+    "funding_details": "Selected international students enter the ENS diploma with a monthly grant for 3 years (Arts & Humanities: EUR 1,000; Sciences amount not stated on page).",
+    "deadline": "2027-12-15",
+    "deadline_precision": "estimated",
+    "opens": "2027-10-16",
+    "deadline_note": "2027 session ran 16 Oct - 15 Dec 2026 14:00 Paris time (closed). Next session expected Oct-Dec 2027 for 2028 entry.",
+    "eligibility": "Sciences: under 26 at opening date, at least one year of undergraduate study abroad, not more than 6 months enrolled in French institutions, first-time applicant. Disciplines include Computing science.",
+    "documents": [
+      "OnePSL application",
+      "Cover letter (French or English)",
+      "Transcripts",
+      "Recommendation letters"
+    ],
+    "english_test": "Not stated; Sciences letters and oral tests may be in English",
+    "official_url": "https://www.ens.psl.eu/en/une-formation-d-exception/admissions/international/international-selection",
+    "source_urls": [
+      "https://www.ens.psl.eu/en/une-formation-d-exception/admissions/international/international-selection"
+    ],
+    "verified": true,
+    "fit": "low",
+    "fit_note": "Prestigious CS route, but the Fall 2027 session closed 15 Dec 2026 and eligibility after graduating is unclear.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "France",
+      "Research"
+    ],
+    "language": {
+      "required": "no",
+      "when": "not_required",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "No test listed; Sciences candidates may write and sit orals in French or English.",
+      "source": "https://www.ens.psl.eu/en/une-formation-d-exception/admissions/international/international-selection"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.ens.psl.eu/en/une-formation-d-exception/admissions/international/international-selection"
+    }
+  },
+  {
+    "id": "charles-mff-cs-tuition-fee-scholarship",
+    "name": "Computer Science Tuition Fee Scholarship 2027 - Charles University, Faculty of Mathematics and Physics (MSc Computer Science)",
+    "provider": "Charles University (Faculty of Mathematics and Physics, MFF)",
+    "category": "masters",
+    "country": "Czech Republic",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Fee waiver",
+    "funding_details": "Tuition waiver of EUR 7,500 per year for non-EU students (full non-EU fee) for two years of the Master's; up to two Master's awards. No living stipend; not combinable with other scholarships.",
+    "deadline": "2027-04-30",
+    "deadline_precision": "exact",
+    "opens": "2026-12-01",
+    "deadline_note": "Scholarship and programme application both due 30 Apr 2027; CS take-home assignment due ~31 May; results by 31 May 2027.",
+    "eligibility": "Applicants to the English-taught MSc Computer Science starting 2027/28 meeting entry requirements (incl. at least 70% on take-home assignment); final-year students may apply with proof of final year. Dean decides on academic excellence.",
+    "documents": [
+      "CV",
+      "Motivation letter",
+      "Publications list (if any)",
+      "Transcripts",
+      "Scholarship application (email)",
+      "2 recommendation letters sent by referees",
+      "Take-home assignment",
+      "English certificate"
+    ],
+    "english_test": "C1: TOEFL iBT 85 / IELTS 6.5 / Duolingo 110 / Cambridge C1 Advanced",
+    "official_url": "https://www.mff.cuni.cz/en/admissions/scholarships/cstf-scholarships-2027",
+    "source_urls": [
+      "https://www.mff.cuni.cz/en/admissions/scholarships/cstf-scholarships-2027",
+      "https://www.mff.cuni.cz/en/admissions/costs-and-dates",
+      "https://www.mff.cuni.cz/en/admissions/admission-requirements-for-master-s-programmes-in-english/2026-2027"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "Pure CS Master's open to her with Duolingo accepted, but only 2 tuition-only awards and no living costs.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "Czech Republic",
+      "Fee waiver"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "at_application",
+      "tests": [
+        "TOEFL",
+        "IELTS",
+        "Duolingo",
+        "Cambridge",
+        "TOEIC"
+      ],
+      "ielts": "6.5",
+      "toefl": "85 iBT",
+      "duolingo": "110",
+      "moi_accepted": false,
+      "note": "Exemption only for MFF English Bachelor's grads or 2+ years English-only education in listed countries (UK, USA, Canada...); results max 2 years old. Read on 2026/27 requirements page.",
+      "source": "https://www.mff.cuni.cz/en/admissions/admission-requirements-for-master-s-programmes-in-english/2026-2027"
+    },
+    "application_fee": {
+      "required": true,
+      "amount": "CZK 1,500 (~EUR 60)",
+      "waiver": null,
+      "source": "https://www.mff.cuni.cz/en/admissions/costs-and-dates"
+    }
+  }
+]

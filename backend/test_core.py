@@ -1,7 +1,7 @@
 """Self-check for status/digest/email logic. Run: python -m backend.test_core"""
 from datetime import date
 
-from backend.core import status, next_up, days_left, lang_match, lang_hint
+from backend.core import status, next_up, days_left, lang_match, lang_hint, fee_match, slow_docs
 from backend.remind import build
 
 T = date(2026, 12, 19)
@@ -32,6 +32,7 @@ assert [s["id"] for s in next_up(items, 5, T)] == ["med", "soon", "est", "late"]
 assert [s["id"] for s in next_up(items, 2, T)] == ["soon", "est"]  # high fit wins over a sooner medium
 subject, text, html = build(next_up(items, 5, T), "https://example.org", T)
 assert "Next deadline: med" in subject and "+ 3 more" in subject and "https://example.org" in text
+assert "Master's · " in text
 assert "~" in text  # estimated date marked
 strict = mk(language={"required": "yes", "when": "at_application", "tests": ["IELTS", "TOEFL"], "moi_accepted": False})
 det = mk(language={"required": "yes", "when": "after_selection", "tests": ["IELTS", "Duolingo"], "duolingo": "110"})
@@ -42,4 +43,10 @@ assert lang_hint(strict) == "test score needed by the deadline"
 assert not lang_match(mk(language={"required": "no", "taught_in": "French"}), "none")
 assert lang_hint(mk(language={"required": "yes", "when": "unknown", "tests": ["IELTS", "TOEFL", "PTE"]})) == "IELTS / TOEFL required"
 assert lang_hint(mk(language={"required": "yes", "tests": ["Duolingo"], "duolingo": "125 (115 each)"})) == "Duolingo 125"
+assert fee_match(mk(application_fee={"required": False}), "free") and fee_match(mk(), "unknown")
+assert fee_match(mk(application_fee={"required": True, "waiver": "x"}), "paid")
+assert slow_docs(mk(documents=["CV", "IELTS/TOEFL", "Signed agreement", "Degree certificate", "2 reference letters", "Passport"])) == ["2 reference letters", "IELTS/TOEFL", "Degree certificate"]
+assert slow_docs(mk(documents=["IELTS", "Transcript"], language={"moi_accepted": True})) == ["Transcript"]
+from backend.remind import docs_line
+assert docs_line(mk(documents=["CV", "IELTS", "3 reference letters (academic)", "3 reference letters"])) == "3 reference letters, IELTS"
 print("ok")

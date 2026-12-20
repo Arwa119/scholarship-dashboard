@@ -1,0 +1,442 @@
+{
+ "em-copernicus-cde": {
+  "application_fee": {
+   "required": false,
+   "amount": "EUR 0",
+   "waiver": null,
+   "source": "https://master-cde.eu/faq/"
+  }
+ },
+ "em-emai": {
+  "application_fee": {
+   "required": false,
+   "amount": "EUR 0",
+   "waiver": "No application/registration fee for EM scholarship and fee-waiver candidates (UPF portal may show generic fees that do not apply to EMAI); not stated for self-funded-only applicants",
+   "source": "https://www.upf.edu/web/emai/faqs"
+  }
+ },
+ "em-emmbiome": {
+  "application_fee": {
+   "required": null,
+   "amount": null,
+   "waiver": null,
+   "source": "https://emmbiome.eu/how-to-apply/"
+  }
+ },
+ "em-imaging": {
+  "application_fee": {
+   "required": false,
+   "amount": "EUR 0",
+   "waiver": "No fee to apply to the EMJM consortium; site notes partner universities may require their own application fees",
+   "source": "https://emjm-imaging.eu/costs-and-scholarship/"
+  }
+ },
+ "em-maia": {
+  "application_fee": {
+   "required": null,
+   "amount": null,
+   "waiver": null,
+   "source": "https://maiamaster.org/admission/faqs/"
+  }
+ },
+ "em-multicom": {
+  "application_fee": {
+   "required": false,
+   "amount": "EUR 0",
+   "waiver": null,
+   "source": "https://multicom-em.eu/faq/"
+  }
+ },
+ "emjm-carto": {
+  "application_fee": {
+   "required": true,
+   "amount": null,
+   "waiver": "No programme fee stated, but applicants with non-EU degrees (incl. Pakistan) must get a uni-assist VPD, which charges handling fees (amount not on programme page)",
+   "source": "https://cartographymaster.eu/faq/"
+  }
+ },
+ "emjm-ediss": {
+  "application_fee": {
+   "required": null,
+   "amount": null,
+   "waiver": null,
+   "source": "https://www.master-ediss.eu/scholarship/"
+  }
+ },
+ "emjm-gem": {
+  "application_fee": {
+   "required": false,
+   "amount": "EUR 0",
+   "waiver": null,
+   "source": "https://www.gem-msc.eu/apply-to-gem/"
+  }
+ },
+ "emjm-intermaths": {
+  "application_fee": {
+   "required": false,
+   "amount": "EUR 0",
+   "waiver": null,
+   "source": "https://www.intermaths.eu/apply"
+  }
+ },
+ "emjm-replay-games": {
+  "application_fee": {
+   "required": null,
+   "amount": null,
+   "waiver": null,
+   "source": "https://www.replaymasters.eu/"
+  }
+ },
+ "emjm-waves-plus": {
+  "application_fee": {
+   "required": null,
+   "amount": null,
+   "waiver": null,
+   "source": "https://master-waves.eu/index.php/waves-applications-menu/waves-application-faq"
+  }
+ },
+ "insait-surf": {
+  "application_fee": {
+   "required": false,
+   "amount": null,
+   "waiver": "No application fee mentioned on the official application page; funded internship",
+   "source": "https://insait.ai/surf/"
+  }
+ },
+ "cispa-summer-research-internship": {
+  "application_fee": {
+   "required": false,
+   "amount": null,
+   "waiver": "No application fee mentioned on the official application page; funded internship",
+   "source": "https://career.cispa.de/internship"
+  }
+ },
+ "max-planck-cis-internships": {
+  "application_fee": {
+   "required": false,
+   "amount": null,
+   "waiver": "No application fee mentioned on the official application page; funded internship (only visa fee mentioned; may be covered)",
+   "source": "https://www.cis.mpg.de/internships/"
+  }
+ },
+ "riken-cbs-summer-program": {
+  "application_fee": {
+   "required": false,
+   "amount": null,
+   "waiver": "No application fee mentioned on the official application page; funded internship",
+   "source": "https://cbs.riken.jp/en/summer/apply.html"
+  }
+ },
+ "lxmls-2027": {
+  "application_fee": {
+   "required": false,
+   "amount": "EUR 0 to apply; registration fee after acceptance EUR 400 early / 450 late for students (2026 rates)",
+   "waiver": "Scholarships (requested on the application form) cover the registration fee and may cover travel/lodging",
+   "source": "https://lxmls.github.io/2026/"
+  }
+ },
+ "gist-global-intern-program": {
+  "application_fee": {
+   "required": false,
+   "amount": null,
+   "waiver": "No application fee mentioned on the official application page; funded internship",
+   "source": "https://www.gist.ac.kr/ipa/html/sub03/030101.html"
+  }
+ },
+ "epfl-sv-summer-research-program": {
+  "application_fee": {
+   "required": false,
+   "amount": null,
+   "waiver": "No application fee mentioned on the official application page; funded internship",
+   "source": "https://www.epfl.ch/schools/sv/education/summer-research-program/"
+  }
+ },
+ "taiwan-teep-internships": {
+  "application_fee": {
+   "required": null,
+   "amount": null,
+   "waiver": "Portal does not state a fee; individual host university TEEP programmes set their own terms",
+   "source": "https://teep.studyintaiwan.org/"
+  }
+ },
+ "azerbaijan-heydar-aliyev-grant-hec": {
+  "application_fee": {
+   "required": false,
+   "amount": null,
+   "waiver": "HEC introduction and How-to-Apply pages mention no application/processing fee (government scholarship)",
+   "source": "https://www.hec.gov.pk/english/scholarshipsgrants/lao/AZS/Pages/How-to-Apply.aspx"
+  }
+ },
+ "acadia-msc-computer-science-thesis": {
+  "application_fee": {
+   "required": true,
+   "amount": "CAD 100",
+   "waiver": "Non-refundable; university states it cannot waive or refund the fee",
+   "source": "https://gradstudies.acadiau.ca/Graduate_Admissions.html"
+  }
+ },
+ "carleton-mcs-computer-science-thesis": {
+  "application_fee": {
+   "required": true,
+   "amount": "CAD 125",
+   "waiver": "Non-refundable; graduate application fees will not be waived",
+   "source": "https://graduate.carleton.ca/apply-online/"
+  }
+ },
+ "guelph-msc-computer-science-thesis": {
+  "application_fee": {
+   "required": true,
+   "amount": "CAD 125",
+   "waiver": "Paid to OUAC, non-refundable; reimbursement only for current Guelph undergrads who get an offer (not applicable)",
+   "source": "https://graduatestudies.uoguelph.ca/future/applying-guelph"
+  }
+ },
+ "laurentian-msc-computational-sciences": {
+  "application_fee": {
+   "required": true,
+   "amount": "CAD 113",
+   "waiver": "Applied via OUAC; amount from Laurentian 2024-25 fee schedule, may have changed",
+   "source": "https://laurentian.ca/academics/fees-financing/other-fees"
+  }
+ },
+ "mcmaster-msc-computer-science-thesis": {
+  "application_fee": {
+   "required": true,
+   "amount": "CAD 150",
+   "waiver": "Non-refundable; no waiver stated",
+   "source": "https://gs.mcmaster.ca/prospective-students/how-to-apply/"
+  }
+ },
+ "queens-msc-computing-research": {
+  "application_fee": {
+   "required": true,
+   "amount": "CAD 120",
+   "waiver": "Non-refundable; no waiver stated",
+   "source": "https://www.queensu.ca/grad-postdoc/grad-studies/apply"
+  }
+ },
+ "tmu-masc-electrical-computer-engineering": {
+  "application_fee": {
+   "required": true,
+   "amount": "CAD 110",
+   "waiver": "Non-refundable, per program (via OUAC); no waiver stated",
+   "source": "https://www.torontomu.ca/graduate/future-students/apply/online/"
+  }
+ },
+ "ubc-msc-computer-science-thesis": {
+  "application_fee": {
+   "required": true,
+   "amount": "CAD 168.25",
+   "waiver": "Waived only for citizens/residents of UN least developed countries; Pakistan is not an LDC, so no waiver",
+   "source": "https://www.grad.ubc.ca/prospective-students/tuition-fees-cost-living/application-fee"
+  }
+ },
+ "ufv-msc-computer-science": {
+  "application_fee": {
+   "required": true,
+   "amount": "CAD 250",
+   "waiver": "International graduate applicant fee; no waiver stated",
+   "source": "https://www.ufv.ca/admissions/fees-and-payments/service-fees/"
+  }
+ },
+ "unb-mcs-computer-science-thesis": {
+  "application_fee": {
+   "required": true,
+   "amount": "CAD 125",
+   "waiver": "International rate (domestic CAD 65); non-refundable",
+   "source": "https://www.unb.ca/gradstudies/admissions/index.html"
+  }
+ },
+ "upei-msc-mathematical-computational-sciences": {
+  "application_fee": {
+   "required": true,
+   "amount": "CAD 100",
+   "waiver": "International rate per university calendar (domestic CAD 75); non-refundable",
+   "source": "https://calendar.upei.ca/current/chapter/tuition-and-fees-2/"
+  }
+ },
+ "uqo-maitrise-informatique-memoire": {
+  "application_fee": {
+   "required": true,
+   "amount": "CAD 120",
+   "waiver": "International online application (CAD 135 paper); amounts subject to change; no waiver for international applicants stated",
+   "source": "https://uqo.ca/fraisdescolarite/autresfraisconnexes"
+  }
+ },
+ "uvic-msc-computer-science": {
+  "application_fee": {
+   "required": true,
+   "amount": "CAD 187.00",
+   "waiver": "Rate when any documents originate outside Canada (CAD 145.25 otherwise); no waiver stated",
+   "source": "https://www.uvic.ca/graduate/admissions/how-to-apply/index.php"
+  }
+ },
+ "windsor-msc-computer-science-thesis": {
+  "application_fee": {
+   "required": true,
+   "amount": "CAD 125",
+   "waiver": "No waiver available",
+   "source": "https://www.uwindsor.ca/graduate-studies/346/admission-requirements"
+  }
+ },
+ "csc-chinese-university-program-type-b": {
+  "application_fee": {
+   "required": null,
+   "amount": null,
+   "waiver": "CSC/CampusChina portal states no fee; host universities set their own admission fees (e.g. Fudan CNY 800 non-waivable in its call) - check the chosen university",
+   "source": "https://www.campuschina.org/"
+  }
+ },
+ "eiffel-excellence": {
+  "application_fee": {
+   "required": false,
+   "amount": "EUR 0",
+   "waiver": "Students do not apply to Eiffel directly; the French institution nominates them. The institution's own master's application may carry its own fee",
+   "source": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence"
+  }
+ },
+ "hkust-mphil-cse-studentship": {
+  "application_fee": {
+   "required": true,
+   "amount": "HKD 180",
+   "waiver": "Research postgraduate (MPhil/PhD) application fee, non-refundable; studentship needs no separate application; no waiver stated",
+   "source": "https://fytgs.hkust.edu.hk/admissions/Admission-to-Hong-Kong-Campus/submitting-an-application/scholarships-and-fees"
+  }
+ },
+ "italy-maeci-government-scholarships": {
+  "application_fee": {
+   "required": false,
+   "amount": "EUR 0",
+   "waiver": "FAQ: no costs associated with submitting the application; Italian university admission/pre-enrolment may have separate costs",
+   "source": "https://studyinitaly.esteri.it/Static/FAQ"
+  }
+ },
+ "malaysia-international-scholarship-mis": {
+  "application_fee": {
+   "required": null,
+   "amount": null,
+   "waiver": null,
+   "source": "https://biasiswa.mohe.gov.my/INTER/index.php"
+  }
+ },
+ "aga-khan-foundation-isp": {
+  "application_fee": {
+   "required": null,
+   "amount": null,
+   "waiver": "No fee mentioned on AKDN page; applications via the AKF office in country of residence",
+   "source": "https://the.akdn/en/international-scholarships"
+  }
+ },
+ "jj-wbgsp": {
+  "application_fee": {
+   "required": null,
+   "amount": null,
+   "waiver": "No scholarship application fee mentioned; must first be admitted to a participating master's programme, whose university application fee you pay",
+   "source": "https://www.worldbank.org/en/programs/scholarships/jj-wbgsp"
+  }
+ },
+ "radboud-scholarship-programme": {
+  "application_fee": {
+   "required": true,
+   "amount": "EUR 100",
+   "waiver": "Radboud's statutory application fee for applicants with non-Dutch prior education (paid for the master's application the scholarship requires); non-refundable",
+   "source": "https://www.ru.nl/en/education/application-and-admission/application-fee-for-non-dutch-prior-education"
+  }
+ },
+ "uva-amsterdam-merit-scholarship": {
+  "application_fee": {
+   "required": true,
+   "amount": "EUR 100",
+   "waiver": "UvA master's application fee for international-diploma holders (AMS requires a UvA master's application); non-refundable; no waiver for Pakistan stated",
+   "source": "https://www.uva.nl/shared-content/programmas/en/masters/artificial-intelligence/application-and-admission/international-prior-education/international-prior-education-foldout-menu.html"
+  }
+ },
+ "kaust-ms-fellowship": {
+  "application_fee": {
+   "required": false,
+   "amount": "SAR 0",
+   "waiver": "FAQ: no cost to submit an application (one entry-requirements page lists SAR 200, likely outdated)",
+   "source": "https://admissions.kaust.edu.sa/info-and-contact/faqs"
+  }
+ },
+ "kth-scholarship": {
+  "application_fee": {
+   "required": true,
+   "amount": "SEK 900",
+   "waiver": "KTH Scholarship requires having paid the universityadmissions.se application fee; no fee waivers",
+   "source": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827"
+  }
+ },
+ "epfl-master-excellence-fellowship": {
+  "application_fee": {
+   "required": true,
+   "amount": "CHF 150",
+   "waiver": "EPFL master's application fee for a foreign bachelor's; must be paid by 15 Dec to be considered for the fellowship; non-refundable",
+   "source": "https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/online-application/"
+  }
+ },
+ "turkiye-burslari": {
+  "application_fee": {
+   "required": false,
+   "amount": "TRY 0",
+   "waiver": "Online applications are free of charge",
+   "source": "https://www.turkiyeburslari.gov.tr/"
+  }
+ },
+ "chevening": {
+  "application_fee": {
+   "required": false,
+   "amount": "GBP 0",
+   "waiver": "Chevening application is free; UK university applications needed for the scholarship may charge their own fees",
+   "source": "https://www.chevening.org/resource-hub/guidance/application-criteria/"
+  }
+ },
+ "gates-cambridge": {
+  "application_fee": {
+   "required": true,
+   "amount": "GBP 85",
+   "waiver": "Applied via the Cambridge postgraduate application (GBP 85 for non-doctoral courses; GBP 20 doctoral). Automatic waiver only for listed countries; Pakistan not on the list",
+   "source": "https://www.postgraduate.study.cam.ac.uk/apply/how/application-fee"
+  }
+ },
+ "weidenfeld-hoffmann-oxford": {
+  "application_fee": {
+   "required": true,
+   "amount": "GBP 75",
+   "waiver": "Applied via the Oxford graduate application (taught-course fee GBP 75). Waivers for applicants from listed low-income countries (e.g. Bangladesh, Nepal); Pakistan not seen on the list but page could not be read directly",
+   "source": "https://www.ox.ac.uk/admissions/graduate/application-guide/declaration-and-payment/application-fee"
+  }
+ },
+ "yenching-academy": {
+  "application_fee": {
+   "required": null,
+   "amount": null,
+   "waiver": null,
+   "source": "https://yenchingacademy.pku.edu.cn/ADMISSIONS/Frequently_Asked_Questions.htm"
+  }
+ },
+ "icml-financial-aid": {
+  "application_fee": {
+   "required": false,
+   "amount": null,
+   "waiver": "No fee to apply for financial aid; registration is separate and refunded if aid is awarded",
+   "source": "https://icml.cc/Conferences/2026/FinancialAid"
+  }
+ },
+ "harvard-graduate-funding": {
+  "application_fee": {
+   "required": true,
+   "amount": "USD 105",
+   "waiver": "Harvard Griffin GSAS fee; waiver eligibility determined by questions in the application (criteria not published)",
+   "source": "https://gsas.harvard.edu/apply/applying-degree-programs"
+  }
+ },
+ "trudeau-foundation-scholarship": {
+  "application_fee": {
+   "required": null,
+   "amount": null,
+   "waiver": null,
+   "source": "https://www.trudeaufoundation.ca/2027-applications/"
+  }
+ }
+}

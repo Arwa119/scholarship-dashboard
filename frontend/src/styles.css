@@ -125,6 +125,7 @@ h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1; letter-spacing: -.01
 .c-internship { --c: var(--internship); }
 .c-name .lang-hint { font-size: .78rem; color: var(--ink-2); }
 .c-name .lang-hint::first-letter { text-transform: uppercase; }
+.c-name .lang-hint .free { color: var(--accent); font-weight: 600; }
 .lang p + p { margin-top: 6px; }
 .lang-when { font-weight: 600; color: var(--ink) !important; }
 .when-at_application { color: var(--soon) !important; }

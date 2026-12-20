@@ -1,0 +1,994 @@
+[
+  {
+    "id": "cuhk-mphil-cse-studentship",
+    "name": "CUHK MPhil-PhD in Computer Science and Engineering (Postgraduate Studentship)",
+    "provider": "The Chinese University of Hong Kong (CUHK) Graduate School",
+    "category": "masters",
+    "country": "Hong Kong",
+    "levels": [
+      "Masters",
+      "Research"
+    ],
+    "funding": "Full",
+    "funding_details": "Full-time research postgraduates are automatically considered for the postgraduate studentship: HK$229,200 per year for 2026-27 (about HK$19,100/month). Tuition is HK$49,500/yr for 2027-28 and is not waived by the studentship for non-locals.",
+    "deadline": "2027-03-31",
+    "deadline_precision": "exact",
+    "opens": null,
+    "deadline_note": "Main round closed 1 Dec 2026; Clearing Round 31 Mar 2027 is considered only if places remain. Next main round expected ~1 Dec 2027 (for 2028 entry).",
+    "eligibility": "Bachelor's degree with good honours (or equivalent) in CS/related field; final-year students may apply. Open to all nationalities including Pakistan.",
+    "documents": [
+      "Online application",
+      "Transcripts",
+      "Degree certificate (or expected)",
+      "CV",
+      "Research proposal / statement",
+      "2 reference letters",
+      "English test score unless exempt"
+    ],
+    "english_test": "IELTS 6.5 / TOEFL iBT 79; exempt with a degree taught in English",
+    "official_url": "https://www.gs.cuhk.edu.hk/admissions/admissions/application-deadline",
+    "source_urls": [
+      "https://www.gs.cuhk.edu.hk/admissions/admissions/application-deadline",
+      "https://www.gs.cuhk.edu.hk/admissions/admissions/requirements",
+      "https://www.gs.cuhk.edu.hk/admissions/scholarships-fees/fees",
+      "https://www.gs.cuhk.edu.hk/admissions/scholarships-fees/scholarships"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "Strong CS/AI department and she is eligible, but only the clearing round remains for 2027 and places there are not guaranteed.",
+    "pakistan_eligible": true,
+    "tags": [
+      "AI",
+      "Computer Science",
+      "MPhil",
+      "Hong Kong"
+    ],
+    "language": {
+      "required": "waivable",
+      "when": "at_application",
+      "tests": [
+        "IELTS",
+        "TOEFL",
+        "MOI"
+      ],
+      "ielts": "6.5 overall",
+      "toefl": "79 iBT",
+      "duolingo": null,
+      "moi_accepted": true,
+      "note": "Exempt if the degree was taught in English; Duolingo not listed.",
+      "source": "https://www.gs.cuhk.edu.hk/admissions/admissions/requirements"
+    },
+    "application_fee": {
+      "required": true,
+      "amount": "HK$500 per programme",
+      "waiver": null,
+      "source": "https://www.gs.cuhk.edu.hk/admissions/scholarships-fees/fees"
+    }
+  },
+  {
+    "id": "cityu-mphil-computer-science-studentship",
+    "name": "CityU MPhil in Computer Science (Postgraduate Studentship)",
+    "provider": "City University of Hong Kong, Chow Yei Ching School of Graduate Studies",
+    "category": "masters",
+    "country": "Hong Kong",
+    "levels": [
+      "Masters",
+      "Research"
+    ],
+    "funding": "Full",
+    "funding_details": "Selected full-time UGC-funded research students receive a postgraduate studentship (2025-26 basic rate HK$19,100/month, advanced HK$19,600/month); outstanding students may also get a research tuition scholarship.",
+    "deadline": "2027-12-07",
+    "deadline_precision": "estimated",
+    "opens": null,
+    "deadline_note": "Applications accepted year-round but considered mainly in one round with deadline in the first week of December; the Dec 2026 round has passed. Late applications may be considered only if places remain.",
+    "eligibility": "Bachelor's degree (final-year students may apply) in a relevant discipline; all nationalities. Studentship applies to full-time UGC-allocated students.",
+    "documents": [
+      "Online application",
+      "Certificates and transcripts",
+      "CV",
+      "Research proposal",
+      "2 reference letters",
+      "English test score unless exempt"
+    ],
+    "english_test": "IELTS 6.5 / TOEFL iBT 79 (College of Computing); exempt if prior degree taught in English",
+    "official_url": "https://www.cityu.edu.hk/pg/research-degree-programmes/steps-and-procedures",
+    "source_urls": [
+      "https://www.cityu.edu.hk/sgs/files/prospective/rpg/Admissions_Handbook.pdf"
+    ],
+    "verified": false,
+    "fit": "medium",
+    "fit_note": "Good CS department and eligible, but the main December round for 2027 entry has passed; studentship rules in the handbook are written mainly for PhD.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "MPhil",
+      "Hong Kong"
+    ],
+    "language": {
+      "required": "waivable",
+      "when": "at_application",
+      "tests": [
+        "IELTS",
+        "TOEFL",
+        "MOI"
+      ],
+      "ielts": "6.5 overall",
+      "toefl": "79 iBT",
+      "duolingo": null,
+      "moi_accepted": true,
+      "note": "Only applicants whose entrance degree was from an institution where teaching was not in English must meet the test requirement; scores must be valid at submission.",
+      "source": "https://www.cityu.edu.hk/sgs/files/prospective/rpg/Admissions_Handbook.pdf"
+    },
+    "application_fee": {
+      "required": true,
+      "amount": "HK$500",
+      "waiver": null,
+      "source": "https://www.cityu.edu.hk/sgs/files/prospective/rpg/Admissions_Handbook.pdf"
+    }
+  },
+  {
+    "id": "polyu-mphil-computing-studentship",
+    "name": "PolyU MPhil, Department of Computing (Research Studentship)",
+    "provider": "The Hong Kong Polytechnic University",
+    "category": "masters",
+    "country": "Hong Kong",
+    "levels": [
+      "Masters",
+      "Research"
+    ],
+    "funding": "Full",
+    "funding_details": "Research studentship with a monthly stipend of at least HK$19,220 (rising to about HK$19,660 after confirmation of registration) for selected full-time research students.",
+    "deadline": "2027-05-31",
+    "deadline_precision": "exact",
+    "opens": null,
+    "deadline_note": "COMP PhD/MPhil deadline for 2027/28 Semester 1 entry is 31 May 2027; earlier applications are advisable as studentships are limited.",
+    "eligibility": "Bachelor's degree with second-class honours or above (or equivalent) in a related discipline; non-local applicants welcome.",
+    "documents": [
+      "Online application",
+      "CV",
+      "Research proposal (department form)",
+      "Transcripts and certificates",
+      "2 academic referee reports",
+      "English test score unless exempt"
+    ],
+    "english_test": "IELTS 6.5 / TOEFL iBT 80; exempt with a degree taught in English",
+    "official_url": "https://www.polyu.edu.hk/study/pg/rpg/2027/comp",
+    "source_urls": [
+      "https://www.polyu.edu.hk/study/pg/rpg/2027/comp",
+      "https://www.polyu.edu.hk/study/pg/research-postgraduate-application-fee",
+      "https://www51.polyu.edu.hk/eprospectus/rpg/admission-requirements"
+    ],
+    "verified": true,
+    "fit": "high",
+    "fit_note": "CS/AI department, deadline still open for Fall 2027 and she is eligible; studentship is competitive and supervisor-driven.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "MPhil",
+      "Hong Kong"
+    ],
+    "language": {
+      "required": "waivable",
+      "when": "at_application",
+      "tests": [
+        "IELTS",
+        "TOEFL",
+        "MOI"
+      ],
+      "ielts": "6.5 overall",
+      "toefl": "80 iBT",
+      "duolingo": null,
+      "moi_accepted": true,
+      "note": "Requirement applies only to applicants without a degree taught in English (read via search snippet of the official PolyU page).",
+      "source": "https://www51.polyu.edu.hk/eprospectus/rpg/admission-requirements"
+    },
+    "application_fee": {
+      "required": true,
+      "amount": "HK$600 (2027/28 intake)",
+      "waiver": null,
+      "source": "https://www.polyu.edu.hk/study/pg/research-postgraduate-application-fee"
+    }
+  },
+  {
+    "id": "gist-graduate-scholarship-ms",
+    "name": "GIST Scholarship for International Graduate Students (MS, incl. AI / EECS)",
+    "provider": "Gwangju Institute of Science and Technology (GIST)",
+    "category": "masters",
+    "country": "South Korea",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Full",
+    "funding_details": "All admitted international graduate students get the GIST scholarship automatically: full tuition (KRW 3,607,000/semester), monthly student, meal and international allowances (~KRW 360,000 total), plus lab research assistantship, health insurance and one-way flight.",
+    "deadline": "2027-04-08",
+    "deadline_precision": "exact",
+    "opens": "2027-03-09",
+    "deadline_note": "Fall 2027 graduate application 9 Mar 10:00 to 8 Apr 17:00 KST (dates subject to change; an older page still says 15 Apr). No separate scholarship application.",
+    "eligibility": "Bachelor's degree by enrolment; foreign nationals. Contacting a prospective lab advisor is strongly advised.",
+    "documents": [
+      "Online application",
+      "Degree certificates and transcripts (apostilled preferred)",
+      "2 recommendation letters (online)",
+      "Official English test score",
+      "Passport copy"
+    ],
+    "english_test": "TOEFL iBT 80 / IELTS 6.5 / TOEIC 750 / NEW TEPS 285",
+    "official_url": "https://www.gist.ac.kr/iadm/main.html",
+    "source_urls": [
+      "https://www.gist.ac.kr/iadm/html/sub02/020101.html",
+      "https://www.gist.ac.kr/iadm/html/sub02/020103.html",
+      "https://www.gist.ac.kr/iadm/html/sub04/0401.html"
+    ],
+    "verified": true,
+    "fit": "high",
+    "fit_note": "Automatic full-tuition scholarship for all internationals, has AI graduate school and EECS; base allowance is small so lab RA pay matters.",
+    "pakistan_eligible": true,
+    "tags": [
+      "AI",
+      "Computer Science",
+      "Korea",
+      "Tuition waiver"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "after_selection",
+      "tests": [
+        "TOEFL",
+        "IELTS",
+        "MOI"
+      ],
+      "ielts": "6.5",
+      "toefl": "80 iBT",
+      "duolingo": null,
+      "moi_accepted": true,
+      "note": "Without a score you may submit an English-medium certificate for conditional admission, but an official score must follow within 6 months of admission.",
+      "source": "https://www.gist.ac.kr/iadm/html/sub02/020103.html"
+    },
+    "application_fee": {
+      "required": true,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.gist.ac.kr/iadm/html/sub02/020103.html"
+    }
+  },
+  {
+    "id": "postech-graduate-assistantship-ms",
+    "name": "POSTECH Graduate Admission with TA/RA Scholarship (MS, CSE / AI Graduate School)",
+    "provider": "Pohang University of Science and Technology (POSTECH)",
+    "category": "masters",
+    "country": "South Korea",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Full",
+    "funding_details": "Most graduate students receive a teaching or research assistantship covering tuition plus a monthly living allowance (amount varies by department/advisor); the POSCO Global Scholarship (full tuition + living allowance) may be applied for after admission.",
+    "deadline": "2027-04-02",
+    "deadline_precision": "exact",
+    "opens": "2027-02-23",
+    "deadline_note": "Round 1 (Fall 2027 or Spring 2028 entry) 23 Feb - 2 Apr 2027, conditional results 3 Jun 2027; Round 2 (5 Jul - 10 Sep 2027) is for Spring 2028 only. No separate scholarship application except the Ruth Satter Scholarship form (email by the deadline).",
+    "eligibility": "Applicant and both parents must hold foreign citizenship; bachelor's degree by entry. Contact with a prospective advisor is advisable.",
+    "documents": [
+      "Online application",
+      "Transcripts and degree certificate (apostilled after conditional admission)",
+      "Recommendation letters (emailed by recommenders)",
+      "English test score or MOI certificate",
+      "Passport copy",
+      "Study plan / statement"
+    ],
+    "english_test": "TOEFL iBT / IELTS / TOEIC / New TEPS (no Duolingo); MOI certificate accepted if whole degree taught in English",
+    "official_url": "https://adm-g.postech.ac.kr/ENG/category/board/faq/",
+    "source_urls": [
+      "https://adm-g.postech.ac.kr/ENG/category/board/faq/"
+    ],
+    "verified": true,
+    "fit": "high",
+    "fit_note": "Top Korean tech university with CSE and AI grad school; Fall 2027 round open to her before graduation and MOI waives the test.",
+    "pakistan_eligible": true,
+    "tags": [
+      "AI",
+      "Computer Science",
+      "Korea",
+      "RA/TA"
+    ],
+    "language": {
+      "required": "waivable",
+      "when": "at_application",
+      "tests": [
+        "TOEFL",
+        "IELTS",
+        "MOI"
+      ],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": true,
+      "note": "Accepted tests TOEFL iBT, TOEIC, IELTS, New TEPS; Duolingo/PTE not accepted; an MOI certificate with university seal replaces the score if the entire degree was taught in English. Minimum scores not stated on the FAQ.",
+      "source": "https://adm-g.postech.ac.kr/ENG/category/board/faq/"
+    },
+    "application_fee": {
+      "required": true,
+      "amount": "KRW 80,000 (non-refundable)",
+      "waiver": null,
+      "source": "https://adm-g.postech.ac.kr/ENG/category/board/faq/"
+    }
+  },
+  {
+    "id": "dgist-graduate-scholarship-ms",
+    "name": "DGIST Graduate Scholarship for International Students (MS, EECS / AI / Interdisciplinary Engineering)",
+    "provider": "Daegu Gyeongbuk Institute of Science and Technology (DGIST)",
+    "category": "masters",
+    "country": "South Korea",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Full",
+    "funding_details": "Admission brings automatic scholarship: Government scholarship = full tuition + min. KRW 9.6 million/yr stipend (EECS, AI etc.); DGIST scholarship = KRW 15 million/yr stipend plus a stipend equal to tuition (Interdisciplinary Engineering, AI etc.); plus performance incentives.",
+    "deadline": "2027-04-22",
+    "deadline_precision": "exact",
+    "opens": "2027-04-08",
+    "deadline_note": "Fall intake online application 8-22 Apr 2027 per the international admissions page (page header still says '2026 Fall', so confirm with admission@dgist.ac.kr).",
+    "eligibility": "Bachelor's degree by August 2027 for Fall 2027 master's; foreign nationals. Some programmes ask applicants to contact a faculty member first.",
+    "documents": [
+      "Online application with statement of purpose",
+      "Graduation certificate and transcripts (apostilled, English)",
+      "Optional: English test, recommendation letters, other certificates"
+    ],
+    "english_test": "Optional for most programmes (mandatory only for New Biology and TIM AIMS track)",
+    "official_url": "https://www.dgist.ac.kr/iadm/sub02_01_02.do",
+    "source_urls": [
+      "https://www.dgist.ac.kr/iadm/sub02_01_01.do",
+      "https://www.dgist.ac.kr/iadm/sub02_01_02.do",
+      "https://www.dgist.ac.kr/iadm/sub02_01_03.do"
+    ],
+    "verified": true,
+    "fit": "high",
+    "fit_note": "Automatic full funding with a sizable stipend, EECS/AI departments, and no English test needed for most programmes.",
+    "pakistan_eligible": true,
+    "tags": [
+      "AI",
+      "Computer Science",
+      "Korea",
+      "Tuition waiver",
+      "Stipend"
+    ],
+    "language": {
+      "required": "no",
+      "when": "not_required",
+      "tests": [
+        "TOEFL",
+        "IELTS",
+        "MOI"
+      ],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": true,
+      "note": "English scores optional except New Biology/AIMS; applicants from countries where English is an official language should show proof of English-taught courses.",
+      "source": "https://www.dgist.ac.kr/iadm/sub02_01_03.do"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.dgist.ac.kr/iadm/sub02_01_03.do"
+    }
+  },
+  {
+    "id": "unist-graduate-rata-scholarship",
+    "name": "UNIST Graduate Admission with RA/TA Scholarship (MS, Computer Science & Engineering / AI)",
+    "provider": "Ulsan National Institute of Science and Technology (UNIST)",
+    "category": "masters",
+    "country": "South Korea",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Full",
+    "funding_details": "All UNIST graduate students receive an RA/TA scholarship covering full tuition plus a monthly stipend (amount not stated on the pages read).",
+    "deadline": "2027-04-16",
+    "deadline_precision": "estimated",
+    "opens": "2027-04-05",
+    "deadline_note": "Fall 2027 guideline not yet posted; Fall 2026 ran ~6-16 Apr 2026 (documents by 16 Apr 18:00 KST), results late April/May. Spring 2027 rounds already closed.",
+    "eligibility": "Bachelor's degree by entry; foreign nationals. Degree documents must be apostilled or consular-confirmed.",
+    "documents": [
+      "Online application (Uway)",
+      "Apostilled transcripts and diploma",
+      "English test report",
+      "Passport copy",
+      "Recommendation letters / study plan per guideline"
+    ],
+    "english_test": "English test report mandatory for all international applicants (score within 2 years)",
+    "official_url": "http://admg-intl.unist.ac.kr/",
+    "source_urls": [
+      "http://admg-intl.unist.ac.kr/",
+      "https://admg-intl.unist.ac.kr/admg-eng/admission/graduate-admissions.do"
+    ],
+    "verified": false,
+    "fit": "high",
+    "fit_note": "Fully funded CSE/AI master's and she is eligible, but she needs an English test and the Fall 2027 dates are not yet published.",
+    "pakistan_eligible": true,
+    "tags": [
+      "AI",
+      "Computer Science",
+      "Korea",
+      "RA/TA"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "at_application",
+      "tests": [
+        "TOEFL",
+        "IELTS"
+      ],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Official site says an English Test Report is mandatory for all international applicants; minimums and accepted tests are in the ETR guideline (not read).",
+      "source": "http://admg-intl.unist.ac.kr/"
+    },
+    "application_fee": {
+      "required": true,
+      "amount": null,
+      "waiver": null,
+      "source": "http://admg-intl.unist.ac.kr/"
+    }
+  },
+  {
+    "id": "sabanci-graduate-full-scholarship-cs",
+    "name": "Sabanci University Graduate Full Scholarship - MSc Computer Science and Engineering (thesis)",
+    "provider": "Sabanci University, Faculty of Engineering and Natural Sciences",
+    "category": "masters",
+    "country": "Türkiye",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Full",
+    "funding_details": "Almost all admitted academic graduate students get full tuition exemption (international tuition USD 24,500/yr); Full Scholarship adds a stipend of 43,500 TL/month for 10 months, free shared dorm room, health insurance and a laptop (2026-27 rates).",
+    "deadline": "2027-06-15",
+    "deadline_precision": "estimated",
+    "opens": null,
+    "deadline_note": "Fall 2027 dates not yet posted; Fall 2026 deadline was 15 Jun 2026. Early applicants get priority with the scholarship committee. A Spring-term round closed 27 Nov 2026.",
+    "eligibility": "Bachelor's degree completed by enrolment; GRE Quantitative 153 (or ALES/GAT); YOK recognition of foreign institution required before registration. Open to all nationalities.",
+    "documents": [
+      "Online application",
+      "Official transcript",
+      "Statement of purpose",
+      "CV",
+      "2 faculty recommendation letters (online)",
+      "GRE (or ALES/GAT) score",
+      "English test score"
+    ],
+    "english_test": "TOEFL iBT 80 / PTE 69 / CAE B / CPE C / e-TEP 54 (IELTS not accepted by YOK); no MOI exemption",
+    "official_url": "https://www.sabanciuniv.edu/en/graduate-scholarships",
+    "source_urls": [
+      "https://www.sabanciuniv.edu/en/graduate-scholarships",
+      "https://www.sabanciuniv.edu/en/academic/university-registration-scholarships-and-fees/graduate-applications-requirements-2026-2027",
+      "https://fens.sabanciuniv.edu/en/graduate-application"
+    ],
+    "verified": false,
+    "fit": "high",
+    "fit_note": "Fully funded CS/AI thesis master's open to her; she needs GRE and TOEFL/PTE (IELTS and MOI not accepted), and the 2027 deadline is estimated.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "Türkiye",
+      "Stipend"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "after_selection",
+      "tests": [
+        "TOEFL",
+        "PTE",
+        "Cambridge"
+      ],
+      "ielts": null,
+      "toefl": "80 iBT",
+      "duolingo": null,
+      "moi_accepted": false,
+      "note": "IELTS and Home Edition tests not accepted; without a score you can be admitted conditionally and sit the SU English exam (ELAE) right after the deadline, else an unfunded prep year.",
+      "source": "https://www.sabanciuniv.edu/en/academic/university-registration-scholarships-and-fees/graduate-applications-requirements-2026-2027"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.sabanciuniv.edu/en/academic/university-registration-scholarships-and-fees/graduate-applications-requirements-2026-2027"
+    }
+  },
+  {
+    "id": "koc-msc-cse-thesis-scholarship",
+    "name": "Koç University MSc Computer Sciences and Engineering (thesis) - Graduate Scholarship",
+    "provider": "Koç University Graduate School of Sciences and Engineering",
+    "category": "masters",
+    "country": "Türkiye",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Full",
+    "funding_details": "Thesis MS in CSE is listed as fully funded (zero tuition); admitted applicants automatically receive a scholarship offer, and KU Graduate Fellowship adds a monthly stipend (about 39,000 TL for MS, per official page snippet).",
+    "deadline": "2027-02-15",
+    "deadline_precision": "estimated",
+    "opens": "2027-01-01",
+    "deadline_note": "Application platform lists Fall 2027/28 start 1 Jan 2027 with a pre-deadline of 15 Feb 2027 (read in a search snippet; programme page still shows the closed Fall 2026 cycle). Spring 2027 deadline was 5 Dec 2026.",
+    "eligibility": "Bachelor's degree; GRE Quantitative 155 (or ALES 75); English proficiency for non-native speakers. Open to international applicants.",
+    "documents": [
+      "CV",
+      "2 recommendation letters (online)",
+      "GRE or ALES score",
+      "TOEFL score",
+      "Official transcripts",
+      "Statement of purpose",
+      "Motivation letter"
+    ],
+    "english_test": "TOEFL iBT 80 (or YDS/e-YDS/YOKDIL 80); IELTS not listed",
+    "official_url": "https://apply.ku.edu.tr/courses/course/60-msc-computer-sciences-and-engineering---thesis",
+    "source_urls": [
+      "https://apply.ku.edu.tr/courses/course/60-msc-computer-sciences-and-engineering---thesis",
+      "https://apply.ku.edu.tr/courses/search/id/2193696-143384"
+    ],
+    "verified": false,
+    "fit": "high",
+    "fit_note": "Fully funded CS thesis master's; needs GRE and TOEFL; Fall 2027 dates only seen in a search snippet.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "Türkiye"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "at_application",
+      "tests": [
+        "TOEFL"
+      ],
+      "ielts": null,
+      "toefl": "80 iBT",
+      "duolingo": null,
+      "moi_accepted": false,
+      "note": "Only exemption stated is native English speakers; tests taken in Turkey must be at state university centres.",
+      "source": "https://apply.ku.edu.tr/courses/course/60-msc-computer-sciences-and-engineering---thesis"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://apply.ku.edu.tr/courses/course/60-msc-computer-sciences-and-engineering---thesis"
+    }
+  },
+  {
+    "id": "bilkent-ms-computer-engineering-funding",
+    "name": "Bilkent University MS Computer Engineering - tuition waiver and stipend",
+    "provider": "Bilkent University Graduate School of Engineering and Science",
+    "category": "masters",
+    "country": "Türkiye",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Full",
+    "funding_details": "All accepted full-time CS graduate students receive tuition scholarships; the Graduate School describes full tuition waivers for almost all students and 12-month stipends of up to 2x the monthly cost of living on campus for MS students, plus accommodation eligibility and health insurance.",
+    "deadline": "2027-06-01",
+    "deadline_precision": "estimated",
+    "opens": null,
+    "deadline_note": "Fall 2027 dates not posted; Fall 2026 had regular deadline 1 Jun 2026 and late deadline 1 Jul 2026. Spring 2027 round closed 9 Nov 2026.",
+    "eligibility": "Bachelor's degree; GRE Quantitative 157 required for non-Turkish applicants (no Home Edition). Conditional application allowed before scores arrive.",
+    "documents": [
+      "Online application",
+      "Transcripts",
+      "Degree proof (if obtained)",
+      "Statement of purpose",
+      "2 recommendation letters",
+      "GRE score",
+      "English test score"
+    ],
+    "english_test": "TOEFL iBT 87 / IELTS Academic 6.5 (5.5 each) / Bilkent PAE C",
+    "official_url": "https://mfbe.bilkent.edu.tr/?page_id=17",
+    "source_urls": [
+      "https://mfbe.bilkent.edu.tr/?page_id=17",
+      "https://w3.bilkent.edu.tr/en/gradstudents/graduate-school-of-engineering-and-science/",
+      "https://w3.cs.bilkent.edu.tr/graduate-programs/"
+    ],
+    "verified": false,
+    "fit": "high",
+    "fit_note": "Strong funded CS MS and accepts IELTS; GRE needed and Fall 2027 deadline is estimated from the 2026 pattern.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "Türkiye",
+      "Stipend"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "after_selection",
+      "tests": [
+        "TOEFL",
+        "IELTS"
+      ],
+      "ielts": "6.5 overall (5.5 each)",
+      "toefl": "87 iBT",
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "May apply before receiving scores; all official scores must be submitted by registration. No exemptions listed.",
+      "source": "https://mfbe.bilkent.edu.tr/?page_id=17"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://mfbe.bilkent.edu.tr/?page_id=17"
+    }
+  },
+  {
+    "id": "khalifa-masters-scholarship-international",
+    "name": "Khalifa University Master's Scholarship for International Students (MSc Computer Science / AI / Engineering)",
+    "provider": "Khalifa University of Science and Technology",
+    "category": "masters",
+    "country": "United Arab Emirates",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Varies",
+    "funding_details": "Tiered: Tier I-II full tuition + free accommodation; Tier III 50% tuition; all tiers get textbooks, medical insurance, UAE visa fees and flights. The current page lists no monthly stipend for master's (older GRTA page mentioned AED 4,000/month).",
+    "deadline": null,
+    "deadline_precision": "unknown",
+    "opens": null,
+    "deadline_note": "Fall 2027 admissions currently open for PhD only (deadline 1 Feb 2027); master's applications not yet open - register interest on the admissions page. Scholarship is assessed automatically with admission.",
+    "eligibility": "International full-time master's applicants; tier based on academic merit. UAE MoE equivalency certificate needed for foreign degrees.",
+    "documents": [
+      "Certified degree certificate",
+      "UAE MoE equivalency certificate",
+      "Official transcript",
+      "English test score",
+      "CV",
+      "Statement of purpose (500-1000 words)",
+      "Photo",
+      "Passport copy"
+    ],
+    "english_test": "TOEFL iBT 91 / IELTS Academic 6.5 (EmSAT accepted)",
+    "official_url": "https://www.ku.ac.ae/scholarship/graduate-research-teaching-scholarship-for-international-students",
+    "source_urls": [
+      "https://www.ku.ac.ae/scholarship/graduate-research-teaching-scholarship-for-international-students",
+      "https://www.ku.ac.ae/postgraduate-admissions"
+    ],
+    "verified": false,
+    "fit": "medium",
+    "fit_note": "Tuition and housing at best tier but no stipend currently listed, and master's intake dates for 2027 are not open yet.",
+    "pakistan_eligible": true,
+    "tags": [
+      "AI",
+      "Computer Science",
+      "UAE",
+      "Tuition waiver"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "at_application",
+      "tests": [
+        "TOEFL",
+        "IELTS"
+      ],
+      "ielts": "6.5 overall",
+      "toefl": "91 iBT",
+      "duolingo": null,
+      "moi_accepted": false,
+      "note": "English-medium graduates are exempt only if they held IELTS 6.0 / TOEFL 79 when admitted to that degree; English proof must be uploaded anyway. Home Edition not accepted.",
+      "source": "https://www.ku.ac.ae/postgraduate-admissions"
+    },
+    "application_fee": {
+      "required": true,
+      "amount": "AED 200 (incl. VAT)",
+      "waiver": null,
+      "source": "https://www.ku.ac.ae/postgraduate-admissions"
+    }
+  },
+  {
+    "id": "uq-graduate-research-scholarship-mphil",
+    "name": "UQ Graduate Research School Scholarship (UQGSS, incl. RTP) - MPhil",
+    "provider": "The University of Queensland",
+    "category": "research",
+    "country": "Australia",
+    "levels": [
+      "Masters",
+      "Research"
+    ],
+    "funding": "Full",
+    "funding_details": "Living stipend AUD 40,600/yr tax-free (2027 rate), tuition support and single Overseas Student Health Cover; covers PhD and MPhil.",
+    "deadline": "2027-01-25",
+    "deadline_precision": "exact",
+    "opens": null,
+    "deadline_note": "International Round 1 2027 closes 25 Jan 2027 (start RQ3/RQ4 2027 or RQ1 2028); Round 2 closes 31 May 2027 (start RQ4 2027 or 2028); Round 3 closes 4 Oct 2027. Requires nomination by a UQ school, so secure a supervisor first.",
+    "eligibility": "Must meet UQ MPhil admission (bachelor's with research component/strong GPA) and be nominated by a UQ school or institute; open to international applicants.",
+    "documents": [
+      "Online HDR application",
+      "CV",
+      "Transcripts",
+      "Research proposal",
+      "Supervisor support",
+      "Referee reports",
+      "English test or exemption evidence"
+    ],
+    "english_test": "IELTS 6.5 (6.0 each) or equivalent; exemption via recognised English-medium degree",
+    "official_url": "https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp",
+    "source_urls": [
+      "https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp",
+      "https://study.uq.edu.au/admissions/english-language-requirements"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "Full research-master's funding open to her, but highly competitive and supervisor-nominated; Round 1 is very soon.",
+    "pakistan_eligible": true,
+    "tags": [
+      "AI",
+      "Computer Science",
+      "MPhil",
+      "Australia",
+      "RTP"
+    ],
+    "language": {
+      "required": "waivable",
+      "when": "after_selection",
+      "tests": [
+        "IELTS",
+        "TOEFL",
+        "PTE",
+        "MOI"
+      ],
+      "ielts": "6.5 overall (6.0 each)",
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "A degree from an institution UQ recognises as English-medium can exempt, but whether Pakistani universities are on the designated list was not confirmed; IELTS Online and TOEFL Home not accepted.",
+      "source": "https://study.uq.edu.au/admissions/english-language-requirements"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp"
+    }
+  },
+  {
+    "id": "monash-graduate-scholarship-mphil",
+    "name": "Monash Graduate Scholarship (MGS) with International Tuition Scholarship - MPhil",
+    "provider": "Monash University",
+    "category": "research",
+    "country": "Australia",
+    "levels": [
+      "Masters",
+      "Research"
+    ],
+    "funding": "Full",
+    "funding_details": "MGS stipend AUD 41,100/yr (2027 rate); international tuition scholarships can be packaged with it. Applicants are considered automatically with the course application.",
+    "deadline": "2027-02-28",
+    "deadline_precision": "exact",
+    "opens": null,
+    "deadline_note": "International Round 1 2027 closes 28 Feb 2027 (brought forward from 31 Mar); Round 3 ~31 Aug 2027. Read via official-domain search snippets only (Monash pages block fetching). Faculty of IT may set earlier EOI dates.",
+    "eligibility": "Admission to a Monash PhD/MPhil with supervisor support; international applicants eligible.",
+    "documents": [
+      "EOI to supervisor/faculty",
+      "Online HDR application",
+      "CV",
+      "Transcripts",
+      "Research proposal",
+      "Referees",
+      "English test or exemption evidence"
+    ],
+    "english_test": "Per Monash graduate research English requirements (not read)",
+    "official_url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/monash-graduate-scholarship-mgs",
+    "source_urls": [
+      "https://www.monash.edu/graduate-research/study/apply",
+      "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/monash-graduate-scholarship-mgs"
+    ],
+    "verified": false,
+    "fit": "medium",
+    "fit_note": "Full MPhil funding open to internationals, but very competitive and supervisor-driven; dates not readable directly.",
+    "pakistan_eligible": true,
+    "tags": [
+      "AI",
+      "Information Technology",
+      "MPhil",
+      "Australia"
+    ],
+    "language": {
+      "required": "unknown",
+      "when": "unknown",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Monash pages blocked automated fetching; check graduate research English requirements.",
+      "source": "https://www.monash.edu/graduate-research/study/apply"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.monash.edu/graduate-research/study/apply"
+    }
+  },
+  {
+    "id": "unimelb-graduate-research-scholarship-mphil-eng-it",
+    "name": "Melbourne Research Scholarship / Graduate Research Scholarships - MPhil (Engineering and IT)",
+    "provider": "The University of Melbourne",
+    "category": "research",
+    "country": "Australia",
+    "levels": [
+      "Masters",
+      "Research"
+    ],
+    "funding": "Full",
+    "funding_details": "Graduate research scholarships provide a living stipend, international tuition fee offset and Overseas Student Health Cover (exact 2027 rate not read).",
+    "deadline": "2027-01-17",
+    "deadline_precision": "exact",
+    "opens": null,
+    "deadline_note": "Engineering and IT 2027 commencement rounds: R1 19 Jul 2026 and R2 11 Oct 2026 closed; R3 closes 17 Jan 2027 (Jul-Dec 2027 start); R4 closes 25 Apr 2027. Read via official-domain search snippet (site blocks fetching).",
+    "eligibility": "Admission to MPhil (Engineering and IT) with a supervisor; international applicants considered automatically with the course application.",
+    "documents": [
+      "Online application",
+      "CV",
+      "Transcripts",
+      "Research proposal",
+      "Supervisor agreement",
+      "Referees",
+      "English evidence"
+    ],
+    "english_test": "Per University of Melbourne graduate research English requirements (not read)",
+    "official_url": "https://study.unimelb.edu.au/find/courses/graduate/master-of-philosophy-engineering-and-it/fees/",
+    "source_urls": [
+      "https://study.unimelb.edu.au/find/courses/graduate/master-of-philosophy-engineering-and-it/fees/"
+    ],
+    "verified": false,
+    "fit": "medium",
+    "fit_note": "Fully funded research master's at a top AI school but highly competitive; Round 3 is very soon and dates came only from a search snippet.",
+    "pakistan_eligible": true,
+    "tags": [
+      "AI",
+      "Computer Science",
+      "MPhil",
+      "Australia"
+    ],
+    "language": {
+      "required": "unknown",
+      "when": "unknown",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Melbourne pages blocked fetching; check the English language requirements for graduate research.",
+      "source": "https://study.unimelb.edu.au/find/courses/graduate/master-of-philosophy-engineering-and-it/fees/"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://study.unimelb.edu.au/find/courses/graduate/master-of-philosophy-engineering-and-it/fees/"
+    }
+  },
+  {
+    "id": "naist-mext-ipgp-information-science",
+    "name": "NAIST MEXT Scholarship via International Priority Graduate Programs (IPGP) - Master's, Division of Information Science",
+    "provider": "Nara Institute of Science and Technology (NAIST)",
+    "category": "masters",
+    "country": "Japan",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Full",
+    "funding_details": "MEXT university-recommendation scholarship: JPY 144,000/month, tuition and entrance fee exempt, round-trip airfare; 4 master's slots in Information Science.",
+    "deadline": "2027-11-12",
+    "deadline_precision": "estimated",
+    "opens": "2027-10-13",
+    "deadline_note": "Call for Oct 2027 enrolment closed (documents 14 Oct - 13 Nov 2026). Next call (Oct 2028 enrolment) expected ~mid-Oct to mid-Nov 2027, based on this pattern.",
+    "eligibility": "Born after 2 Apr 1992; 16 years of schooling by 30 Sep of entry year; GPA >= 2.30 (NAIST scale); citizen of a country with diplomatic relations with Japan; must first secure a Letter of Acceptance from an Information Science lab.",
+    "documents": [
+      "MEXT application form",
+      "Research plan",
+      "Recommendation from Dean (addressed to NAIST President)",
+      "Photo",
+      "Passport copy",
+      "Transcripts",
+      "Graduation certificate or expected-graduation proof",
+      "Evaluation report",
+      "English proficiency proof",
+      "Letter of Acceptance from supervisor",
+      "Thesis/research summary"
+    ],
+    "english_test": "CEFR B2 (TOEIC 4-skills, TOEFL, IELTS, Duolingo or equivalent) or official proof English was the main language of undergraduate study",
+    "official_url": "https://www.naist.jp/en/international_students/prospective_students/financial_support/mext_international_priority_graduate_programs.html",
+    "source_urls": [
+      "https://www.naist.jp/en/international_students/prospective_students/financial_support/mext_international_priority_graduate_programs.html"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "Excellent full MEXT funding for CS/AI and she qualifies, but the Fall 2027 call is closed; next intake would be Oct 2028.",
+    "pakistan_eligible": true,
+    "tags": [
+      "AI",
+      "Computer Science",
+      "Japan",
+      "MEXT"
+    ],
+    "language": {
+      "required": "waivable",
+      "when": "at_application",
+      "tests": [
+        "TOEFL",
+        "IELTS",
+        "Duolingo",
+        "MOI"
+      ],
+      "ielts": "CEFR B2 equivalent",
+      "toefl": "CEFR B2 equivalent",
+      "duolingo": "CEFR B2 equivalent",
+      "moi_accepted": true,
+      "note": "Test must be dated after Jan 2025 and cover four skills; B2 must be reached by 31 Jan for final MEXT recommendation; an official English-medium document is accepted instead.",
+      "source": "https://www.naist.jp/en/international_students/prospective_students/financial_support/mext_international_priority_graduate_programs.html"
+    },
+    "application_fee": {
+      "required": false,
+      "amount": null,
+      "waiver": "MEXT recipients are exempt from entrance and tuition fees; no fee stated for the IPGP screening",
+      "source": "https://www.naist.jp/en/international_students/prospective_students/financial_support/mext_international_priority_graduate_programs.html"
+    }
+  },
+  {
+    "id": "nthu-international-student-scholarship-masters",
+    "name": "NTHU International Student Scholarship - Master's (Fall 2027 graduate admission, incl. CS)",
+    "provider": "National Tsing Hua University (NTHU)",
+    "category": "masters",
+    "country": "Taiwan",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Partial",
+    "funding_details": "Tuition and credit fees waived plus NTD 5,000/month for master's students (amount per official-domain search snippet); can be combined with lab RA pay.",
+    "deadline": "2027-02-25",
+    "deadline_precision": "exact",
+    "opens": "2026-12-15",
+    "deadline_note": "Fall 2027 graduate admission 15 Dec 2026 - 25 Feb 2027 15:00 Taiwan time; admission results 21 May, scholarship results late May 2027.",
+    "eligibility": "Applicant and parents of foreign nationality, never held ROC nationality, not overseas Chinese students.",
+    "documents": [
+      "Online application",
+      "Documents per 2027 Fall Graduate Application Guidelines (transcripts, degree, recommendation letters, study plan, English proof)"
+    ],
+    "english_test": "Per programme (not read)",
+    "official_url": "https://apply.nthu.edu.tw/en/article/215-admission",
+    "source_urls": [
+      "https://apply.nthu.edu.tw/en/article/215-admission",
+      "https://oga.site.nthu.edu.tw/p/412-1524-18035.php?Lang=en"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "Strong CS department and open to her, but the stipend is small unless combined with RA pay or the Taiwan MOE scholarship.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "Taiwan",
+      "Tuition waiver"
+    ],
+    "language": {
+      "required": "unknown",
+      "when": "unknown",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "English requirements are in the 2027 Fall Graduate Application Guidelines PDF (not read).",
+      "source": "https://apply.nthu.edu.tw/en/article/215-admission"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://apply.nthu.edu.tw/en/article/215-admission"
+    }
+  }
+]

@@ -40,6 +40,9 @@ def check(s, src):
     L = s.get("language")
     if L is not None and (L.get("required") not in LANG_REQ or L.get("when") not in LANG_WHEN):
         errs.append(f"bad language block {L.get('required')}/{L.get('when')}")
+    fee = s.get("application_fee")
+    if fee is not None and fee.get("required") not in (True, False, None):
+        errs.append(f"bad application_fee.required {fee.get('required')}")
     if errs:
         print(f"  ! {src}:{s.get('id')}: {', '.join(errs)}")
     return not errs
@@ -47,8 +50,8 @@ def check(s, src):
 
 def main():
     out, index = [], {}  # id or normalised name -> position in out
-    # records: every raw file except _inputs and lang_* (per-id language patches, applied below)
-    for f in sorted(p for p in RAW.glob("*.json") if not p.name.startswith(("_", "lang_"))):
+    # records: every raw file except _inputs and lang_*/fee_* (per-id patches, applied below)
+    for f in sorted(p for p in RAW.glob("*.json") if not p.name.startswith(("_", "lang_", "fee_"))):
         rows = json.loads(f.read_text(encoding="utf-8"))
         kept = 0
         for s in rows:
@@ -75,25 +78,33 @@ def main():
             kept += 1
         print(f"{f.name}: {kept}/{len(rows)} kept")
     by_id = {s["id"]: s for s in out}
-    for f in sorted(RAW.glob("lang_*.json")):
+    for f in sorted([*RAW.glob("lang_*.json"), *RAW.glob("fee_*.json")]):
         for sid, fields in json.loads(f.read_text(encoding="utf-8")).items():
             if sid not in by_id:
                 print(f"  ! {f.name}: unknown id {sid}")
             elif check({**by_id[sid], **fields}, f.name):
                 by_id[sid].update(fields)
-    missing = [s["id"] for s in out if not s.get("language")]
-    if missing:
-        print(f"  ! {len(missing)} records without a language block: {', '.join(missing[:8])}...")
+    for block in ("language", "application_fee"):
+        missing = [s["id"] for s in out if not s.get(block)]
+        if missing:
+            print(f"  ! {len(missing)} records without {block}: {', '.join(missing[:8])}...")
     overrides = json.loads((ROOT / "data" / "overrides.json").read_text(encoding="utf-8"))
     for sid, fields in overrides.items():
         if sid.startswith("_"):
+            continue
+        if "duplicate_of" in fields:  # same programme found by two agents: drop this copy
+            if sid in by_id and fields["duplicate_of"] in by_id:
+                out.remove(by_id.pop(sid))
+            else:
+                print(f"  ! duplicate_of: {sid} -> {fields['duplicate_of']} not found")
             continue
         if sid not in by_id:
             print(f"  ! override for unknown id {sid}")
             continue
         fields = {k: v for k, v in fields.items() if k != "_why"}
-        if "language" in fields:  # patch individual language keys, keep the rest
-            fields["language"] = {**by_id[sid].get("language", {}), **fields["language"]}
+        for block in ("language", "application_fee"):  # patch individual keys, keep the rest
+            if block in fields:
+                fields[block] = {**(by_id[sid].get(block) or {}), **fields[block]}
         if "deadline_note_prefix" in fields:
             by_id[sid]["deadline_note"] = fields.pop("deadline_note_prefix") + by_id[sid].get("deadline_note", "")
         by_id[sid].update(fields)

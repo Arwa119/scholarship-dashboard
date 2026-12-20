@@ -1,6 +1,6 @@
 // node src/logic.test.js — same cases as backend/test_core.py
 import assert from 'node:assert/strict'
-import { status, nextUp, daysLeft, sortItems, matches, langMatch, langHint } from './logic.js'
+import { status, nextUp, daysLeft, sortItems, matches, langMatch, langHint, feeMatch } from './logic.js'
 
 const T = new Date(2026, 11, 19)
 const mk = (k) => ({ name: k.id || 'x', provider: '', country: '', tags: [], category: 'masters', fit: 'high', ...k })
@@ -55,4 +55,8 @@ assert.ok(!langMatch(fr, 'none') && langHint(fr).startsWith('Taught in French'))
 assert.ok(!langMatch(L({ required: 'waivable', tests: ['IELTS', 'TOEFL'] }), 'strict'))
 assert.equal(langHint(L({ required: 'yes', when: 'unknown', tests: ['IELTS', 'TOEFL', 'PTE'] })), 'IELTS / TOEFL required')
 assert.equal(langHint(L({ required: 'yes', when: 'after_selection', tests: ['Duolingo'], duolingo: '125 (115 each)' })), 'Duolingo 125, test can follow the offer')
+const F = (application_fee) => mk({ application_fee })
+assert.ok(feeMatch(F({ required: false }), 'free') && !feeMatch(F({ required: false }), 'paid'))
+assert.ok(feeMatch(F({ required: true, waiver: 'x' }), 'paid'))
+assert.ok(feeMatch(mk({}), 'unknown') && feeMatch(F({ required: null }), 'unknown') && !feeMatch(F({ required: false }), 'unknown'))
 console.log('ok')

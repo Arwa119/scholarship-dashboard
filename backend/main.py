@@ -4,7 +4,7 @@ from pathlib import Path
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.staticfiles import StaticFiles
 
-from backend.core import load, status, days_left, next_up, lang_match, LANG_FILTERS
+from backend.core import load, status, days_left, next_up, lang_match, LANG_FILTERS, fee_match, FEE_FILTERS
 
 app = FastAPI(title="Scholarship Tracker API")
 
@@ -15,12 +15,16 @@ def enrich(s):
 
 @app.get("/api/scholarships")
 def scholarships(category: str | None = None, status_: str | None = Query(None, alias="status"), fit: str | None = None,
-                 q: str | None = None, lang: str | None = None, sort: str = "deadline", order: str = "asc"):
+                 q: str | None = None, lang: str | None = None, fee: str | None = None, sort: str = "deadline", order: str = "asc"):
     items = [enrich(s) for s in load()]
     if lang:
         if lang not in LANG_FILTERS:
             raise HTTPException(400, f"lang must be one of {', '.join(LANG_FILTERS)}")
         items = [s for s in items if lang_match(s, lang)]
+    if fee:
+        if fee not in FEE_FILTERS:
+            raise HTTPException(400, f"fee must be one of {', '.join(FEE_FILTERS)}")
+        items = [s for s in items if fee_match(s, fee)]
     if category:
         items = [s for s in items if s["category"] == category]
     if status_:

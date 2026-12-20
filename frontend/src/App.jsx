@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { daysLeft, status, nextUp, sortItems, parseDate, matches, LANG_FILTERS, langMatch, langHint } from './logic.js'
+import { daysLeft, status, nextUp, sortItems, parseDate, matches, LANG_FILTERS, langMatch, langHint, FEE_FILTERS, feeMatch } from './logic.js'
 
 const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d } catch { return d } }
 const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)) } catch { /* private mode */ } }
@@ -87,6 +87,18 @@ function Language({ s }) {
   )
 }
 
+function Fee({ f }) {
+  if (!f || f.required == null) return <p className="muted">Not stated on the official page.</p>
+  if (!f.required) return <p><strong>✓ No application fee</strong>{f.amount && <span className="muted"> · {f.amount}</span>}{f.waiver && <span className="muted"> · {f.waiver}</span>}{f.source && <> · <a href={f.source} target="_blank" rel="noreferrer">source ↗</a></>}</p>
+  return (
+    <p>
+      <strong>{f.amount || 'Fee required'}</strong>
+      {f.waiver && <span className="muted"> · {f.waiver}</span>}
+      {f.source && <> · <a href={f.source} target="_blank" rel="noreferrer">source ↗</a></>}
+    </p>
+  )
+}
+
 function Detail({ s, done, toggle }) {
   const st = status(s)
   return (
@@ -101,6 +113,8 @@ function Detail({ s, done, toggle }) {
           {s.opens && <> · applications open {fmt(s.opens)}</>}
         </p>
         {s.deadline_note && <p className="muted">{s.deadline_note}</p>}
+        <h4>Application fee</h4>
+        <Fee f={s.application_fee} />
         <h4>Eligibility</h4>
         <p>{s.eligibility}</p>
         <h4>English language</h4>
@@ -140,6 +154,7 @@ export default function App() {
   const [funding, setFunding] = useState('all')
   const [country, setCountry] = useState('all')
   const [lang, setLang] = useState('all')
+  const [fee, setFee] = useState('all')
   const [month, setMonth] = useState(null)
   const [sort, setSort] = useState('deadline')
   const [order, setOrder] = useState('asc')
@@ -172,10 +187,11 @@ export default function App() {
     if (funding !== 'all' && s.funding !== funding) return false
     if (country !== 'all' && s.country !== country) return false
     if (lang !== 'all' && !langMatch(s, lang)) return false
+    if (fee !== 'all' && !feeMatch(s, fee)) return false
     if (skip !== 'month' && month && (!s.deadline || monthKey(s.deadline) !== month)) return false
     return matches(s, q)
   }
-  const deps = [all, q, cat, st, fit, funding, country, lang, month, showClosed, hideLow]
+  const deps = [all, q, cat, st, fit, funding, country, lang, fee, month, showClosed, hideLow]
 
   const rows = useMemo(() => sortItems(all.filter((s) => pass(s)), sort, order), [...deps, sort, order])
 
@@ -204,7 +220,7 @@ export default function App() {
   }, [all, top])
 
   const reset = () => {
-    setQ(''); setCat('all'); setSt('all'); setFit('all'); setHideLow(true); setFunding('all'); setCountry('all'); setLang('all'); setMonth(null)
+    setQ(''); setCat('all'); setSt('all'); setFit('all'); setHideLow(true); setFunding('all'); setCountry('all'); setLang('all'); setFee('all'); setMonth(null)
   }
 
   if (error) return <main className="wrap"><p className="empty">Couldn't load scholarships.json ({error}).</p></main>
@@ -302,6 +318,12 @@ export default function App() {
               {Object.entries(LANG_FILTERS).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
             </select>
           </label>
+          <label>Application fee
+            <select value={fee} onChange={(e) => setFee(e.target.value)}>
+              <option value="all">Any</option>
+              {Object.entries(FEE_FILTERS).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
+            </select>
+          </label>
           <label>Sort
             <select value={sort} onChange={(e) => setSort(e.target.value)}>
               <option value="deadline">Deadline</option><option value="fit">Fit</option><option value="name">Name</option>
@@ -327,7 +349,7 @@ export default function App() {
               <div key={s.id} id={`row-${s.id}`} role="listitem" className={`row ${isOpen ? 'expanded' : ''} ${x === 'closed' ? 'is-closed' : ''}`}>
                 <button className="tr" aria-expanded={isOpen} onClick={() => setOpen(isOpen ? null : s.id)}>
                   <span className="c-date"><DueDate s={s} /></span>
-                  <span className="c-name"><b>{s.name}</b><small>{s.provider} · {s.country}</small><small className="lang-hint">{langHint(s)}</small></span>
+                  <span className="c-name"><b>{s.name}</b><small>{s.provider} · {s.country}</small><small className="lang-hint">{s.application_fee?.required === false && <b className="free">✓ Free to apply · </b>}{langHint(s)}</small></span>
                   <span className={`c-cat pill c-${s.category}`}>{CAT_LABEL[s.category]}</span>
                   <span className="c-fund">{s.funding}</span>
                   <span className={`c-fit fit-${s.fit}`}><i />{s.fit}</span>

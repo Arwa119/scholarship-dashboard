@@ -91,3 +91,37 @@ def lang_hint(s):
     if not bits and tests:
         bits.append(" / ".join(tests[:2]) + " required")
     return ", ".join(bits) or "Language rules: check the official page"
+
+
+# Application-fee filter. Mirrors frontend/src/logic.js (FEE_FILTERS, feeMatch).
+FEE_FILTERS = {"free": "No application fee", "paid": "Fee required", "unknown": "Fee not stated"}
+
+
+def fee_match(s, key):
+    f = s.get("application_fee") or {}
+    return {
+        "free": f.get("required") is False,
+        "paid": f.get("required") is True,
+        "unknown": f.get("required") is None,
+    }.get(key, True)
+
+
+# Documents that take weeks to arrange, most important first, for the email.
+SLOW_DOCS = (
+    r"referee|reference|recommendation",
+    r"\bielts\b|\btoefl\b|english (test|language|proficiency)|duolingo|language certificate|\bgre\b|\bgmat\b",
+    r"transcript|degree certificate|attest|\bhec\b|apostille|legali[sz]|translation",
+    r"research proposal|nomination|portfolio|writing sample|medical|police",
+)
+
+
+def slow_docs(s):
+    L = s.get("language") or {}
+    # no need to rush a test when a UET English-medium letter works or the score can follow the offer
+    no_test = L.get("moi_accepted") is True or L.get("when") == "after_selection" or L.get("required") == "no"
+    out = []
+    for i, pat in enumerate(SLOW_DOCS):
+        if i == 1 and no_test:
+            continue
+        out += [d for d in s.get("documents") or [] if re.search(pat, d, re.I) and d not in out]
+    return out

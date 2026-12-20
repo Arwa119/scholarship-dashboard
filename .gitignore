@@ -3,3 +3,4 @@ frontend/dist/
 frontend/public/scholarships.json
 __pycache__/
 .env
+data/raw/_*

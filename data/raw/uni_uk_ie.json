@@ -1,0 +1,1234 @@
+[
+  {
+    "id": "nottingham-developing-solutions-masters",
+    "name": "Developing Solutions Masters Scholarship",
+    "provider": "University of Nottingham",
+    "category": "masters",
+    "country": "United Kingdom",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Fee waiver",
+    "funding_details": "Covers 50% or 100% of full-time master's tuition fees (fee deduction only, no living costs); two-year master's covered for first year only.",
+    "deadline": "2027-04-14",
+    "deadline_precision": "exact",
+    "opens": null,
+    "deadline_note": "Scholarship deadline Wed 14 April 2027 for Sept 2027 entry; must hold a Nottingham master's offer first (apply for admission well before). Results by end of May 2027.",
+    "eligibility": "Domiciled in Africa, India or a listed Commonwealth country (Pakistan listed), overseas fee status, offer for full-time master's in Faculties of Engineering, Science (incl. Computer Science), Medicine & Health Sciences or Social Sciences starting Sept 2027. Not for current UK students or those already holding a degree from outside home country.",
+    "documents": [
+      "Nottingham master's offer",
+      "Scholarship application in NottinghamHub (word-limited questions on development vision for home country, course fit, why Nottingham, achievements)"
+    ],
+    "english_test": "Per course (typically IELTS 6.5 with 6.0 each for CS MSc); IELTS, TOEFL iBT, PTE accepted",
+    "official_url": "https://www.nottingham.ac.uk/pgstudy/funding/developing-solutions-masters-scholarship",
+    "source_urls": [
+      "https://www.nottingham.ac.uk/pgstudy/funding/developing-solutions-masters-scholarship",
+      "https://www.nottingham.ac.uk/studywithus/international-applicants/english-language/english-language-requirements.aspx",
+      "https://nottingham.ac.uk/qualitymanual/admissions/pol-alternative-english-qualifications.aspx"
+    ],
+    "verified": true,
+    "fit": "high",
+    "fit_note": "Pakistan explicitly eligible, CS MSc in Faculty of Science qualifies, up to 100% tuition; no living stipend.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "Data Science",
+      "Tuition waiver",
+      "Development"
+    ],
+    "language": {
+      "required": "waivable",
+      "when": "after_selection",
+      "tests": [
+        "IELTS",
+        "TOEFL",
+        "PTE",
+        "MOI"
+      ],
+      "ielts": "Per course (CS MSc typically 6.5, 6.0 each)",
+      "toefl": "Per equivalency table",
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Pakistani degrees accepted as English evidence from 'selected institutions only' (list is staff-only, UET Lahore unconfirmed); Duolingo not listed; PTE Online not accepted.",
+      "source": "https://nottingham.ac.uk/qualitymanual/admissions/pol-alternative-english-qualifications.aspx"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.nottingham.ac.uk/pgstudy/funding/developing-solutions-masters-scholarship"
+    }
+  },
+  {
+    "id": "bristol-think-big-postgraduate",
+    "name": "Think Big Scholarships (postgraduate)",
+    "provider": "University of Bristol",
+    "category": "masters",
+    "country": "United Kingdom",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Partial",
+    "funding_details": "Tuition fee discount of GBP 3,000, 6,500, 13,000 or 26,000 for one year of an eligible master's (incl. MRes); no living costs.",
+    "deadline": "2027-03-19",
+    "deadline_precision": "exact",
+    "opens": "2026-10-27",
+    "deadline_note": "Closes 1pm UK time Fri 19 March 2027 for Sept 2027 entry; need a Bristol application ID (applied for course) but not an offer. Outcomes early/end May 2027. Same form also considers GREAT scholarships.",
+    "eligibility": "Overseas fee status, applying to an eligible in-person one-year postgraduate taught or MRes programme starting Sept 2027. No nationality restriction stated.",
+    "documents": [
+      "Bristol programme application (application ID)",
+      "Online Think Big scholarship form"
+    ],
+    "english_test": "Per programme English profile (e.g. Profile B PG: IELTS 7.0 with 6.5 each); MOI accepted",
+    "official_url": "https://www.bristol.ac.uk/students/support/finances/scholarships/think-big-scholarships/",
+    "source_urls": [
+      "https://www.bristol.ac.uk/students/support/finances/scholarships/think-big-scholarships/",
+      "https://www.bristol.ac.uk/international/fees-finance/scholarships/",
+      "https://www.bristol.ac.uk/study/language-requirements/profile-b/"
+    ],
+    "verified": true,
+    "fit": "high",
+    "fit_note": "Open to all overseas applicants incl. Pakistan for CS/data MSc; top award GBP 26,000 near full fee but most awards partial.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "Data Science",
+      "Tuition discount",
+      "Merit"
+    ],
+    "language": {
+      "required": "waivable",
+      "when": "after_selection",
+      "tests": [
+        "IELTS",
+        "TOEFL",
+        "PTE",
+        "Cambridge",
+        "MOI"
+      ],
+      "ielts": "Depends on programme profile (Profile B PG: 7.0 overall, 6.5 each)",
+      "toefl": "Profile B PG: 95 (tests to 20 Jan 2026) / new scale 5 overall, 4.5 each",
+      "duolingo": null,
+      "moi_accepted": true,
+      "note": "Degree fully taught and examined in English in any country accepted with official MOI letter; Duolingo not listed; tests within 2 years of start.",
+      "source": "https://www.bristol.ac.uk/study/language-requirements/profile-b/"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.bristol.ac.uk/international/fees-finance/scholarships/"
+    }
+  },
+  {
+    "id": "glasgow-global-leadership-scholarship",
+    "name": "Global Leadership Scholarship (2027/28)",
+    "provider": "University of Glasgow",
+    "category": "masters",
+    "country": "United Kingdom",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Partial",
+    "funding_details": "GBP 10,000 tuition fee waiver for one year; 350 awards. Separate automatic World Changers Glasgow GBP 5,000 discount for Pakistani nationals (not combinable).",
+    "deadline": "2027-08-31",
+    "deadline_precision": "estimated",
+    "opens": null,
+    "deadline_note": "2027/28 closing date not yet confirmed; usually late August. Awarded on a rolling basis, so apply early once you hold an offer.",
+    "eligibility": "International/EU fee status, Pakistan on eligible country list, academic excellence equivalent to UK First Class, offer for 1-year full-time in-person master's starting Sept 2027 (incl. Computing Science, Data Science & AI, Robotics & AI, Software Development, HCI).",
+    "documents": [
+      "Glasgow programme offer",
+      "Scholarship Portal application"
+    ],
+    "english_test": "IELTS 6.5 (writing 6.5, others 6.0) / TOEFL iBT 90 / PTE 65 / Duolingo 120 (Computing Science MSc)",
+    "official_url": "https://www.gla.ac.uk/scholarships/globalleadershipscholarship/",
+    "source_urls": [
+      "https://www.gla.ac.uk/scholarships/globalleadershipscholarship/",
+      "https://www.gla.ac.uk/scholarships/worldchangersglasgowscholarship",
+      "https://www.gla.ac.uk/postgraduate/taught/computingscience/englangers/"
+    ],
+    "verified": false,
+    "fit": "high",
+    "fit_note": "Pakistan eligible and CS/AI programmes listed; partial (GBP 10k) award, deadline not yet published.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "Data Science",
+      "Tuition discount",
+      "Merit"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "after_selection",
+      "tests": [
+        "IELTS",
+        "TOEFL",
+        "PTE",
+        "Duolingo"
+      ],
+      "ielts": "6.5 overall (writing 6.5, no other below 6.0)",
+      "toefl": "90 iBT (old scale, W24 L19 S19 R20) / 92 new scale",
+      "duolingo": "120 (writing 130, others 110) or writing 110 others 120",
+      "moi_accepted": false,
+      "note": "Degree exemption only for majority-English-speaking countries or UK TNE degrees; Pakistan/MOI not listed; PTE online not accepted.",
+      "source": "https://www.gla.ac.uk/postgraduate/taught/computingscience/englangers/"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.gla.ac.uk/postgraduate/taught/computingscience/englangers/"
+    }
+  },
+  {
+    "id": "exeter-pgt-scholarship-pakistan",
+    "name": "University of Exeter Postgraduate Taught Scholarships 2027/28 for Pakistan",
+    "provider": "University of Exeter",
+    "category": "masters",
+    "country": "United Kingdom",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Partial",
+    "funding_details": "GBP 10,000 tuition fee discount, first year only; self-funded students; not combinable with other Exeter scholarships.",
+    "deadline": "2027-08-31",
+    "deadline_precision": "exact",
+    "opens": null,
+    "deadline_note": "Deadline 31 Aug 2027 for Sept 2027 (also Jan 2028) entry. No separate scholarship application: awarded automatically to eligible Pakistani offer holders who meet conditions and pay the deposit.",
+    "eligibility": "Pakistani citizen/passport holder with international fee status, offer for an eligible master's starting 2027/28 (Computer Science, Engineering, Maths & Statistics areas listed), self-funded; online, PGCert/PGDip and some named programmes excluded.",
+    "documents": [
+      "Exeter master's application and offer",
+      "Tuition fee deposit"
+    ],
+    "english_test": "Per programme English profile (IELTS/TOEFL/PTE/Duolingo per profile page)",
+    "official_url": "https://www.exeter.ac.uk/study/funding/award/?id=5970",
+    "source_urls": [
+      "https://www.exeter.ac.uk/study/funding/award/?id=5970",
+      "https://www.exeter.ac.uk/study/funding/award/?id=5678",
+      "https://exeter.ac.uk/staff/admissions/englishpolicy/english-pgt"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "Pakistan-specific and automatic, CS eligible, but only GBP 10k off fees and no stipend.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "Data Science",
+      "Tuition discount",
+      "Pakistan-specific"
+    ],
+    "language": {
+      "required": "waivable",
+      "when": "after_selection",
+      "tests": [
+        "IELTS",
+        "TOEFL",
+        "PTE",
+        "MOI"
+      ],
+      "ielts": "Per programme profile",
+      "toefl": "Per programme profile",
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Degree from a non-listed country (Pakistan not listed) may count if taught and examined in English with an MOI letter, but the policy also asks for an accepted school English qualification; Duolingo appears on some profile pages but not confirmed for CS.",
+      "source": "https://exeter.ac.uk/staff/admissions/englishpolicy/english-pgt"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://exeter.ac.uk/staff/admissions/englishpolicy/english-pgt"
+    }
+  },
+  {
+    "id": "manchester-global-futures-masters",
+    "name": "Global Futures Scholarship (South Asia, master's)",
+    "provider": "University of Manchester",
+    "category": "masters",
+    "country": "United Kingdom",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Partial",
+    "funding_details": "GBP 12,000 discount on overseas tuition fees for Pakistan-domiciled master's students; 250+ merit awards across all countries.",
+    "deadline": "2027-04-25",
+    "deadline_precision": "exact",
+    "opens": null,
+    "deadline_note": "Must hold an offer and submit the online scholarship form (emailed to eligible offer-holders) by 25 April 2027; results by 1 June 2027.",
+    "eligibility": "Domiciled in Pakistan (lived there most of last 3 years), self-funded international fee payer, conditional/unconditional offer for full-time on-campus master's starting Sept 2027; MBA/MPhil/MArch etc. excluded; bachelor's must be from South Asia.",
+    "documents": [
+      "Manchester master's offer",
+      "Online scholarship form (sent by email)"
+    ],
+    "english_test": "Test required (IELTS/TOEFL iBT etc.); MOI not accepted",
+    "official_url": "https://www.manchester.ac.uk/study/international/country-specific-information/pakistan/scholarships/",
+    "source_urls": [
+      "https://www.manchester.ac.uk/study/international/country-specific-information/pakistan/scholarships/",
+      "https://www.manchester.ac.uk/study/international/finance-and-scholarships/funding/global-futures-scholarship/",
+      "https://alliancembs.manchester.ac.uk/study/masters/how-to-apply/help-with-your-application"
+    ],
+    "verified": true,
+    "fit": "high",
+    "fit_note": "Pakistan explicitly eligible, merit-based, strong CS/AI school; GBP 12k is partial (roughly a third of fees).",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "Data Science",
+      "Tuition discount",
+      "Merit"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "after_selection",
+      "tests": [
+        "IELTS",
+        "TOEFL"
+      ],
+      "ielts": "Per course (not read)",
+      "toefl": "Per course (not read)",
+      "duolingo": null,
+      "moi_accepted": false,
+      "note": "Pakistan country page: confirmation that English was the mode of instruction is not accepted; an accepted test such as IELTS or TOEFL iBT is needed.",
+      "source": "https://www.manchester.ac.uk/study/international/country-specific-information/pakistan/scholarships/"
+    },
+    "application_fee": {
+      "required": false,
+      "amount": null,
+      "waiver": "GBP 60 fee applies only to listed Alliance Manchester Business School programmes; not CS (no general fee found)",
+      "source": "https://alliancembs.manchester.ac.uk/study/masters/how-to-apply/help-with-your-application"
+    }
+  },
+  {
+    "id": "imperial-inspires-pgt",
+    "name": "Imperial Inspires Scholarship (postgraduate taught)",
+    "provider": "Imperial College London",
+    "category": "masters",
+    "country": "United Kingdom",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Partial",
+    "funding_details": "GBP 15,000 applied to tuition fees for overseas full-time students (Imperial MSc fees are much higher, so partial).",
+    "deadline": "2027-04-28",
+    "deadline_precision": "estimated",
+    "opens": null,
+    "deadline_note": "Search snippets of imperial.ac.uk show Computing admissions deadline for scholarship consideration 28 April 2027 (Computing MSc round 2 closes 6 Jan 2027, Advanced Computing round 3 10 Mar 2027); official pages returned 403, so unverified. Apply early.",
+    "eligibility": "Overseas fee status, full-time on-campus master's; exact eligible courses and selection criteria not confirmed (pages blocked).",
+    "documents": [
+      "Imperial admissions application",
+      "Scholarship application (details not confirmed)"
+    ],
+    "english_test": "Imperial English requirement per course (not read)",
+    "official_url": "https://www.imperial.ac.uk/study/fees-and-funding/imperial-inspires-scholarships/apply/",
+    "source_urls": [
+      "https://www.imperial.ac.uk/study/fees-and-funding/imperial-inspires-scholarships/apply/",
+      "https://www.imperial.ac.uk/study/courses/postgraduate-taught/computing/"
+    ],
+    "verified": false,
+    "fit": "medium",
+    "fit_note": "Open to overseas students incl. Pakistan in principle, top CS department, but partial and details unverified.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "Tuition discount"
+    ],
+    "language": {
+      "required": "unknown",
+      "when": "unknown",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Imperial pages blocked automated fetch (403); check course English requirement directly.",
+      "source": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/computing/"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/computing/"
+    }
+  },
+  {
+    "id": "leeds-masters-international-excellence",
+    "name": "Masters International Excellence Scholarships 2027",
+    "provider": "University of Leeds",
+    "category": "masters",
+    "country": "United Kingdom",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Partial",
+    "funding_details": "Tuition fee discount of GBP 3,000, 6,000 or 16,000 for first year; no living costs.",
+    "deadline": "2027-02-28",
+    "deadline_precision": "exact",
+    "opens": null,
+    "deadline_note": "Round 1 closes 28 Feb 2027 (results by 2 Apr); round 2 closes 16 May 2027 (results by 11 Jun). Must already hold a Leeds offer, so apply for admission by ~Jan 2027.",
+    "eligibility": "International fee status, self/partially funded, offer for full-time taught master's starting Sept 2027, 2:1 or equivalent, evidence of professional/personal skills. No nationality restriction; MBA and online excluded.",
+    "documents": [
+      "Leeds offer",
+      "Student ID and application ID",
+      "100-word statement on why Leeds and future goals"
+    ],
+    "english_test": "IELTS 6.5 (6.0 each) for Advanced Computer Science MSc; TOEFL iBT, PTE 64 accepted",
+    "official_url": "https://www.leeds.ac.uk/scholarship/12/masters-international-excellence-scholarships",
+    "source_urls": [
+      "https://www.leeds.ac.uk/scholarship/12/masters-international-excellence-scholarships",
+      "https://courses.leeds.ac.uk/i537/advanced-computer-science-artificial-intelligence-msc"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "Open to Pakistanis and CS MSc; top award GBP 16k is large but most are GBP 3-6k.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "Data Science",
+      "Tuition discount",
+      "Merit"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "after_selection",
+      "tests": [
+        "IELTS",
+        "TOEFL",
+        "PTE"
+      ],
+      "ielts": "6.5 overall (6.0 each)",
+      "toefl": "Accepted (score per equivalency table)",
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Some Leeds course pages accept a degree taught and assessed in English with MOI confirmation, but not confirmed for CS MSc; Duolingo not named.",
+      "source": "https://courses.leeds.ac.uk/i537/advanced-computer-science-artificial-intelligence-msc"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.leeds.ac.uk/scholarship/12/masters-international-excellence-scholarships"
+    }
+  },
+  {
+    "id": "st-andrews-st-leonards-masters-international",
+    "name": "St Leonard's Masters Scholarship (International students)",
+    "provider": "University of St Andrews",
+    "category": "masters",
+    "country": "United Kingdom",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Varies",
+    "funding_details": "Global Widening Participation tier: full tuition + GBP 18,000 stipend + room reservation; Leadership tier: 75% tuition + up to GBP 2,000; Excellence tier: 25% or 50% tuition. One year.",
+    "deadline": "2027-02-03",
+    "deadline_precision": "exact",
+    "opens": null,
+    "deadline_note": "Applications close Wed 3 Feb 2027 for Sept 2027 (or Aug 2027 MPP / Jan 2028) entry; apply for the master's first (allow 3 working days for My Application login). Notification week of 22 March 2027.",
+    "eligibility": "Overseas fee status, no country restrictions; applying for full-time one-year taught/research master's (Computer School listed); must meet at least one criterion such as financial need, first-class GPA, academic excellence with leadership, socio-economic disadvantage, minority group.",
+    "documents": [
+      "Master's application",
+      "Scholarship form in My Application (evidence for criteria, optional financial funding tool)",
+      "Transcripts (incl. interim)",
+      "2 references (one personal, one academic/professional)"
+    ],
+    "english_test": "Per programme entry requirement; Pakistani degree needs ECCTIS C1 verification or test",
+    "official_url": "https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/postgraduate-scholarships/st-leonards-masters-scholarship-international/",
+    "source_urls": [
+      "https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/postgraduate-scholarships/st-leonards-masters-scholarship-international/",
+      "https://www.st-andrews.ac.uk/guides/provide-english-language-evidence-postgraduate/"
+    ],
+    "verified": true,
+    "fit": "high",
+    "fit_note": "Only UK university award found with a fully funded tier (fees + GBP 18k stipend) open to all nationalities incl. Pakistan for CS master's; deadline is close (3 Feb 2027).",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "Data Science",
+      "Full tuition",
+      "Stipend",
+      "Need-based",
+      "Merit"
+    ],
+    "language": {
+      "required": "waivable",
+      "when": "after_selection",
+      "tests": [
+        "IELTS",
+        "TOEFL",
+        "MOI"
+      ],
+      "ielts": "Per programme",
+      "toefl": "Per programme",
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Pakistan is in the group needing an ECCTIS QLS verification that the degree is equivalent to CEFR C1; degrees from QS top-300 institutions with verified English-medium evidence also qualify; otherwise a test.",
+      "source": "https://www.st-andrews.ac.uk/guides/provide-english-language-evidence-postgraduate/"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/postgraduate-scholarships/st-leonards-masters-scholarship-international/"
+    }
+  },
+  {
+    "id": "newcastle-vc-excellence-pgt",
+    "name": "Vice-Chancellor's Excellence Scholarship (postgraduate taught, 2027)",
+    "provider": "Newcastle University",
+    "category": "masters",
+    "country": "United Kingdom",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Partial",
+    "funding_details": "Up to 50% off tuition fees (30 awards). Fallback: automatic Pakistan Future Leaders Scholarship GBP 10,000 or VC International Scholarship GBP 8,000 (not combinable).",
+    "deadline": "2027-06-08",
+    "deadline_precision": "exact",
+    "opens": null,
+    "deadline_note": "VCES application closes 8 June 2027 via Apply to Newcastle Portal; offer must be accepted and deposit paid by 31 July 2027. 2026/27 regulations used for eligibility detail.",
+    "eligibility": "International fee status, offer for eligible full-time master's/MRes at Newcastle city campus, 2:1 or above (2026/27 rules); not fully sponsored.",
+    "documents": [
+      "Newcastle offer",
+      "Scholarship application in Apply to Newcastle Portal",
+      "Tuition deposit"
+    ],
+    "english_test": "Generally IELTS 6.5 or equivalent; MOI from UET Lahore (and 14 other listed Pakistani institutions) within 5 years accepted",
+    "official_url": "https://www.ncl.ac.uk/study/global-scholarships/",
+    "source_urls": [
+      "https://www.ncl.ac.uk/study/global-scholarships/",
+      "https://www.ncl.ac.uk/mediav8/postgraduate/files/funding/central/vces-pg-taught-regulations-2026-27-v2.pdf",
+      "https://www.ncl.ac.uk/international/country/pakistan/"
+    ],
+    "verified": true,
+    "fit": "high",
+    "fit_note": "Open to Pakistani applicants with strong grades, up to 50% fees, and Newcastle explicitly accepts UET Lahore MOI.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "Data Science",
+      "Tuition discount",
+      "Merit"
+    ],
+    "language": {
+      "required": "waivable",
+      "when": "after_selection",
+      "tests": [
+        "IELTS",
+        "MOI"
+      ],
+      "ielts": "6.5 overall (course-dependent)",
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": true,
+      "note": "Pakistan country page: MOI evidence within the past 5 years accepted from 15 listed institutions incl. UET Lahore, NUST, LUMS; Duolingo not mentioned.",
+      "source": "https://www.ncl.ac.uk/international/country/pakistan/"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.ncl.ac.uk/international/country/pakistan/"
+    }
+  },
+  {
+    "id": "durham-inspiring-excellence-pg",
+    "name": "Durham Inspiring Excellence Postgraduate Scholarship",
+    "provider": "Durham University",
+    "category": "masters",
+    "country": "United Kingdom",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Partial",
+    "funding_details": "GBP 5,000 or GBP 10,000 tuition fee discount; no cash; not combinable.",
+    "deadline": "2027-01-31",
+    "deadline_precision": "exact",
+    "opens": null,
+    "deadline_note": "Rounds (23:59 GMT): 7 Dec 2026 (passed), 31 Jan 2027, 15 Mar 2027, final 1 May 2027. Need Durham applicant ID (course application) but not an offer.",
+    "eligibility": "Self-funded overseas fee status, one-year full-time in-person taught MSc/MA/LLM/MDS starting Sept 2027; no nationality restriction (nationality diversity used in selection).",
+    "documents": [
+      "Durham programme application (Applicant ID)",
+      "Online scholarship application form"
+    ],
+    "english_test": "Per programme English band (not read)",
+    "official_url": "https://www.durham.ac.uk/study/scholarships/international/durham-inspiring-excellence-scholarships/postgraduate/",
+    "source_urls": [
+      "https://www.durham.ac.uk/study/scholarships/international/durham-inspiring-excellence-scholarships/postgraduate/"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "Open to Pakistanis and CS MSc; partial (max GBP 10k).",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "Data Science",
+      "Tuition discount",
+      "Merit"
+    ],
+    "language": {
+      "required": "unknown",
+      "when": "after_selection",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Durham English requirements vary by programme band; Pakistan MOI/Duolingo policy not confirmed.",
+      "source": "https://www.durham.ac.uk/study/scholarships/international/durham-inspiring-excellence-scholarships/postgraduate/"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.durham.ac.uk/study/scholarships/international/durham-inspiring-excellence-scholarships/postgraduate/"
+    }
+  },
+  {
+    "id": "southampton-feps-global-talent",
+    "name": "Dean of Faculty of Engineering and Physical Sciences Global Talent Award",
+    "provider": "University of Southampton",
+    "category": "masters",
+    "country": "United Kingdom",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Partial",
+    "funding_details": "GBP 10,000 tuition reduction; up to 5 awards (2 for Electronics and Computer Science). Fallback: automatic 75th Anniversary Global Postgraduate Excellence Scholarship GBP 7,000 (Pakistan eligible; pay deposit by 31 Jul 2027); highest award only.",
+    "deadline": "2027-04-30",
+    "deadline_precision": "exact",
+    "opens": null,
+    "deadline_note": "5pm UK time 30 April 2027; no late applications. Need FEPS offer first.",
+    "eligibility": "Permanent resident of an eligible country, self-funded overseas fee payer, offer for full-time on-campus FEPS programme (ECS includes CS/AI/data MSc), exceeding entry requirements; priority incl. lower-middle-income countries.",
+    "documents": [
+      "Southampton FEPS offer",
+      "Scholarship form with 250-word supporting statement (course choice, past experience, goals, sustainable/inclusive impact)"
+    ],
+    "english_test": "Per band (typically IELTS 6.5 with 6.0 each); Duolingo not UKVI approved for on-campus",
+    "official_url": "https://www.southampton.ac.uk/study/fees-funding/scholarships/engineering-physical-science-global",
+    "source_urls": [
+      "https://www.southampton.ac.uk/study/fees-funding/scholarships/engineering-physical-science-global",
+      "https://www.southampton.ac.uk/study/fees-funding/scholarships/global-excellence"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "Strong ECS department; only 2 ECS awards, GBP 10k partial.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "Data Science",
+      "Tuition discount",
+      "Merit"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "after_selection",
+      "tests": [
+        "IELTS",
+        "TOEFL",
+        "PTE"
+      ],
+      "ielts": "Per programme band",
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Degree taught and assessed wholly in English may be considered; Pakistan exemption status unconfirmed; Duolingo listed as not UKVI-approved for on-campus entry.",
+      "source": "https://www.southampton.ac.uk/international/english-language-requirements/test-band-scores"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.southampton.ac.uk/study/fees-funding/scholarships/engineering-physical-science-global"
+    }
+  },
+  {
+    "id": "surrey-gq-max-lu-global-pg",
+    "name": "Professor GQ Max Lu Global Scholarship (postgraduate)",
+    "provider": "University of Surrey",
+    "category": "masters",
+    "country": "United Kingdom",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Partial",
+    "funding_details": "GBP 15,000 tuition fee reduction; 2 awards for South Asia (STEM only). Alternative: International Excellence Award GBP 5,000.",
+    "deadline": "2027-06-18",
+    "deadline_precision": "exact",
+    "opens": null,
+    "deadline_note": "Deadline 18 June 2027, notified by end of June; requires an UNCONDITIONAL offer for Sept 2027. International Excellence Award (GBP 5k) Sept 2027 deadline 20 Aug 2027.",
+    "eligibility": "Overseas fee payer from South Asia (Pakistan listed) applying for STEM, low-income family background, self-funded, full-time in Guildford.",
+    "documents": [
+      "Unconditional Surrey offer",
+      "Online form with statement on eligibility and how award supports aspirations"
+    ],
+    "english_test": "Per course; Duolingo and MOI accepted",
+    "official_url": "https://www.surrey.ac.uk/fees-and-funding/scholarships-and-bursaries/professor-gq-max-lu-global-scholarship-postgraduate",
+    "source_urls": [
+      "https://www.surrey.ac.uk/fees-and-funding/scholarships-and-bursaries/professor-gq-max-lu-global-scholarship-postgraduate",
+      "https://www.surrey.ac.uk/apply/international/english-language-requirements"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "Pakistan + STEM eligible but only 2 South Asia awards and low-income criterion.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "Tuition discount",
+      "Need-based"
+    ],
+    "language": {
+      "required": "waivable",
+      "when": "after_selection",
+      "tests": [
+        "IELTS",
+        "TOEFL",
+        "PTE",
+        "Duolingo",
+        "MOI"
+      ],
+      "ielts": "Per course",
+      "toefl": "Per course",
+      "duolingo": "Accepted (score per course)",
+      "moi_accepted": true,
+      "note": "Bachelor's taught and assessed fully in English with university MOI letter accepted; Duolingo listed as accepted test.",
+      "source": "https://www.surrey.ac.uk/apply/international/english-language-requirements"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.surrey.ac.uk/fees-and-funding/scholarships-and-bursaries/professor-gq-max-lu-global-scholarship-postgraduate"
+    }
+  },
+  {
+    "id": "birmingham-pg-high-fliers-2027",
+    "name": "Postgraduate High Fliers Scholarship (September 2027)",
+    "provider": "University of Birmingham",
+    "category": "masters",
+    "country": "United Kingdom",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Partial",
+    "funding_details": "Automatic tuition discount: GBP 7,500 if deposit paid by 31 Mar 2027, GBP 5,000 if by 31 May 2027.",
+    "deadline": "2027-03-31",
+    "deadline_precision": "exact",
+    "opens": null,
+    "deadline_note": "No application: pay deposit by 31 Mar 2027 23:59 UK (GBP 7,500) or 31 May 2027 (GBP 5,000). Separate Pakistan Chancellor's Scholarship (GBP 10k) ran for 2026 via local reps, deadline 30 Jun 2026; 2027 round not yet published.",
+    "eligibility": "Domiciled in Pakistan (listed), overseas fee payer, offer for full-time 180-credit taught master's at Edgbaston, no external tuition scholarship.",
+    "documents": [
+      "Birmingham offer",
+      "Tuition deposit"
+    ],
+    "english_test": "Per course IELTS/TOEFL/PTE; Pakistani English-medium degree not accepted as exemption",
+    "official_url": "https://www.birmingham.ac.uk/study/scholarships-funding/postgraduate-high-fliers-scholarship",
+    "source_urls": [
+      "https://www.birmingham.ac.uk/study/scholarships-funding/postgraduate-high-fliers-scholarship",
+      "https://www.birmingham.ac.uk/study/scholarships-funding/pakistan-postgraduate-chancellors-scholarship",
+      "https://www.birmingham.ac.uk/study/postgraduate/taught/apply/international-entry-requirements"
+    ],
+    "verified": true,
+    "fit": "low",
+    "fit_note": "Pakistan eligible and automatic, but small partial discount requiring early deposit.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "Tuition discount",
+      "Automatic"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "after_selection",
+      "tests": [
+        "IELTS",
+        "TOEFL",
+        "PTE"
+      ],
+      "ielts": "Per course",
+      "toefl": "Per course",
+      "duolingo": null,
+      "moi_accepted": false,
+      "note": "Exemption only for recent UK/majority-English-country graduates; other English-medium degrees must show IELTS/TOEFL/PTE.",
+      "source": "https://www.birmingham.ac.uk/study/postgraduate/taught/apply/international-entry-requirements"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.birmingham.ac.uk/study/scholarships-funding/postgraduate-high-fliers-scholarship"
+    }
+  },
+  {
+    "id": "qmul-global-excellence-pgt-2027",
+    "name": "Global Excellence Scholarship - Postgraduate Taught (September 2027)",
+    "provider": "Queen Mary University of London",
+    "category": "masters",
+    "country": "United Kingdom",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Partial",
+    "funding_details": "GBP 8,000 off tuition (first-class applicants); same form also considers Global Merit (GBP 5,000) and Global Talent awards.",
+    "deadline": "2027-04-30",
+    "deadline_precision": "rolling",
+    "opens": null,
+    "deadline_note": "Rolling allocation, 'unlimited until April 2027'; form emailed after offer. Apply early.",
+    "eligibility": "Overseas fee status, first-class degree or on course for one, offer for full-time taught master's starting Sept 2027; all regions.",
+    "documents": [
+      "QMUL offer",
+      "Scholarship application form (emailed)"
+    ],
+    "english_test": "Band-based (IELTS/TOEFL/PTE/Duolingo); Duolingo band 4 = 120",
+    "official_url": "https://www.qmul.ac.uk/scholarships/items/global-excellence-scholarship--postgraduate-taught-september-2027.html",
+    "source_urls": [
+      "https://www.qmul.ac.uk/scholarships/items/global-excellence-scholarship--postgraduate-taught-september-2027.html",
+      "https://www.qmul.ac.uk/international-students/englishlanguagerequirements/accepted-english-language-tests-and-qualifications/"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "CGPA 3.93 meets first-class bar; GBP 8k partial.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "Data Science",
+      "Tuition discount",
+      "Merit"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "after_selection",
+      "tests": [
+        "IELTS",
+        "TOEFL",
+        "PTE",
+        "Duolingo"
+      ],
+      "ielts": "Per programme band",
+      "toefl": "Per band",
+      "duolingo": "Band 3: 110 / Band 4: 120 / Band 5: 130 (110 each)",
+      "moi_accepted": false,
+      "note": "MOI letter route applies to majority-English-country degrees; Pakistani degree normally needs a test (not confirmed explicitly).",
+      "source": "https://www.qmul.ac.uk/international-students/englishlanguagerequirements/accepted-english-language-tests-and-qualifications/"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.qmul.ac.uk/scholarships/items/global-excellence-scholarship--postgraduate-taught-september-2027.html"
+    }
+  },
+  {
+    "id": "lancaster-pg-international-regional",
+    "name": "Postgraduate International Regional Scholarship (2027)",
+    "provider": "Lancaster University",
+    "category": "masters",
+    "country": "United Kingdom",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Partial",
+    "funding_details": "GBP 10,000 tuition fee reduction, automatic.",
+    "deadline": null,
+    "deadline_precision": "rolling",
+    "opens": null,
+    "deadline_note": "No separate application or stated deadline; awarded on meeting offer conditions/accepting unconditional 2027 offer.",
+    "eligibility": "Pakistan national or permanent resident, 1st or 2:1, full-time on-campus taught master's (not MRes/MSc by Research/online), external funding < 50% of fees.",
+    "documents": [
+      "Lancaster offer"
+    ],
+    "english_test": "IELTS 6.5 (6.0 each) typical; TOEFL/PTE/LanguageCert",
+    "official_url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/postgraduate-international-regional-scholarship/",
+    "source_urls": [
+      "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/postgraduate-international-regional-scholarship/",
+      "https://www.lancaster.ac.uk/study/entry-requirements/postgraduate-english-requirements/"
+    ],
+    "verified": false,
+    "fit": "medium",
+    "fit_note": "Pakistan-eligible automatic GBP 10k; partial.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "Data Science",
+      "Tuition discount",
+      "Automatic"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "after_selection",
+      "tests": [
+        "IELTS",
+        "TOEFL",
+        "PTE"
+      ],
+      "ielts": "6.5 overall (6.0 each) typical",
+      "toefl": "Equivalent listed",
+      "duolingo": null,
+      "moi_accepted": false,
+      "note": "MOI not accepted unless study completed in UK or accepted majority-English country; Duolingo not listed.",
+      "source": "https://www.lancaster.ac.uk/study/entry-requirements/postgraduate-english-requirements/"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/postgraduate-international-regional-scholarship/"
+    }
+  },
+  {
+    "id": "york-international-masters-scholarship",
+    "name": "York International Masters Scholarship (2027/28)",
+    "provider": "University of York",
+    "category": "masters",
+    "country": "United Kingdom",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Partial",
+    "funding_details": "GBP 8,000 per year of study for Pakistan (automatic tuition discount).",
+    "deadline": "2027-08-31",
+    "deadline_precision": "exact",
+    "opens": null,
+    "deadline_note": "Automatic; must hold offer or have applied, and fee assessment complete, by 31 Aug 2027; accept scholarship offer by date in email.",
+    "eligibility": "National or domiciled in Pakistan (GBP 8k group), overseas fee, full-time York-campus taught master's, not 100% sponsored.",
+    "documents": [
+      "York application/offer"
+    ],
+    "english_test": "Per department; Duolingo accepted; MOI degree within 7 years accepted",
+    "official_url": "https://www.york.ac.uk/study/postgraduate-taught/funding/international/york-international-masters-scholarship/",
+    "source_urls": [
+      "https://www.york.ac.uk/study/postgraduate-taught/funding/international/york-international-masters-scholarship/",
+      "https://www.york.ac.uk/study/postgraduate-taught/apply/international/english/"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "Automatic GBP 8k for Pakistanis; flexible English (Duolingo/MOI).",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "Tuition discount",
+      "Automatic"
+    ],
+    "language": {
+      "required": "waivable",
+      "when": "after_selection",
+      "tests": [
+        "IELTS",
+        "TOEFL",
+        "Duolingo",
+        "MOI"
+      ],
+      "ielts": "Per department",
+      "toefl": "Per department",
+      "duolingo": "Accepted (score per course)",
+      "moi_accepted": true,
+      "note": "Degree taught in English completed within 7 years exempts with official MOI confirmation.",
+      "source": "https://www.york.ac.uk/study/postgraduate-taught/apply/international/english/"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.york.ac.uk/study/international/your-country/pakistan/"
+    }
+  },
+  {
+    "id": "strathclyde-science-international-excellence",
+    "name": "Faculty of Science International Excellence Scholarship (PGT Masters)",
+    "provider": "University of Strathclyde",
+    "category": "masters",
+    "country": "United Kingdom",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Partial",
+    "funding_details": "GBP 8,000-10,000 off tuition (competitive); alternative automatic International Masters Scholarship GBP 6,500.",
+    "deadline": "2027-07-29",
+    "deadline_precision": "exact",
+    "opens": "2026-11-06",
+    "deadline_note": "Consideration deadline 29 July 2027 but rolling awards; form link comes with offer. Deposit deadlines depend on offer date.",
+    "eligibility": "New self-funded international fee payer with offer for full-time on-campus Faculty of Science master's (Computer Science listed) starting Sept 2027.",
+    "documents": [
+      "Strathclyde offer",
+      "Scholarship form (academic record, extra-curricular/professional experience)"
+    ],
+    "english_test": "Typically IELTS 6.5 (no band below 5.5)",
+    "official_url": "https://www.strath.ac.uk/studywithus/scholarships/facultyofscienceinternationalexcellencescholarshipforpostgraduatetaughtmastersstudents/",
+    "source_urls": [
+      "https://www.strath.ac.uk/studywithus/scholarships/facultyofscienceinternationalexcellencescholarshipforpostgraduatetaughtmastersstudents/"
+    ],
+    "verified": true,
+    "fit": "medium",
+    "fit_note": "CS eligible, nationality-open; partial GBP 8-10k.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "Tuition discount",
+      "Merit"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "after_selection",
+      "tests": [
+        "IELTS"
+      ],
+      "ielts": "6.5 (no component below 5.5) typical",
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Exemption for UKVI majority-English countries; Pakistan MOI and Duolingo unconfirmed.",
+      "source": "https://www.strath.ac.uk/media/ps/cs/gmap/academicaffairs/policies/Admissions_Policy_July_2024_(1).pdf"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.strath.ac.uk/studywithus/scholarships/facultyofscienceinternationalexcellencescholarshipforpostgraduatetaughtmastersstudents/"
+    }
+  },
+  {
+    "id": "aberdeen-global-scholarship-pg",
+    "name": "Aberdeen Global Scholarship - Postgraduate",
+    "provider": "University of Aberdeen",
+    "category": "masters",
+    "country": "United Kingdom",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Partial",
+    "funding_details": "GBP 8,000 automatic tuition fee waiver for self-funded international master's students.",
+    "deadline": null,
+    "deadline_precision": "rolling",
+    "opens": null,
+    "deadline_note": "Automatic, 'available until further notice' for 26/27 and 27/28 entry; Aberdeen Pakistan page notes 27/28 scholarships not yet fully confirmed.",
+    "eligibility": "International fee status, self-funded, full-time on-campus taught or research master's at Aberdeen.",
+    "documents": [
+      "Aberdeen offer"
+    ],
+    "english_test": "IELTS 6.5 (W 6.0, others 5.5) / TOEFL 90 / PTE 62 / Duolingo 120",
+    "official_url": "https://www.abdn.ac.uk/study/funding/644/",
+    "source_urls": [
+      "https://www.abdn.ac.uk/study/funding/644/",
+      "https://www.abdn.ac.uk/study/international/english/postgraduate-english-requirements/"
+    ],
+    "verified": false,
+    "fit": "low",
+    "fit_note": "Automatic but only GBP 8k off fees; no specific deadline.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "Data Science",
+      "AI",
+      "Tuition discount",
+      "Automatic"
+    ],
+    "language": {
+      "required": "waivable",
+      "when": "after_selection",
+      "tests": [
+        "IELTS",
+        "TOEFL",
+        "PTE",
+        "Duolingo",
+        "MOI"
+      ],
+      "ielts": "6.5 overall (writing 6.0, others 5.5)",
+      "toefl": "90 (L17 R18 S20 W21) / new scale 4.5 overall",
+      "duolingo": "120 (L/R/S 95, W 105)",
+      "moi_accepted": null,
+      "note": "MOI accepted from universities on Aberdeen's approved MOI list (Pakistani institutions not checked).",
+      "source": "https://www.abdn.ac.uk/study/international/english/postgraduate-english-requirements/"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.abdn.ac.uk/study/funding/644/"
+    }
+  },
+  {
+    "id": "cardiff-vc-postgraduate-international",
+    "name": "Vice-Chancellor's Postgraduate International Scholarship",
+    "provider": "Cardiff University",
+    "category": "masters",
+    "country": "United Kingdom",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Partial",
+    "funding_details": "Tuition discount GBP 4,000-10,000; search snippet of official page lists Pakistan in the GBP 6,000 tier for Sept 2027.",
+    "deadline": null,
+    "deadline_precision": "rolling",
+    "opens": null,
+    "deadline_note": "Automatic on accepting offer and paying deposit by offer-letter date; official page returned 403, details from search snippet only.",
+    "eligibility": "International applicants from eligible countries (Pakistan per snippet) accepting an offer for selected postgraduate taught programmes.",
+    "documents": [
+      "Cardiff offer",
+      "Deposit"
+    ],
+    "english_test": "Not read",
+    "official_url": "https://www.cardiff.ac.uk/study/international/funding-and-fees/international-scholarships/vc-international-scholarship",
+    "source_urls": [
+      "https://www.cardiff.ac.uk/study/international/funding-and-fees/international-scholarships/vc-international-scholarship"
+    ],
+    "verified": false,
+    "fit": "low",
+    "fit_note": "Small automatic discount; unverified.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "Tuition discount",
+      "Automatic"
+    ],
+    "language": {
+      "required": "unknown",
+      "when": "unknown",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Not checked (site blocked fetch).",
+      "source": "https://www.cardiff.ac.uk/study/international/funding-and-fees/international-scholarships/vc-international-scholarship"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.cardiff.ac.uk/study/international/funding-and-fees/international-scholarships/vc-international-scholarship"
+    }
+  },
+  {
+    "id": "ucd-global-excellence-scholarship",
+    "name": "UCD Global Excellence Scholarship (graduate taught)",
+    "provider": "University College Dublin",
+    "category": "masters",
+    "country": "Ireland",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Fee waiver",
+    "funding_details": "100% or 50% tuition fee scholarships (tuition only, no stipend); 72 recipients in 2026/27; renewable for multi-year programmes with GPA 3.08/4.20.",
+    "deadline": "2027-02-28",
+    "deadline_precision": "exact",
+    "opens": null,
+    "deadline_note": "2027/28 scholarship deadline for Pakistan graduate-taught applicants 28 Feb 2027; submit programme application by 5 Feb 2027 if no offer yet. Results ~7 weeks after deadline via SISWeb. Read from ucd.ie search snippets; page itself blocked (403), so not marked verified.",
+    "eligibility": "Self-funded non-EU fee status, offer/conditional offer for a new UCD undergraduate or graduate taught programme, meet citizenship/residence rules in regional section of T&Cs.",
+    "documents": [
+      "UCD programme application and offer",
+      "Scholarship application (motivation, alignment with UCD values, experience/achievements, EDI contributions, ambassador potential)"
+    ],
+    "english_test": "IELTS 6.5 typical; Duolingo 120 (110 each) minimum; English-medium degree may count",
+    "official_url": "https://www.ucd.ie/global/study-at-ucd/scholarshipsfinances/scholarships/globalexcellencescholarships/",
+    "source_urls": [
+      "https://www.ucd.ie/global/study-at-ucd/scholarshipsfinances/scholarships/globalexcellencescholarships/",
+      "https://www.ucd.ie/global/t4media/GE%20Scholarship%20Terms%20&%20Conditions%202026%2027%20%20(2).pdf",
+      "https://www.ucd.ie/global/t4media/UCD%20International%20Prospectus%202027%20-%20Web.pdf",
+      "https://www.ucd.ie/global/study-at-ucd/faqs/"
+    ],
+    "verified": false,
+    "fit": "high",
+    "fit_note": "Up to 100% tuition for Pakistani graduate-taught applicants incl. CS/AI MSc; no stipend; early Feb offer needed.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "AI",
+      "Data Science",
+      "Full tuition",
+      "Merit"
+    ],
+    "language": {
+      "required": "waivable",
+      "when": "after_selection",
+      "tests": [
+        "IELTS",
+        "TOEFL",
+        "PTE",
+        "Duolingo",
+        "MOI"
+      ],
+      "ielts": "6.5 typical (programme-specific)",
+      "toefl": null,
+      "duolingo": "120 (min 110 each subscore); some programmes 130/140",
+      "moi_accepted": null,
+      "note": "For graduate applicants a degree taken through English may be accepted as proof; whether Pakistani English-medium degrees qualify is not stated (registry page blocked).",
+      "source": "https://www.ucd.ie/global/t4media/UCD%20International%20Prospectus%202027%20-%20Web.pdf"
+    },
+    "application_fee": {
+      "required": true,
+      "amount": "EUR 70",
+      "waiver": null,
+      "source": "https://www.ucd.ie/global/study-at-ucd/faqs/"
+    }
+  },
+  {
+    "id": "ucc-sefs-international-merit",
+    "name": "SEFS International Student Merit Based Scholarship 2027/28 (Taught Masters)",
+    "provider": "University College Cork",
+    "category": "masters",
+    "country": "Ireland",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Partial",
+    "funding_details": "20% tuition reduction for First Class Honours or equivalent (about EUR 5,900 on the EUR 29,614 Computing Science MSc non-EU fee).",
+    "deadline": "2027-06-15",
+    "deadline_precision": "exact",
+    "opens": null,
+    "deadline_note": "Automatic at offer stage; the effective deadline is the MSc Computing Science non-EU application close (when full, no later than 15 June 2027). Apply early.",
+    "eligibility": "Non-EU student with accepted offer for a taught master's in the College of Science, Engineering and Food Science; awarded on prior results (1H).",
+    "documents": [
+      "UCC application and accepted offer"
+    ],
+    "english_test": "IELTS 6.5 (6.0 each) / Duolingo 120 (110 each)",
+    "official_url": "https://www.ucc.ie/en/scholarships/internationaltable/sefsinterntschismbs/",
+    "source_urls": [
+      "https://www.ucc.ie/en/scholarships/internationaltable/sefsinterntschismbs/",
+      "https://www.ucc.ie/en/ckr40/",
+      "https://www.ucc.ie/en/study/comparison/english/postgraduate/"
+    ],
+    "verified": true,
+    "fit": "low",
+    "fit_note": "Automatic but only 20% off; CGPA 3.93 should qualify as 1H equivalent.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "Data Science",
+      "Tuition discount",
+      "Automatic"
+    ],
+    "language": {
+      "required": "waivable",
+      "when": "after_selection",
+      "tests": [
+        "IELTS",
+        "Duolingo",
+        "MOI"
+      ],
+      "ielts": "6.5 overall (6.0 each)",
+      "toefl": null,
+      "duolingo": "120 (110 each)",
+      "moi_accepted": null,
+      "note": "Qualification completed through English at a recognised institution in an 'approved country' may satisfy requirement; Pakistan's status not confirmed.",
+      "source": "https://www.ucc.ie/en/study/comparison/english/postgraduate/"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.ucc.ie/en/international/studyatucc/postgraduateprogrammes/taughtprogrammes-non-eu/non-eupostgraduateapplicationsoffers/"
+    }
+  }
+]

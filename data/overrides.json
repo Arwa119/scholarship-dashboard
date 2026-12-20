@@ -75,7 +75,8 @@
  },
  "trent-msc-computer-science": {
   "verified": false,
-  "_why": "official page shows no year; 2027 assumed"
+  "_why": "house rule (partial/not guaranteed = medium): funding ($18k) does not cover international tuition",
+  "fit": "medium"
  },
  "windsor-msc-computer-science-thesis": {
   "verified": false,
@@ -176,7 +177,8 @@
   "language": {
    "moi_accepted": true
   },
-  "_why": "note: test only for non-English-medium universities, no country list"
+  "_why": "house rule (partial/not guaranteed = medium): funding not guaranteed per official page",
+  "fit": "medium"
  },
  "em-emmbiome": {
   "language": {
@@ -203,8 +205,11 @@
  },
  "ubc-msc-computer-science-thesis": {
   "deadline_note": "Deadline for Sept 2027 (2027W) intake is 20 Dec 2026 (application + transcripts); referee letters due 15 Jan 2027. No need to contact a supervisor first; name faculty of interest in the application.",
-  "_why": "remove relative 'closes tomorrow'",
-  "fit_note": "Top CS department with the strongest guaranteed MSc package in the region; deadline is 20 Dec 2026. UBC's Pakistan page says an English-medium degree may replace the test."
+  "_why": "tester: correct fee source URL",
+  "fit_note": "Top CS department with the strongest guaranteed MSc package in the region; deadline is 20 Dec 2026. UBC's Pakistan page says an English-medium degree may replace the test.",
+  "application_fee": {
+   "source": "https://www.grad.ubc.ca/prospective-students/application-admission/online-application-fee"
+  }
  },
  "emjm-quarmen": {
   "official_url": "https://www.master-quarmen.eu/",
@@ -263,5 +268,161 @@
    "taught_in": "French"
   },
   "_why": "French-taught: no English test, but French proof needed"
+ },
+ "bilkent-graduate-scholarship-ms-computer-engineering": {
+  "duplicate_of": "bilkent-ms-computer-engineering-funding",
+  "_why": "same programme found by two round-3 agents; kept the verified/more detailed copy"
+ },
+ "dgist-graduate-scholarship-ms": {
+  "duplicate_of": "dgist-graduate-scholarship-fall-2027",
+  "_why": "same programme found by two round-3 agents; kept the verified/more detailed copy"
+ },
+ "gist-graduate-scholarship-fall-2027": {
+  "duplicate_of": "gist-graduate-scholarship-ms",
+  "_why": "same programme found by two round-3 agents; kept the verified/more detailed copy"
+ },
+ "khalifa-masters-scholarship-international": {
+  "duplicate_of": "khalifa-university-msc-scholarship",
+  "_why": "same programme found by two round-3 agents; kept the verified/more detailed copy"
+ },
+ "koc-university-graduate-fellowship-ms-cse": {
+  "duplicate_of": "koc-msc-cse-thesis-scholarship",
+  "_why": "same programme found by two round-3 agents; kept the verified/more detailed copy"
+ },
+ "nthu-international-student-scholarship-masters": {
+  "duplicate_of": "nthu-international-student-scholarship",
+  "_why": "same programme found by two round-3 agents; kept the verified/more detailed copy"
+ },
+ "postech-graduate-assistantship-ms": {
+  "duplicate_of": "postech-graduate-financial-aid-ruth-satter",
+  "_why": "same programme found by two round-3 agents; kept the verified/more detailed copy"
+ },
+ "sabanci-graduate-full-scholarship-cs": {
+  "duplicate_of": "sabanci-gsens-graduate-scholarship-ms-cs",
+  "_why": "same programme found by two round-3 agents; kept the verified/more detailed copy"
+ },
+ "unimelb-graduate-research-scholarship-mphil-eng-it": {
+  "duplicate_of": "unimelb-melbourne-research-scholarship-mphil-eng-it",
+  "_why": "same programme found by two round-3 agents; kept the verified/more detailed copy"
+ },
+ "uq-graduate-research-scholarship-rtp": {
+  "duplicate_of": "uq-graduate-research-scholarship-mphil",
+  "_why": "same programme found by two round-3 agents; kept the verified/more detailed copy"
+ },
+ "unist-graduate-scholarship-fall-2027": {
+  "duplicate_of": "unist-graduate-rata-scholarship",
+  "_why": "same programme found by two round-3 agents; kept the verified/more detailed copy"
+ },
+ "paris-saclay-idex-international-masters": {
+  "duplicate_of": "paris-saclay-international-masters-scholarship",
+  "_why": "same programme found by two round-3 agents; kept the verified/more detailed copy"
+ },
+ "bilkent-ms-computer-engineering-funding": {
+  "fit": "medium",
+  "_why": "GRE (Quant 157) required; consistent with Koc"
+ },
+ "koc-msc-cse-thesis-scholarship": {
+  "fit": "medium",
+  "_why": "GRE + TOEFL required, date unverified"
+ },
+ "khalifa-university-msc-scholarship": {
+  "fit": "medium",
+  "_why": "tuition + housing only, no stipend listed; Fall 2027 not open yet"
+ },
+ "unist-graduate-rata-scholarship": {
+  "_why": "kept high: MOI exempts test, full funding via RA/TA"
+ },
+ "manchester-global-futures-masters": {
+  "fit": "medium",
+  "_why": "partial: GBP 12k of ~GBP 35k fees, no living costs"
+ },
+ "newcastle-vc-excellence-pgt": {
+  "fit": "medium",
+  "_why": "partial: up to 50% fees, no living costs"
+ },
+ "glasgow-global-leadership-scholarship": {
+  "fit": "medium",
+  "_why": "partial: GBP 10k, no living costs"
+ },
+ "bristol-think-big-postgraduate": {
+  "fit": "medium",
+  "_why": "partial: up to GBP 26k toward fees, no living costs"
+ },
+ "nottingham-developing-solutions-masters": {
+  "fit": "medium",
+  "_why": "tuition only (50-100%), no living costs - same rule as Uppsala"
+ },
+ "ucd-global-excellence-scholarship": {
+  "fit": "medium",
+  "_why": "tuition only (50-100%), no living costs"
+ },
+ "taiwan-nstc-iipp": {
+  "fit": "low",
+  "fit_note": "Official FAQ Q1: interns must keep student status for the whole 60-90 day internship (June-Oct 2027); graduating ~June 2027 likely makes her ineligible - confirm with IIPP before applying.",
+  "deadline_note_prefix": "15 Feb is the account/application deadline; PI consent form due 19 Feb 2027. ",
+  "_why": "tester: iipp.stpi.niar.org.tw/faq Q1 student-status rule"
+ },
+ "sabanci-gsens-graduate-scholarship-ms-cs": {
+  "deadline_precision": "estimated",
+  "verified": false,
+  "deadline_note_prefix": "Fall 2027 dates not published yet; 4 Jun is an estimate from the 2026 cycle (regular deadline was 15 Jun 2026). ",
+  "_why": "tester: sabanciuniv.edu application-dates page has no 2027 dates"
+ },
+ "postech-graduate-financial-aid-ruth-satter": {
+  "application_fee": {
+   "required": true,
+   "amount": "KRW 80,000",
+   "waiver": "non-refundable",
+   "source": "https://adm-g.postech.ac.kr/eng/faq/"
+  },
+  "_why": "tester: POSTECH FAQ Q20"
+ },
+ "ontario-tech-msc-computer-science": {
+  "fit": "medium",
+  "_why": "house rule (partial/not guaranteed = medium): funding ($16k) does not cover international tuition"
+ },
+ "algoma-msc-computer-science-thesis": {
+  "fit": "medium",
+  "_why": "house rule (partial/not guaranteed = medium): funding does not cover tuition"
+ },
+ "umanitoba-msc-computer-science": {
+  "fit": "medium",
+  "_why": "house rule (partial/not guaranteed = medium): no guaranteed minimum; test due at application, no MOI waiver"
+ },
+ "ip-paris-phd-track-excellence-scholarship": {
+  "fit": "medium",
+  "_why": "house rule (partial/not guaranteed = medium): partial: up to EUR 10k, only for top admits"
+ },
+ "acm-w-conference-scholarship": {
+  "fit": "medium",
+  "_why": "house rule (partial/not guaranteed = medium): one-off USD 600-1,200 travel grant"
+ },
+ "ista-phd-program-direct-from-bachelors": {
+  "language": {
+   "required": "no",
+   "when": "not_required",
+   "tests": [],
+   "note": "ISTA FAQ: formal proof of English is not required."
+  },
+  "funding_details": "Fully funded PhD (direct entry with a Bachelor's): salary about EUR 3,053-3,673/month, no tuition.",
+  "_why": "tester: ISTA FAQ + funding page"
+ },
+ "kaist-international-graduate-scholarship": {
+  "application_fee": {
+   "amount": "USD 80",
+   "waiver": "Waiver needs both UN-LDC nationality and a top-5% ranking; Pakistan is not an LDC, so no waiver applies."
+  },
+  "_why": "tester: KAIST guide - waiver conditions are cumulative"
+ },
+ "gist-graduate-scholarship-ms": {
+  "language": {
+   "moi_accepted": false,
+   "note": "An English-medium certificate only gives conditional admission; an official test score must follow within 6 months of admission."
+  },
+  "_why": "tester: MOI is conditional only, a score is still required"
+ },
+ "ucph-danish-government-scholarship": {
+  "funding_details": "Full tuition waiver plus monthly living allowance for 22 months (DKK 11,225/month at 2026 level). Competitive.",
+  "_why": "tester: 'partial waivers' claim had no official source"
  }
 }

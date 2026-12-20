@@ -19,3 +19,17 @@ Code (master, done 2026-12-20): `language` block + `internship` category in merg
 Round 2 (2026-12-20): tester agent fact-checked 15 records + Oxford/Chevening/SH language; 13 confirmed, CSC Type B 28 Feb unverifiable, Stipendium Hungaricum timing wrong (fixed). UI/logic fixes applied (French-taught excluded from "no test", Duolingo "not listed" vs "not accepted", strict filter = required yes, API status/sort). All tester P1/P2 items resolved in overrides.json or code.
 
 Open gaps: Science Tokyo, Kyoto, NAIST, UNIST, SNU internships; Saudi, Greece, Cyprus, Mauritius, Austria govt; Germany/Ireland/Edinburgh/Imperial/US research MS; 2027 calls not yet out for most estimated dates.
+
+## Round 3 (2026-12-20): gaps + application fees
+| # | Job | Output | Status |
+|---|-----|--------|--------|
+| 12-15 | Application fee backfill, 4 batches (221 records) | fee_1..4.json | done (221: ~92 fee, ~41 free, ~88 not stated) |
+| 16 | Internships gap: Japan, Korea, China/HK/Taiwan/SG, Middle East, Aus/NZ, N. America | intern_asia2.json | done (7; NUS SoC + Taiwan IIPP strong) |
+| 17 | Government gap: Middle East, Africa, Americas, Central Asia | gov_mea.json | done (11; Qatar Univ MSc best) |
+| 18 | Government gap: Europe | gov_europe.json | done (4; most European govt schemes exclude Pakistan) |
+| 19 | Government gap: Asia-Pacific | gov_apac.json | done (14; overlaps uni_world2 on POSTECH, GIST, DGIST, UNIST, NTHU, UQ, Melbourne) |
+| 20 | University gap: UK + Ireland | uni_uk_ie.json | done (21; mostly partial tuition awards) |
+| 21 | University gap: continental Europe | uni_europe2.json | done (22; Paris-Saclay overlaps gov_europe) |
+| 22 | University gap: Asia, Middle East, USA, Oceania | uni_world2.json | done (16; conflicts with gov_mea on Qatar Univ; Turkish/Khalifa duplicates) |
+| 23 | Master review + tester | overrides.json | done: 12 duplicates dropped; tester 3 P1 + 3 P2 fixed (IIPP enrolment, Sabanci estimate, POSTECH fee, tick clipping, email docs list, fit rule) |
+| 24 | Daily cloud research routine (RESEARCH_ROUTINE.md) | scheduled task | blocked: GitHub not connected to Claude; repo not pushed |

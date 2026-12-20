@@ -38,6 +38,12 @@ Today is 2026-12-20. Output = a JSON array written with the Write tool (UTF-8) t
     "moi_accepted": true,           // true / false / null (unknown). True only if the official page says an English-medium degree or MOI letter is accepted / waives the test, AND Pakistan qualifies (some list only native-English countries -> false)
     "note": "one sentence, e.g. 'IELTS may be submitted until 30 June after a conditional offer'",
     "source": "official URL where the language rule was read"
+  },
+  "application_fee": {              // REQUIRED on every record - read the official application/fees page
+    "required": true,               // true = applicant must pay to apply; false = free to apply; null = not stated
+    "amount": "CAD 168.25 or null", // currency + amount as stated
+    "waiver": "waivers and fee notes in one line: who can get it waived (e.g. 'waived for scholarship applicants', 'fee waiver for low-income countries incl. Pakistan') or null",
+    "source": "official URL where the fee was read"
   }
 }
 ```

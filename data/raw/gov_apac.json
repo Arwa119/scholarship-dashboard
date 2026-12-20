@@ -1,0 +1,871 @@
+[
+ {
+  "id": "shanghai-government-scholarship-sjtu",
+  "name": "Shanghai Government Scholarship (SGS) for International Students - Master's (SJTU example)",
+  "provider": "Shanghai Municipal Education Commission via host universities (e.g. Shanghai Jiao Tong University)",
+  "category": "masters",
+  "country": "China",
+  "levels": [
+   "Masters",
+   "PhD"
+  ],
+  "funding": "Varies",
+  "funding_details": "Type A (full): tuition, accommodation, living allowance and medical insurance; Type B (partial): tuition and medical insurance. Amounts set in the official tariff table; host universities choose the type.",
+  "deadline": "2027-03-31",
+  "deadline_precision": "exact",
+  "opens": "2026-11-05",
+  "deadline_note": "SJTU: SGS and SJTU Scholarship deadline 31 Mar 2027 (CSC via SJTU 15 Dec 2026 / 15 Feb 2027). Other Shanghai universities set their own dates, generally Feb-Apr. Apply via the university, selecting SGS.",
+  "eligibility": "Non-Chinese citizens (no nationality restriction, Pakistan eligible), bachelor's degree (final-year students may apply with expected-graduation certificate), age 35 or under for master's, must not hold another Chinese government scholarship.",
+  "documents": [
+   "Bachelor's degree certificate or expected-graduation certificate",
+   "Transcripts (with GPA statement)",
+   "Language proficiency proof",
+   "Passport",
+   "Photo",
+   "2 recommendation letters (associate professor or above)",
+   "Letter of intent for supervision (some schools)"
+  ],
+  "english_test": "SJTU English-taught graduate programmes: IELTS 6.0 (5.5 each) / TOEFL 85 (programme-specific may be higher)",
+  "official_url": "https://edu.sh.gov.cn/study_en_scholarships/20240904/5d8add31c7ce44a4b1e0d5bdfafe1495.html",
+  "source_urls": [
+   "https://edu.sh.gov.cn/study_en_scholarships/20240904/5d8add31c7ce44a4b1e0d5bdfafe1495.html",
+   "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/270"
+  ],
+  "verified": true,
+  "fit": "high",
+  "fit_note": "Open to all nationalities incl. Pakistan; SJTU and other Shanghai universities have English-taught CS/AI master's; may be partial (Type B) only.",
+  "pakistan_eligible": true,
+  "tags": [
+   "China",
+   "Government",
+   "Provincial",
+   "CS",
+   "AI"
+  ],
+  "language": {
+   "required": "yes",
+   "when": "at_application",
+   "tests": [
+    "IELTS",
+    "TOEFL"
+   ],
+   "ielts": "6.0 overall (5.5 each) at SJTU (search-snippet of SJTU Global College 2027 page)",
+   "toefl": "85 iBT",
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "SGS guide says HSK 4 for Chinese-taught; English-taught follows university rules. SJTU guide refers to separate Language Requirements PDF not read in full; MOI/Duolingo unconfirmed for graduate.",
+   "source": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/270"
+  },
+  "application_fee": {
+   "required": true,
+   "amount": "RMB 800 (SJTU, non-refundable)",
+   "waiver": null,
+   "source": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/270"
+  }
+ },
+ {
+  "id": "beijing-government-scholarship",
+  "name": "Beijing Government Scholarship (BGS) for International Students",
+  "provider": "Beijing Municipal Government via host universities (e.g. Peking University)",
+  "category": "masters",
+  "country": "China",
+  "levels": [
+   "Masters",
+   "PhD",
+   "Bachelor"
+  ],
+  "funding": "Varies",
+  "funding_details": "Category A: tuition, accommodation, living expenses, medical insurance; B: tuition, accommodation, insurance; C: tuition and insurance. At PKU (2026) BGS was full or partial tuition only.",
+  "deadline": "2027-03-09",
+  "deadline_precision": "estimated",
+  "opens": null,
+  "deadline_note": "Each Beijing university sets its own deadline. PKU 2026 cycle: online application (covering CSC, PKUS, BGS) closed 9 Mar 2026; 2027 date assumed similar - confirm on host university page.",
+  "eligibility": "Non-Chinese citizens (Pakistan eligible), age 35 or under for master's, bachelor's degree. Category A needs QS top-500 university graduate with average >=85 or GPA >=3.6; B/C needs GPA >=3.0. Two recommendation letters from associate professors.",
+  "documents": [
+   "Bachelor's degree / expected graduation",
+   "Transcripts",
+   "2 recommendation letters (associate professor or above)",
+   "English proof (TOEFL/IELTS)",
+   "Passport",
+   "Host-university documents"
+  ],
+  "english_test": "Category A: TOEFL 85 or IELTS 6.5 (or equivalent proof); B/C: English proof, no stated minimum",
+  "official_url": "https://english.beijing.gov.cn/studyinginbeijing/news/202601/t20260123_4459326.html",
+  "source_urls": [
+   "https://english.beijing.gov.cn/studyinginbeijing/news/202601/t20260123_4459326.html",
+   "https://www.isd.pku.edu.cn/en/detail.php?id=819"
+  ],
+  "verified": false,
+  "fit": "medium",
+  "fit_note": "Pakistan eligible and she has GPA 3.93, but UET Lahore is not QS top-500 so Category A (full) may be out of reach; often tuition-only.",
+  "pakistan_eligible": true,
+  "tags": [
+   "China",
+   "Government",
+   "Provincial",
+   "CS"
+  ],
+  "language": {
+   "required": "yes",
+   "when": "at_application",
+   "tests": [
+    "TOEFL",
+    "IELTS"
+   ],
+   "ielts": "6.5 (Category A)",
+   "toefl": "85 iBT (Category A)",
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "Page says 'or equivalent proof'; host universities may accept other evidence - not confirmed.",
+   "source": "https://english.beijing.gov.cn/studyinginbeijing/news/202601/t20260123_4459326.html"
+  },
+  "application_fee": {
+   "required": true,
+   "amount": "Set by host university (PKU ~RMB 800, unverified)",
+   "waiver": null,
+   "source": null
+  }
+ },
+ {
+  "id": "jasmine-jiangsu-government-scholarship",
+  "name": "Jasmine Jiangsu Government Scholarship for International Students",
+  "provider": "Jiangsu Provincial Government (Jiangsu Education Department) via host universities",
+  "category": "masters",
+  "country": "China",
+  "levels": [
+   "Masters",
+   "PhD",
+   "Bachelor"
+  ],
+  "funding": "Varies",
+  "funding_details": "Hohai University: full scholarship covers tuition, accommodation, insurance and RMB 1,500/month; partial scholarship RMB 30,000 for the first year.",
+  "deadline": "2027-05-30",
+  "deadline_precision": "estimated",
+  "opens": "2027-01-01",
+  "deadline_note": "Official Jiangsu page: application period 1 Jan - 30 May annually, results before 30 Jun; 2027 notice not yet seen.",
+  "eligibility": "International students admitted to Jiangsu universities (Pakistan not excluded); master's applicants under 35. Cannot hold another Chinese government scholarship.",
+  "documents": [
+   "Passport",
+   "Highest degree and transcript",
+   "2 recommendation letters (professor/associate professor)",
+   "Health report",
+   "Language certificate"
+  ],
+  "english_test": "Per host university (not specified)",
+  "official_url": "https://english.jsjyt.edu.cn/2020-04/01/c_48374.htm",
+  "source_urls": [
+   "https://english.jsjyt.edu.cn/2020-04/01/c_48374.htm",
+   "https://ie.hhu.edu.cn/7297/listm.htm"
+  ],
+  "verified": false,
+  "fit": "medium",
+  "fit_note": "Open to Pakistanis but often partial/first-year only; Jiangsu universities (Nanjing, Southeast, Soochow) have CS programmes.",
+  "pakistan_eligible": true,
+  "tags": [
+   "China",
+   "Government",
+   "Provincial"
+  ],
+  "language": {
+   "required": "unknown",
+   "when": "at_application",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "Hohai lists 'language certificates' without test or level; depends on host university.",
+   "source": "https://ie.hhu.edu.cn/7297/listm.htm"
+  },
+  "application_fee": {
+   "required": null,
+   "amount": null,
+   "waiver": null,
+   "source": "https://ie.hhu.edu.cn/7297/listm.htm"
+  }
+ },
+ {
+  "id": "dgist-graduate-scholarship-fall-2027",
+  "name": "DGIST Graduate School Admission with Government/DGIST Scholarship (MS, Fall 2027)",
+  "provider": "Daegu Gyeongbuk Institute of Science and Technology (DGIST, government-funded institute)",
+  "category": "masters",
+  "country": "South Korea",
+  "levels": [
+   "Masters",
+   "PhD"
+  ],
+  "funding": "Full",
+  "funding_details": "Government Scholarship: full tuition (KRW 3.84M/semester) + master's stipend min KRW 9.6M/year; DGIST Scholarship (some depts): master's stipend min KRW 15M/year incl. amount to cover tuition. Automatic on admission.",
+  "deadline": "2027-04-22",
+  "deadline_precision": "exact",
+  "opens": "2027-04-08",
+  "deadline_note": "Fall 2027 online application 8-22 Apr 2027 (KST); interviews late May, final results 15 Jun 2027. DGIST may close Fall round if capacity filled earlier. Spring 3rd round (11.5-11.19 2026) closed.",
+  "eligibility": "Bachelor's degree by Aug 2027 for Fall 2027 intake; no nationality restriction stated (Korean dual nationals handled separately). No minimum GPA stated; contact with a faculty member advised.",
+  "documents": [
+   "Online application form and SoP (UwayApply)",
+   "Degree/expected graduation certificate",
+   "Transcripts (English)",
+   "Recommendation letters (sent by recommender on DGIST form)",
+   "English test score (optional for most depts)",
+   "Other certificates",
+   "Apostilled originals after admission"
+  ],
+  "english_test": "Optional for most departments (no minimum); where required min TOEFL iBT 60 / IELTS 5.5 / TOEIC 700",
+  "official_url": "https://dgist.ac.kr/iadm/",
+  "source_urls": [
+   "https://kecla.org/uploads/board/attach1/20260714134907.pdf",
+   "https://dgist.ac.kr:443/iadm/sub02_01_02.do"
+  ],
+  "verified": true,
+  "fit": "high",
+  "fit_note": "Fully funded, English-taught, EECS and AI departments; English test optional and she fits the Aug 2027 graduation cutoff.",
+  "pakistan_eligible": true,
+  "tags": [
+   "South Korea",
+   "Government-funded institute",
+   "AI",
+   "CS",
+   "Research"
+  ],
+  "language": {
+   "required": "no",
+   "when": "not_required",
+   "tests": [
+    "TOEFL",
+    "IELTS",
+    "TOEIC",
+    "TEPS"
+   ],
+   "ielts": "5.5 (only where required)",
+   "toefl": "60 iBT (only where required)",
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "English score optional except New Biology and TIM AIMS track; exemption also for degrees from countries where English is an official language (Pakistan arguably qualifies - confirm).",
+   "source": "https://kecla.org/uploads/board/attach1/20260714134907.pdf"
+  },
+  "application_fee": {
+   "required": null,
+   "amount": null,
+   "waiver": null,
+   "source": "https://kecla.org/uploads/board/attach1/20260714134907.pdf"
+  }
+ },
+ {
+  "id": "gist-graduate-scholarship-fall-2027",
+  "name": "GIST Graduate Admission for International Students with GIST Scholarship (MS, Fall 2027)",
+  "provider": "Gwangju Institute of Science and Technology (GIST, government-funded institute)",
+  "category": "masters",
+  "country": "South Korea",
+  "levels": [
+   "Masters",
+   "PhD"
+  ],
+  "funding": "Full",
+  "funding_details": "Full tuition (KRW 3,607,000/semester) for all students; MS student allowance KRW 140,000/month + meal ~KRW 100,000/month + international student allowance KRW 120,000/month (conditions apply); lab stipends often extra.",
+  "deadline": "2027-04-10",
+  "deadline_precision": "estimated",
+  "opens": "2027-03-10",
+  "deadline_note": "Fall 2026 window was 10 Mar - 10 Apr 2026 (17:00 KST); Fall 2027 notice not yet published, expect similar. Spring 2027 round closed 7 Oct 2026.",
+  "eligibility": "Holds or expects final degree before enrolment (early July); foreign nationals (Korean dual citizens excluded). No nationality restriction - Pakistan eligible.",
+  "documents": [
+   "Online application",
+   "Degree certificates and transcripts (apostilled preferred)",
+   "2 recommendation letters (Google Form)",
+   "Official English test score",
+   "Passport copy",
+   "Optional: honours/awards"
+  ],
+  "english_test": "TOEFL iBT 80 / IELTS 6.5 / TOEIC 750 / NEW TEPS 285; conditional admission with English-medium certificate, test due within 6 months",
+  "official_url": "https://www.gist.ac.kr/iadm/main.html",
+  "source_urls": [
+   "https://www.gist.ac.kr/iadm/html/sub05/0502.html?mode=V&no=220598",
+   "https://www.gist.ac.kr/iadm/html/sub04/0401.html",
+   "https://www.gist.ac.kr/iadm/html/sub02/020103.html"
+  ],
+  "verified": false,
+  "fit": "high",
+  "fit_note": "Full tuition for all internationals, EECS/AI graduate school; stipend small unless lab adds; needs IELTS within 6 months if admitted on MOI.",
+  "pakistan_eligible": true,
+  "tags": [
+   "South Korea",
+   "Government-funded institute",
+   "AI",
+   "CS"
+  ],
+  "language": {
+   "required": "waivable",
+   "when": "after_selection",
+   "tests": [
+    "TOEFL",
+    "IELTS",
+    "TOEIC",
+    "TEPS",
+    "MOI"
+   ],
+   "ielts": "6.5",
+   "toefl": "80 iBT",
+   "duolingo": null,
+   "moi_accepted": true,
+   "note": "MOI certificate from president/dean gives conditional admission; official score must follow within 6 months of admission. Duolingo not listed.",
+   "source": "https://www.gist.ac.kr/iadm/html/sub02/020103.html"
+  },
+  "application_fee": {
+   "required": true,
+   "amount": null,
+   "waiver": null,
+   "source": "https://www.gist.ac.kr/iadm/html/sub02/020103.html"
+  }
+ },
+ {
+  "id": "unist-graduate-scholarship-fall-2027",
+  "name": "UNIST Graduate Admission with Government/UNIST Scholarship (MS, Fall 2027)",
+  "provider": "Ulsan National Institute of Science and Technology (UNIST)",
+  "category": "masters",
+  "country": "South Korea",
+  "levels": [
+   "Masters",
+   "PhD"
+  ],
+  "funding": "Full",
+  "funding_details": "Government scholarship: tuition waived (KRW 3.84M/semester) + master's stipend min KRW 9.6M/year (800k/month); UNIST scholarship: tuition compensated + min KRW 17.28M/year for master's (2026 Fall guideline).",
+  "deadline": "2027-04-15",
+  "deadline_precision": "estimated",
+  "opens": "2027-04-06",
+  "deadline_note": "Fall 2026 1st round: online application 6-15 Apr 2026 (18:00 KST), docs to 16 Apr; Fall 2027 expected similar (a 2nd Fall round may follow). Spring 2027 2nd round closed 15 Oct 2026.",
+  "eligibility": "Foreign nationals with bachelor's (expected before enrolment); scholarship category depends on admitted lab/department. Pakistan not excluded.",
+  "documents": [
+   "Online application (UwayApply)",
+   "Degree/expected graduation certificate",
+   "Transcripts",
+   "English Test Report or exemption proof",
+   "Recommendation letters",
+   "Study plan",
+   "Passport"
+  ],
+  "english_test": "Official TOEFL/IELTS/TOEIC/TEPS etc. (no minimum stated); exempt with university certificate that medium of instruction was English",
+  "official_url": "https://admg-intl.unist.ac.kr/",
+  "source_urls": [
+   "https://admg-intl.unist.ac.kr/admg-eng/admission/fall.do",
+   "https://admg-intl.unist.ac.kr/admg-eng/admission/secondary-electric.do"
+  ],
+  "verified": false,
+  "fit": "high",
+  "fit_note": "Fully funded, strong AI graduate school, and MOI certificate exempts the English test - no IELTS needed.",
+  "pakistan_eligible": true,
+  "tags": [
+   "South Korea",
+   "Government-funded institute",
+   "AI",
+   "CS"
+  ],
+  "language": {
+   "required": "waivable",
+   "when": "at_application",
+   "tests": [
+    "TOEFL",
+    "IELTS",
+    "TOEIC",
+    "TEPS",
+    "MOI"
+   ],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": true,
+   "note": "Duolingo, TOEFL ITP and IELTS Indicator explicitly NOT accepted; MOI certificate from university exempts.",
+   "source": "https://admg-intl.unist.ac.kr/admg-eng/admission/fall.do"
+  },
+  "application_fee": {
+   "required": true,
+   "amount": "KRW 50,000 (foreign nationals, incl. 5,000 commission)",
+   "waiver": null,
+   "source": "https://admg-intl.unist.ac.kr/admg-eng/admission/fall.do"
+  }
+ },
+ {
+  "id": "ait-royal-thai-government-scholarship-masters",
+  "name": "Royal Thai Government (His Majesty the King's / Her Majesty the Queen's) Scholarships for Master's at AIT",
+  "provider": "Royal Thai Government via Asian Institute of Technology (AIT)",
+  "category": "masters",
+  "country": "Thailand",
+  "levels": [
+   "Masters"
+  ],
+  "funding": "Full",
+  "funding_details": "Covers tuition fees, accommodation on AIT's residential campus and a bursary for living expenses. (General AIT Scholarships, open to all nationalities, cover full or partial tuition only; deadline 15 Jul 2027.)",
+  "deadline": "2027-03-31",
+  "deadline_precision": "estimated",
+  "opens": null,
+  "deadline_note": "AIT apply page: 31 March for HM King's/Queen's and GMS scholarships (year not stated); RTG Fellowships (Thai only) 31 May 2027; AIT Scholarships Aug 2027 intake 15 Jul 2027. Confirm on AIT financial aid page.",
+  "eligibility": "Asian countries incl. Pakistan explicitly listed (with Bangladesh, Nepal, Sri Lanka, etc.); excellent undergraduate record; four-year bachelor's from recognised university; first master's degree.",
+  "documents": [
+   "AIT online application",
+   "Bachelor's degree / expected graduation",
+   "Transcripts",
+   "Recommendation letters",
+   "Statement of purpose",
+   "IELTS or AIT EET score",
+   "Passport"
+  ],
+  "english_test": "IELTS Academic or AIT EET 5.0+ for master's (AIT general rule)",
+  "official_url": "https://ait.ac.th/financial/royal-thai-government-scholarships/",
+  "source_urls": [
+   "https://ait.ac.th/financial/royal-thai-government-scholarships/",
+   "https://ait.ac.th/financial/ait-scholarships/",
+   "https://ait.ac.th/apply-online/"
+  ],
+  "verified": false,
+  "fit": "high",
+  "fit_note": "Pakistan explicitly eligible, fully funded, AIT has Data Science and AI / ICT master's; Cloudflare blocked direct read, details from official-domain search snippets.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Thailand",
+   "Government",
+   "AI",
+   "Data Science",
+   "ICT"
+  ],
+  "language": {
+   "required": "yes",
+   "when": "at_application",
+   "tests": [
+    "IELTS",
+    "AIT EET"
+   ],
+   "ielts": "5.0 (master's, AIT general requirement)",
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "AIT in-house English Entrance Test (EET) accepted as alternative; MOI waiver not confirmed.",
+   "source": "https://ait.ac.th/financial/ait-scholarships/"
+  },
+  "application_fee": {
+   "required": null,
+   "amount": null,
+   "waiver": null,
+   "source": null
+  }
+ },
+ {
+  "id": "chula-graduate-scholarship-asean-non-asean",
+  "name": "Chulalongkorn University Graduate Scholarship Program for ASEAN or Non-ASEAN Countries",
+  "provider": "Chulalongkorn University",
+  "category": "masters",
+  "country": "Thailand",
+  "levels": [
+   "Masters",
+   "PhD"
+  ],
+  "funding": "Full",
+  "funding_details": "Two-year master's: tuition (excluding special/summer fees), THB 16,000/month stipend+accommodation, return economy airfare (Asian countries max THB 12,000 per leg).",
+  "deadline": "2027-05-31",
+  "deadline_precision": "estimated",
+  "opens": null,
+  "deadline_note": "Last official call read (Spring/Jan 2025 intake) required faculty-screened documents by 15 Nov 2024; Fall (Aug) round historically due ~late May. 2027 call not published; faculty internal deadlines are ~2 weeks earlier.",
+  "eligibility": "International students from ASEAN or non-ASEAN countries (Pakistan included as non-ASEAN); bachelor's GPA >= 2.75; age <= 40; faculty members/academic staff returning home preferred. Must be screened by faculty first.",
+  "documents": [
+   "Application form with photo",
+   "CV",
+   "Transcript",
+   "Graduation certificate",
+   "Passport copy",
+   "2 recommendation letters (head/dean or superior)",
+   "Medical certificate"
+  ],
+  "english_test": "TOEFL 500 (PBT) or IELTS 5.0 minimum",
+  "official_url": "https://academic.chula.ac.th/storage/images/news/66fa55484aebb.pdf",
+  "source_urls": [
+   "https://academic.chula.ac.th/storage/images/news/66fa55484aebb.pdf"
+  ],
+  "verified": false,
+  "fit": "medium",
+  "fit_note": "Open to Pakistanis and covers tuition+stipend, but preference to academic staff and a test score is required.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Thailand",
+   "University",
+   "CS"
+  ],
+  "language": {
+   "required": "yes",
+   "when": "at_application",
+   "tests": [
+    "TOEFL",
+    "IELTS"
+   ],
+   "ielts": "5.0",
+   "toefl": "500 PBT",
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "Programme-level English requirements may be higher.",
+   "source": "https://academic.chula.ac.th/storage/images/news/66fa55484aebb.pdf"
+  },
+  "application_fee": {
+   "required": null,
+   "amount": null,
+   "waiver": null,
+   "source": "https://academic.chula.ac.th/storage/images/news/66fa55484aebb.pdf"
+  }
+ },
+ {
+  "id": "zhejiang-provincial-government-scholarship-zju",
+  "name": "Zhejiang Provincial Government Scholarship for International Students (ZJU example)",
+  "provider": "Zhejiang Provincial Government via host universities (e.g. Zhejiang University)",
+  "category": "masters",
+  "country": "China",
+  "levels": [
+   "Masters",
+   "PhD",
+   "Bachelor"
+  ],
+  "funding": "Partial",
+  "funding_details": "At ZJU listed as CNY 30,000 for one year (partial, first year).",
+  "deadline": "2027-02-28",
+  "deadline_precision": "estimated",
+  "opens": null,
+  "deadline_note": "ZJU 2026-intake guide deadline was 28 Feb 2026 (Beijing time); 2027 guide not yet confirmed (official page login-blocked). ZJU CSC Type B closes earlier (~31 Dec 2026).",
+  "eligibility": "International students applying to/studying in Zhejiang universities (Pakistan not excluded); must meet ZJU postgraduate admission requirements; cannot hold another Chinese government scholarship.",
+  "documents": [
+   "ZJU online application",
+   "Supplementary scholarship form",
+   "Degree/transcripts",
+   "Recommendation letters",
+   "Language proof",
+   "Passport"
+  ],
+  "english_test": "Per ZJU programme (not verified)",
+  "official_url": "https://iczu.zju.edu.cn/admissionsen/2024/1101/c68996a2982709/page.htm",
+  "source_urls": [
+   "https://iczu.zju.edu.cn/admissionsen/2024/1101/c68996a2982709/page.htm"
+  ],
+  "verified": false,
+  "fit": "low",
+  "fit_note": "Only partial one-year funding; useful only stacked with ZJU admission.",
+  "pakistan_eligible": true,
+  "tags": [
+   "China",
+   "Government",
+   "Provincial"
+  ],
+  "language": {
+   "required": "unknown",
+   "when": "at_application",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "Official guide page could not be read (login wall).",
+   "source": "https://iczu.zju.edu.cn/admissionsen/2024/1101/c68996a2982709/page.htm"
+  },
+  "application_fee": {
+   "required": null,
+   "amount": null,
+   "waiver": null,
+   "source": null
+  }
+ },
+ {
+  "id": "nthu-international-student-scholarship",
+  "name": "NTHU International Student Scholarship (Master's, Fall 2027)",
+  "provider": "National Tsing Hua University",
+  "category": "masters",
+  "country": "Taiwan",
+  "levels": [
+   "Masters",
+   "PhD",
+   "Bachelor"
+  ],
+  "funding": "Partial",
+  "funding_details": "Master's: tuition and credit fees waived + NTD 5,000/month (full award); tuition-waiver-only awards also exist. Annual re-application.",
+  "deadline": "2027-02-25",
+  "deadline_precision": "exact",
+  "opens": "2026-12-15",
+  "deadline_note": "Fall 2027 graduate application 15 Dec 2026 - 25 Feb 2027, 15:00 Taiwan time; scholarship requested in the same system; scholarship results late May 2027.",
+  "eligibility": "Applicant and both parents foreign nationals, never Taiwan nationality (Pakistan eligible). Bachelor's by enrolment.",
+  "documents": [
+   "Online application",
+   "Documents per 2027 Fall Graduate Program guidelines (transcripts, recommendations, study plan, English proof)"
+  ],
+  "english_test": "Per department (not stated on central page)",
+  "official_url": "https://apply.nthu.edu.tw/en/article/102-nthu-scholarship",
+  "source_urls": [
+   "https://apply.nthu.edu.tw/article/42-申請前須知",
+   "https://apply.nthu.edu.tw/en/article/102-nthu-scholarship"
+  ],
+  "verified": true,
+  "fit": "medium",
+  "fit_note": "Strong CS/EE at NTHU and open to Pakistanis, but stipend is small (NTD 5,000/month) unless combined with lab RA funding.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Taiwan",
+   "University",
+   "CS",
+   "AI"
+  ],
+  "language": {
+   "required": "unknown",
+   "when": "at_application",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "Central pages do not state graduate English rules; check department guideline.",
+   "source": "https://apply.nthu.edu.tw/article/42-申請前須知"
+  },
+  "application_fee": {
+   "required": null,
+   "amount": null,
+   "waiver": null,
+   "source": "https://apply.nthu.edu.tw/article/42-申請前須知"
+  }
+ },
+ {
+  "id": "unimelb-melbourne-research-scholarship-mphil-eng-it",
+  "name": "Melbourne Research Scholarship / RTP - MPhil (Engineering and IT), University of Melbourne",
+  "provider": "University of Melbourne (incl. Australian Government RTP)",
+  "category": "research",
+  "country": "Australia",
+  "levels": [
+   "Research",
+   "Masters",
+   "PhD"
+  ],
+  "funding": "Full",
+  "funding_details": "2027: living allowance AUD 41,100/yr, full fee offset up to 2 years for masters by research, OSHC for international RTP holders.",
+  "deadline": "2027-01-17",
+  "deadline_precision": "exact",
+  "opens": null,
+  "deadline_note": "Engineering and IT rounds: Round 3 (Jul-Dec 2027 start) closes 17 Jan 2027, outcomes by 15 Mar; Round 4 closes 25 Apr 2027, outcomes by 18 Jun. Most awards in Rounds 1-3. Read via official-domain search snippet (site blocks bots).",
+  "eligibility": "International applicants eligible; automatic consideration when applying to the MPhil by the round date. Needs a research-intensive 4-year bachelor's (honours-equivalent) and supervisor alignment; degree must be completed before commencement (mid-2027 graduation is tight for a Jul-Dec start).",
+  "documents": [
+   "Online graduate research application",
+   "Transcripts",
+   "CV",
+   "Research proposal",
+   "Referee reports",
+   "English test",
+   "Supervisor contact"
+  ],
+  "english_test": "University of Melbourne graduate research English standard (not read in this task)",
+  "official_url": "https://study.unimelb.edu.au/find/courses/graduate/master-of-philosophy-engineering-and-it/fees/",
+  "source_urls": [
+   "https://study.unimelb.edu.au/find/courses/graduate/doctor-of-philosophy-engineering-and-it/fees/",
+   "https://scholarships.unimelb.edu.au/awards/melbourne-research-scholarship"
+  ],
+  "verified": true,
+  "fit": "medium",
+  "fit_note": "Generous stipend and CS/AI research, but highly competitive (often prioritised to PhD), needs IELTS, and timing with mid-2027 graduation is tight.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Australia",
+   "Government RTP",
+   "Research",
+   "AI",
+   "CS"
+  ],
+  "language": {
+   "required": "unknown",
+   "when": "unknown",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "Language page blocked to fetch; check Melbourne graduate research English requirements.",
+   "source": "https://study.unimelb.edu.au/how-to-apply/graduate-research/international-applications/applications"
+  },
+  "application_fee": {
+   "required": null,
+   "amount": null,
+   "waiver": null,
+   "source": null
+  }
+ },
+ {
+  "id": "uq-graduate-research-scholarship-rtp",
+  "name": "UQ Graduate Research School Scholarships (UQGRSS, includes RTP)",
+  "provider": "The University of Queensland (incl. Australian Government RTP)",
+  "category": "research",
+  "country": "Australia",
+  "levels": [
+   "Research",
+   "PhD",
+   "Masters"
+  ],
+  "funding": "Full",
+  "funding_details": "Living stipend plus tuition and OSHC for international recipients (amounts on scholarship page, not read in full).",
+  "deadline": "2027-01-25",
+  "deadline_precision": "exact",
+  "opens": null,
+  "deadline_note": "Round 1 (2027) closes 25 Jan 2027; Round 2 31 May 2027; Round 3 4 Oct 2027. EOI then invited full application; outcomes up to 12 weeks. Listing describes PhD - confirm MPhil eligibility.",
+  "eligibility": "International applicants eligible; EOI with supervisor support; MPhil starts each research quarter (1 Jul / 1 Oct 2027). Degree must be completed before commencement.",
+  "documents": [
+   "Expression of interest",
+   "Transcripts",
+   "CV",
+   "Research proposal",
+   "Referees",
+   "English test"
+  ],
+  "english_test": "UQ research-degree English requirement (not read in this task)",
+  "official_url": "https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp",
+  "source_urls": [
+   "https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp",
+   "https://study.uq.edu.au/admissions/phd-mphil-professional-doctorate/application-dates",
+   "https://programs-courses.uq.edu.au/program.html?acad_prog=7500"
+  ],
+  "verified": false,
+  "fit": "low",
+  "fit_note": "Scholarship listing targets PhD; MPhil awards rare for internationals; dates from official-domain search snippets only.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Australia",
+   "Government RTP",
+   "Research"
+  ],
+  "language": {
+   "required": "unknown",
+   "when": "unknown",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "Not read.",
+   "source": "https://study.uq.edu.au/admissions/phd-mphil-professional-doctorate/application-dates"
+  },
+  "application_fee": {
+   "required": null,
+   "amount": null,
+   "waiver": null,
+   "source": null
+  }
+ },
+ {
+  "id": "mext-university-recommendation-special-programs",
+  "name": "MEXT Scholarship - University Recommendation (Special Programs) for October enrolment",
+  "provider": "Japanese Ministry of Education (MEXT) via Japanese universities",
+  "category": "masters",
+  "country": "Japan",
+  "levels": [
+   "Masters",
+   "PhD",
+   "Research"
+  ],
+  "funding": "Full",
+  "funding_details": "Standard MEXT benefits (monthly stipend, tuition, airfare) for nominated candidates.",
+  "deadline": null,
+  "deadline_precision": "unknown",
+  "opens": null,
+  "deadline_note": "Per-university/programme. For Oct 2027 most windows already closed (e.g. Hokkaido e3: 20-29 Oct 2026; Tsukuba Special Selection docs 15 Nov 2026). General Category of University Recommendation is being discontinued from AY2027 (Tsukuba, Kyushu). Next cycle (Oct 2028) expected ~Oct-Dec 2027.",
+  "eligibility": "Must pass the specific Special Program's entrance exam and be nominated by the university; nationality restrictions vary by programme.",
+  "documents": [
+   "Programme application",
+   "Transcripts",
+   "Recommendation letters",
+   "Research plan",
+   "English test per programme"
+  ],
+  "english_test": "Per programme",
+  "official_url": "https://www.tsukuba.ac.jp/en/students/finance/scholarships/mext",
+  "source_urls": [
+   "https://www.tsukuba.ac.jp/en/students/finance/scholarships/mext",
+   "https://www.isc.kyushu-u.ac.jp/intlweb/en/admission/research-students-university-recommendation"
+  ],
+  "verified": false,
+  "fit": "low",
+  "fit_note": "Fully funded but Oct 2027 windows largely closed and General Category discontinued; embassy track (already in DB) is the realistic MEXT route.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Japan",
+   "Government",
+   "MEXT"
+  ],
+  "language": {
+   "required": "unknown",
+   "when": "unknown",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "Varies by programme.",
+   "source": "https://www.tsukuba.ac.jp/en/students/finance/scholarships/mext"
+  },
+  "application_fee": {
+   "required": null,
+   "amount": null,
+   "waiver": null,
+   "source": null
+  }
+ },
+ {
+  "id": "postech-graduate-financial-aid-ruth-satter",
+  "name": "POSTECH International Graduate Admission with Financial Aid (MS) + Ruth L. Satter Scholarship for Asian women",
+  "provider": "Pohang University of Science and Technology (POSTECH)",
+  "category": "masters",
+  "country": "South Korea",
+  "levels": [
+   "Masters",
+   "PhD"
+  ],
+  "funding": "Full",
+  "funding_details": "Master's base monthly support KRW 1,850,000 (tuition compensation 884,000 + living 966,000), varies by advisor/department. Ruth Satter Scholarship: KRW 5,000,000/year (1 year for MS) extra for newly admitted Asian female international students.",
+  "deadline": "2027-04-02",
+  "deadline_precision": "exact",
+  "opens": "2027-02-23",
+  "deadline_note": "2027-28 Round 1: 23 Feb - 2 Apr 2027 18:00 KST (entry Fall 2027 or Spring 2028); conditional results 3 Jun 2027. Round 2 (5 Jul - 10 Sep 2027) is Spring 2028 only. Admissions guide out late Jan 2027. Ruth Satter needs a separate form.",
+  "eligibility": "Applicant and both parents non-Korean citizens (Pakistan eligible); bachelor's by enrolment. Ruth Satter: Asian female newly admitted international students - matches the applicant.",
+  "documents": [
+   "Online application",
+   "Degree/expected graduation certificate",
+   "Transcripts",
+   "English score or MOI certificate",
+   "Recommendation letters",
+   "Study plan",
+   "Authenticated originals by 1 Jul 2027 if admitted"
+  ],
+  "english_test": "TOEFL iBT 79 / IELTS 6.0 / TOEIC 750 / New TEPS 327; or official English-medium certificate",
+  "official_url": "https://adm-g.postech.ac.kr/eng/admission/guide/",
+  "source_urls": [
+   "https://adm-g.postech.ac.kr/eng/admission/guide/",
+   "https://adm-g.postech.ac.kr/eng/life/financial-aid/",
+   "https://adm-g.postech.ac.kr/eng/admission/english/"
+  ],
+  "verified": true,
+  "fit": "high",
+  "fit_note": "Top Korean CSE/AI school, funded MS for all admits, MOI accepted (no IELTS), plus extra Ruth Satter award she qualifies for as an Asian woman.",
+  "pakistan_eligible": true,
+  "tags": [
+   "South Korea",
+   "AI",
+   "CS",
+   "Women"
+  ],
+  "language": {
+   "required": "waivable",
+   "when": "at_application",
+   "tests": [
+    "TOEFL",
+    "IELTS",
+    "TOEIC",
+    "TEPS",
+    "MOI"
+   ],
+   "ielts": "6.0",
+   "toefl": "79 iBT",
+   "duolingo": null,
+   "moi_accepted": true,
+   "note": "Official MOI certificate with institution seal replaces test score if entire degree was in English; Duolingo not listed.",
+   "source": "https://adm-g.postech.ac.kr/eng/admission/english/"
+  },
+  "application_fee": {
+   "required": null,
+   "amount": null,
+   "waiver": null,
+   "source": "https://adm-g.postech.ac.kr/eng/admission/guide/"
+  }
+ }
+]

@@ -1,0 +1,419 @@
+[
+  {
+    "id": "nus-soc-summer-research-internship",
+    "name": "NUS School of Computing Summer Research Internship (SRI 2027)",
+    "provider": "National University of Singapore, School of Computing (Graduate Office)",
+    "category": "internship",
+    "country": "Singapore",
+    "levels": [
+      "Bachelor",
+      "Non-degree"
+    ],
+    "funding": "Partial",
+    "funding_details": "SRI scholarship of SGD 500 per week, SGD 5,000 for the 10-week programme; students arrange and pay for their own accommodation; no airfare mentioned.",
+    "deadline": "2027-01-15",
+    "deadline_precision": "exact",
+    "opens": null,
+    "deadline_note": "2027 call open (page updated 1 Dec 2026); interviews on a rolling basis after submission, so apply early; acceptance notified last week of Feb 2027; programme starts in May 2027.",
+    "eligibility": "Open to students from all countries, with priority to applicants from countries under-represented in NUS SoC graduate programmes. Page does not state a year-of-study or enrolment rule; programme is aimed at students exploring postgraduate research at NUS.",
+    "documents": [
+      "Online application (Qualtrics form)",
+      "Research preferences",
+      "Interview if shortlisted"
+    ],
+    "english_test": "Not stated on programme page",
+    "official_url": "https://www.comp.nus.edu.sg/programmes/pg/events/res-internship/",
+    "source_urls": [
+      "https://www.comp.nus.edu.sg/programmes/pg/events/res-internship/"
+    ],
+    "verified": true,
+    "fit": "high",
+    "fit_note": "Computing research at a top CS school, open to all countries and Pakistan likely counts as under-represented; stipend covers living costs only partly (Singapore housing self-arranged). Starts in May, so check with UET about overlap with final term.",
+    "pakistan_eligible": true,
+    "tags": [
+      "AI",
+      "Computer Science",
+      "Machine Learning",
+      "Singapore",
+      "Summer research"
+    ],
+    "language": {
+      "required": "unknown",
+      "when": "unknown",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Programme page does not mention any English test; contact nussri@nus.edu.sg.",
+      "source": "https://www.comp.nus.edu.sg/programmes/pg/events/res-internship/"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.comp.nus.edu.sg/programmes/pg/events/res-internship/"
+    }
+  },
+  {
+    "id": "kaist-kai-x-summer-research-internship",
+    "name": "KAIST Summer KAI-X Research Internship Program",
+    "provider": "KAIST Advanced Institute for Science-X (KAI-X)",
+    "category": "internship",
+    "country": "South Korea",
+    "levels": [
+      "Bachelor",
+      "Masters",
+      "Non-degree"
+    ],
+    "funding": "Full",
+    "funding_details": "Round-trip airfare up to KRW 1,000,000 (actual cost), on-campus dormitory (up to KRW 500,000) and living expenses KRW 600,000 for the 7-week programme (total support about KRW 2.1M).",
+    "deadline": "2027-02-15",
+    "deadline_precision": "estimated",
+    "opens": "2027-01-19",
+    "deadline_note": "2026 cycle ran 19 Jan - 15 Feb 2026 (24:00 KST), internship 1 Jul - 14 Aug 2026; 2027 call not yet posted, dates estimated from 2026 pattern.",
+    "eligibility": "Currently enrolled 3rd/4th-year undergraduates or Master's students at overseas universities majoring in natural sciences: Physics, Chemistry, Mathematics, Biology, Brain & Cognitive Science, Medical Science. Computer science is not a listed major.",
+    "documents": [
+      "Statement of Purpose (~1,200 characters)",
+      "Official transcript (issued within 3 months)",
+      "1 recommendation letter (issued within 3 months)",
+      "Google Form application"
+    ],
+    "english_test": "Not required (application in English)",
+    "official_url": "https://kai-x.kaist.ac.kr/experience-internship",
+    "source_urls": [
+      "https://kai-x.kaist.ac.kr/experience-internship",
+      "https://kai-x.kaist.ac.kr/experience-announcements/view/id/6",
+      "https://kai-x.kaist.ac.kr/experience-announcements/view/id/7"
+    ],
+    "verified": false,
+    "fit": "low",
+    "fit_note": "Well funded but restricted to natural-science majors (CS not listed) and requires current enrolment; a CS student would only fit via Mathematics or Brain & Cognitive Science labs.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Natural Sciences",
+      "Mathematics",
+      "Brain Science",
+      "Korea",
+      "Summer research"
+    ],
+    "language": {
+      "required": "no",
+      "when": "not_required",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "2026 FAQ only says the application form must be completed in English; no test score requested.",
+      "source": "https://kai-x.kaist.ac.kr/experience-announcements/view/id/6"
+    },
+    "application_fee": {
+      "required": false,
+      "amount": null,
+      "waiver": null,
+      "source": "https://kai-x.kaist.ac.kr/experience-announcements/view/id/6"
+    }
+  },
+  {
+    "id": "ustc-international-research-internship",
+    "name": "USTC Research Internship Program for International Students (Fellowship Level A)",
+    "provider": "University of Science and Technology of China (USTC), International College",
+    "category": "internship",
+    "country": "China",
+    "levels": [
+      "Bachelor",
+      "Masters",
+      "PhD",
+      "Non-degree"
+    ],
+    "funding": "Varies",
+    "funding_details": "Level A fellowship: tuition, comprehensive medical insurance, free dormitory and a monthly stipend (amount not stated officially); Level B: tuition waiver + insurance + dorm; Level C: tuition waiver only. Self-funded tuition RMB 2,160/month (UG/Master's).",
+    "deadline": "2027-03-31",
+    "deadline_precision": "exact",
+    "opens": "2027-01-01",
+    "deadline_note": "Level A windows: 1 Jan - 31 Mar (for fall semester start) and 1 Jul - 30 Sep (for spring semester). Level B/C/self-funded: apply at least 3 months before start. No summer-only window.",
+    "eligibility": "Non-Chinese citizens with a foreign passport, aged 18-40, currently enrolled full-time in undergraduate Year 3/4, Master's or doctoral programmes. Internship lasts 3 months to 1 year.",
+    "documents": [
+      "Online application with uploaded documents (list not published)",
+      "Acceptance by USTC supervisor",
+      "Visa form JW201/JW202 after admission"
+    ],
+    "english_test": "Not specified ('good command of English')",
+    "official_url": "http://ic.ustc.edu.cn/?abroad=175",
+    "source_urls": [
+      "http://ic.ustc.edu.cn/?abroad=175"
+    ],
+    "verified": true,
+    "fit": "low",
+    "fit_note": "Funded and open to Pakistanis, but requires current full-time enrolment for a 3-12 month stay; the fall-2027 window falls after her June 2027 graduation and clashes with a Fall 2027 Master's start.",
+    "pakistan_eligible": true,
+    "tags": [
+      "China",
+      "Research internship",
+      "STEM",
+      "AI"
+    ],
+    "language": {
+      "required": "unknown",
+      "when": "unknown",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Page asks only for a good command of English; no test or score named.",
+      "source": "http://ic.ustc.edu.cn/?abroad=175"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "http://ic.ustc.edu.cn/?abroad=175"
+    }
+  },
+  {
+    "id": "slai-international-summer-research-program",
+    "name": "SLAI International Summer Research Program",
+    "provider": "Shenzhen Loop Area Institute (SLAI)",
+    "category": "internship",
+    "country": "China",
+    "levels": [
+      "Bachelor",
+      "Masters",
+      "Non-degree"
+    ],
+    "funding": "Partial",
+    "funding_details": "Free accommodation (utilities excluded), on-campus meal vouchers and, for selected participants only, an international airfare grant up to CNY 8,000; no stipend mentioned.",
+    "deadline": "2027-05-15",
+    "deadline_precision": "estimated",
+    "opens": null,
+    "deadline_note": "2026 edition: deadline 15 May 2026, programme 13 Jul - 9 Aug 2026 (optional extension to 16 Aug); 2027 call not yet posted, date estimated.",
+    "eligibility": "International undergraduates (usually junior year) and Master's students with strong records and a clear intention to apply to the SLAI Joint Ph.D. Program; research/lab experience preferred. Programme is a PhD-recruitment pipeline.",
+    "documents": [
+      "CV",
+      "Transcript",
+      "Research statement",
+      "2 recommendation letters"
+    ],
+    "english_test": "English proficiency required; no test named",
+    "official_url": "http://www.slai.edu.cn/en/SummerResearchProgram",
+    "source_urls": [
+      "http://www.slai.edu.cn/en/SummerResearchProgram"
+    ],
+    "verified": false,
+    "fit": "low",
+    "fit_note": "AI research institute (AI theory, LLMs, embodied AI) but the programme expects intent to apply for SLAI's joint PhD, aims at juniors, and funding is housing/meals/travel only.",
+    "pakistan_eligible": true,
+    "tags": [
+      "AI",
+      "LLMs",
+      "Embodied AI",
+      "China",
+      "Summer research"
+    ],
+    "language": {
+      "required": "unknown",
+      "when": "unknown",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "English is the working language; page states proficiency is required but names no test.",
+      "source": "http://www.slai.edu.cn/en/SummerResearchProgram"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "http://www.slai.edu.cn/en/SummerResearchProgram"
+    }
+  },
+  {
+    "id": "taiwan-nstc-iipp",
+    "name": "International Internship Pilot Program (IIPP 2027) - National Science and Technology Council, Taiwan",
+    "provider": "National Science and Technology Council (NSTC), Taiwan; administered by STPI/NIAR with host universities and research institutes",
+    "category": "internship",
+    "country": "Taiwan",
+    "levels": [
+      "Bachelor",
+      "Masters",
+      "PhD",
+      "Non-degree"
+    ],
+    "funding": "Partial",
+    "funding_details": "Living allowance NT$1,000 per day (about NT$30,000/month) for a 60-90 day internship; interns arrange their own insurance; airfare not covered per host-university notices; housing via host department.",
+    "deadline": "2027-02-15",
+    "deadline_precision": "exact",
+    "opens": "2026-12-31",
+    "deadline_note": "2027 call opens late Dec 2026; student application deadline 15 Feb 2027 and PI consent-letter upload by 19 Feb 2027 (per NCHU 2027 notice); internships start from 1 Jun 2027, run June-Oct start, finish by 31 Dec 2027. 600 places nationwide.",
+    "eligibility": "Foreign nationals (not PRC/HK/Macau citizens, not studying there) enrolled at a university abroad in at least the 3rd undergraduate year or in graduate study, in Taiwan priority research fields (incl. AI/semiconductors/ICT) or humanities/social sciences. Must provide a certificate of current enrolment; cannot hold another Taiwan government scholarship concurrently. Students apply to PI-posted positions in the IIPP system.",
+    "documents": [
+      "Online application form",
+      "Head-shot photo (360x480 px)",
+      "Certificate of enrolment",
+      "1 recommendation letter",
+      "CV (max 2 A4 pages)",
+      "1-minute self-introduction video link",
+      "English proficiency certificate (CEFR B1+)",
+      "PI letter of consent (uploaded after matching)"
+    ],
+    "english_test": "English proficiency certificate at CEFR B1 or above (test not specified)",
+    "official_url": "https://iipp.stpi.niar.org.tw/",
+    "source_urls": [
+      "https://iipp.stpi.niar.org.tw/",
+      "https://iipp.stpi.niar.org.tw/applicant",
+      "https://www.oia.nchu.edu.tw/index.php/3-apply-to-nchu-en/3-4-short-term-programs-en/3-4-4-iipp-en",
+      "https://oia.nsysu.edu.tw/p/406-1308-370496,r4453.php?Lang=en"
+    ],
+    "verified": true,
+    "fit": "high",
+    "fit_note": "Government-funded lab internships across Taiwanese universities including AI/ICT labs, open to Pakistanis; catch: enrolment certificate required, so pick a June 2027 start while still enrolled and confirm whether graduating before the end is acceptable. Distinct from TEEP (already in database).",
+    "pakistan_eligible": true,
+    "tags": [
+      "AI",
+      "Semiconductors",
+      "ICT",
+      "Taiwan",
+      "Summer research",
+      "Government-funded"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "at_application",
+      "tests": [
+        "IELTS",
+        "TOEFL"
+      ],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Applicant page requires an English proficiency certificate showing at least CEFR B1; specific tests and whether an MOI letter suffices are not stated (tests list is indicative).",
+      "source": "https://iipp.stpi.niar.org.tw/applicant"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://iipp.stpi.niar.org.tw/applicant"
+    }
+  },
+  {
+    "id": "polyu-international-research-summer-school",
+    "name": "PolyU International Research Summer School (IRSS)",
+    "provider": "The Hong Kong Polytechnic University, Graduate School",
+    "category": "internship",
+    "country": "Hong Kong",
+    "levels": [
+      "Bachelor",
+      "Masters",
+      "Non-degree"
+    ],
+    "funding": "Partial",
+    "funding_details": "Free student-hall accommodation, cash allowance up to HK$10,000 and visa subsidy paid on successful completion; no airfare support found. Outstanding participants may get a 1-month research mentorship and PhD (HKPFS) nomination.",
+    "deadline": "2027-02-25",
+    "deadline_precision": "estimated",
+    "opens": null,
+    "deadline_note": "2026 edition: deadline 25 Feb 2026 noon HKT, programme 29 Jun - 9 Jul 2026 (2 weeks); 2027 call not yet posted and official call page currently returns 404, so date estimated from 2026 pattern.",
+    "eligibility": "Outstanding senior (penultimate/final-year) undergraduates and master's students of any discipline with a strong interest in a PhD at PolyU. 2026 call was circulated to partner networks (ACNET-EngTech and CPEC consortium member institutions in Pakistan); confirm whether UET Lahore's membership or open application applies.",
+    "documents": [
+      "Online application form",
+      "CV",
+      "Transcript",
+      "English proficiency evidence (details not published)"
+    ],
+    "english_test": "English proficiency assessed; no minimum published",
+    "official_url": "https://www.polyu.edu.hk/gs/irss",
+    "source_urls": [
+      "https://www.polyu.edu.hk/gs/irss",
+      "https://lahore.numl.edu.pk/hyderabad/campus/announcements/1373"
+    ],
+    "verified": false,
+    "fit": "medium",
+    "fit_note": "AI is one of four themes and final-year undergrads qualify, but it is a 2-week PhD-recruitment summer school rather than a full internship, and eligibility may be tied to partner/CPEC member institutions.",
+    "pakistan_eligible": true,
+    "tags": [
+      "AI",
+      "PhD pathway",
+      "Hong Kong",
+      "Summer school"
+    ],
+    "language": {
+      "required": "unknown",
+      "when": "unknown",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Selection considers English proficiency; no test or score published in material read.",
+      "source": "https://www.polyu.edu.hk/gs/irss"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://www.polyu.edu.hk/gs/irss"
+    }
+  },
+  {
+    "id": "kfupm-inbound-summer-research-program",
+    "name": "KFUPM Inbound Summer Research Program 2027",
+    "provider": "King Fahd University of Petroleum & Minerals (KFUPM), Deanship of Research",
+    "category": "internship",
+    "country": "Saudi Arabia",
+    "levels": [
+      "Bachelor",
+      "Non-degree"
+    ],
+    "funding": "Partial",
+    "funding_details": "Complimentary on-campus housing for the programme and subsidised meals at the KFUPM cafeteria; no stipend or airfare mentioned.",
+    "deadline": "2027-04-25",
+    "deadline_precision": "exact",
+    "opens": "2027-03-15",
+    "deadline_note": "Online application opens Mon 15 Mar 2027 and closes Sun 25 Apr 2027, 11:59 AM (UTC+3); programme 4 Jul - 12 Aug 2027 (6 weeks) on KFUPM campus.",
+    "eligibility": "Non-KFUPM undergraduates (and Grade 11-12 school students) with cumulative GPA 3.5/4.0 or higher, strong research interest and approval from a listed KFUPM mentor. Page does not state whether students at foreign universities or non-Saudi nationals are accepted.",
+    "documents": [
+      "Recent transcript",
+      "CV",
+      "Application form",
+      "Research proposal in English",
+      "2 recommendation letters in English (faculty)",
+      "Mentor approval"
+    ],
+    "english_test": "Not required (proposal and letters must be in English)",
+    "official_url": "https://ri.kfupm.edu.sa/dr/opportunities/students/undergraduate-students/inbound-summer-research-program",
+    "source_urls": [
+      "https://ri.kfupm.edu.sa/dr/opportunities/students/undergraduate-students/inbound-summer-research-program"
+    ],
+    "verified": true,
+    "fit": "low",
+    "fit_note": "Dates and GPA fit, but only housing and meals are covered (travel and visa at own cost), it runs after her June 2027 graduation, and it is unclear whether foreign-university students can apply; email KFUPM before investing time.",
+    "pakistan_eligible": null,
+    "tags": [
+      "Saudi Arabia",
+      "Summer research",
+      "Engineering",
+      "Computing"
+    ],
+    "language": {
+      "required": "no",
+      "when": "not_required",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "No test score requested; research proposal and recommendation letters must be written in English.",
+      "source": "https://ri.kfupm.edu.sa/dr/opportunities/students/undergraduate-students/inbound-summer-research-program"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": null,
+      "source": "https://ri.kfupm.edu.sa/dr/opportunities/students/undergraduate-students/inbound-summer-research-program"
+    }
+  }
+]

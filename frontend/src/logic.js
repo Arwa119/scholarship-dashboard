@@ -95,3 +95,16 @@ export function langHint(s) {
   if (!bits.length && tests.length) bits.push(`${tests.slice(0, 2).join(' / ')} required`)
   return bits.join(', ') || 'Language rules: check the official page'
 }
+
+// Application-fee filter. Mirrors backend/core.py (FEE_FILTERS, fee_match).
+export const FEE_FILTERS = { free: 'No application fee', paid: 'Fee required', unknown: 'Fee not stated' }
+
+export function feeMatch(s, key) {
+  const f = s.application_fee || {}
+  switch (key) {
+    case 'free': return f.required === false
+    case 'paid': return f.required === true
+    case 'unknown': return f.required == null
+    default: return true
+  }
+}
