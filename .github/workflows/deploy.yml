@@ -19,7 +19,7 @@ jobs:
       - run: python -m backend.test_core
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
-      - run: cp data/scholarships.json frontend/public/scholarships.json
+      - run: mkdir -p frontend/public && cp data/scholarships.json frontend/public/scholarships.json
       - working-directory: frontend
         run: npm ci && npm test && npm run build
       - uses: actions/configure-pages@v5
