@@ -1,0 +1,133 @@
+[
+{
+  "id": "ajman-msc-advanced-ai-sgra",
+  "name": "Ajman University Sponsored Graduate Research Assistantship (SGRA) - MSc Advanced Artificial Intelligence (thesis option)",
+  "provider": "Ajman University, Deanship of Research and Graduate Studies",
+  "category": "masters",
+  "country": "United Arab Emirates",
+  "levels": ["Masters"],
+  "funding": "Full",
+  "funding_details": "SGRA (thesis master's): 100% tuition per study plan plus AED 4,000/month stipend for Fall and Spring semesters, in return for up to 20 h/week research duties; min CGPA 3.5 to hold. Max 3 GA positions per eligible programme per year; tuition otherwise AED 2,500/credit (30 credits).",
+  "deadline": "2027-08-27",
+  "deadline_precision": "estimated",
+  "opens": null,
+  "deadline_note": "No separate GA deadline: GA positions are offered at the start of the Fall semester, generally only to newly registered students. Fall 2026 last day of admission was 28 Aug 2026; Fall 2027 expected ~late Aug 2027 - apply months earlier to allow visa and GA selection. Contact the College of Engineering and IT about GA positions when applying.",
+  "eligibility": "Bachelor's in the same discipline (CS/IT) with CGPA >= 3.0/4.0 (GA requires 3.5), degree equivalency by UAE MOHESR for foreign degrees. No nationality restriction stated; international students admitted (university not responsible if visa is refused). GA must be full-time with no other job.",
+  "documents": ["Online application", "Official transcripts and graduation certificate", "Degree equivalency certificate (foreign degree)", "English proficiency certificate", "Passport copy", "CV", "2 recommendation letters", "Photo", "Certificate of good conduct", "Medical report (completed in the UAE)"],
+  "english_test": "IELTS Academic 6.0 / TOEFL iBT 79 / TOEFL ITP 550 / EmSAT English 1400 (conditional admission from IELTS 5.5)",
+  "official_url": "https://www.ajman.ac.ae/en/admissions/graduate/admissions-requirements",
+  "source_urls": [
+    "https://www.ajman.ac.ae/upload/docs/(Ver-2_2)_ARP-13(P)-2025_GA_Policy_-_Updated.pdf",
+    "https://www.ajman.ac.ae/upload/docs/Graduate_Student_Catalog_2026-2027.pdf",
+    "https://www.ajman.ac.ae/en/admissions/graduate/admissions-requirements"
+  ],
+  "verified": false,
+  "fit": "medium",
+  "fit_note": "AI master's with genuinely full GA package (tuition + AED 4k/month) open to internationals, but only ~3 GA seats per programme, competitive and decided after admission; lower research profile than MBZUAI/KAUST.",
+  "pakistan_eligible": true,
+  "tags": ["AI", "Machine Learning", "Graduate Assistantship", "UAE"],
+  "language": {
+    "required": "yes",
+    "when": "at_application",
+    "tests": ["IELTS", "TOEFL", "EmSAT"],
+    "ielts": "6.0 Academic (5.5 for conditional admission)",
+    "toefl": "79 iBT (ITP 550)",
+    "duolingo": null,
+    "moi_accepted": false,
+    "note": "Exemption only for K-12 and bachelor's completed in English in UK/USA/Australia/NZ, so Pakistan MOI does not qualify; IELTS 5.5 allows conditional admission with 6.0 required by end of conditional period. No Arabic needed for English-taught MSc.",
+    "source": "https://www.ajman.ac.ae/en/admissions/graduate/admissions-requirements"
+  },
+  "application_fee": {
+    "required": true,
+    "amount": "AED 2,000 (application and admission fee; AED 1,700 refunded if rejected)",
+    "waiver": null,
+    "source": "https://www.ajman.ac.ae/upload/docs/Graduate_Student_Catalog_2026-2027.pdf"
+  }
+},
+{
+  "id": "sharjah-msc-cs-ra-ta-scholarship",
+  "name": "University of Sharjah Research/Teaching Assistant (RA/TA) Scholarship - MSc Computer Science",
+  "provider": "University of Sharjah, College of Graduate Studies / College of Computing and Informatics",
+  "category": "masters",
+  "country": "United Arab Emirates",
+  "levels": ["Masters"],
+  "funding": "Full",
+  "funding_details": "RA/TA positions for international master's students are paid scholarships covering tuition and living expenses (UoS SDG report), in return for 20 h/week university work; stipend amount not published. Fallback: 30% tuition discount on master's by academic standing.",
+  "deadline": "2027-07-01",
+  "deadline_precision": "estimated",
+  "opens": null,
+  "deadline_note": "Fall 2026 master's admission deadline was 1 Jul 2026 (later extended); Spring 2027 window ran 5 Oct-12 Nov 2026. Fall 2027 dates not yet published - expect ~Mar-Jul 2027; apply early as RA/TA awards depend on departmental selection and availability.",
+  "eligibility": "Bachelor's in CS or related; non-UAE nationals need CGPA >= 3.60/4.00 for RA/TA. Must work only at the university (20 h/week); remedial courses not covered. International students eligible; foreign degree needs MoHESR recognition.",
+  "documents": ["Online application", "Passport copy", "Certified bachelor's degree and transcript", "Photo", "English proficiency proof (IELTS/TOEFL/PTE or proof of English-medium bachelor's)", "2 recommendation letters from professors"],
+  "english_test": "IELTS Academic 6.0 / TOEFL iBT 79 / TOEFL PBT 550 / PTE Academic; waived for English-medium bachelor's",
+  "official_url": "https://www.sharjah.ac.ae/en/Admissions/Masters-Degree",
+  "source_urls": [
+    "https://www.sharjah.ac.ae/en/Admissions/Masters-Degree",
+    "https://www.sharjah.ac.ae/-/media/project/uos/sites/uos/departments/oir/sdg/sdg-1/uos_sdg-135.pdf",
+    "https://www.sharjah.ac.ae/Academics/Graduate-Studies"
+  ],
+  "verified": false,
+  "fit": "medium",
+  "fit_note": "English-taught CS master's with RA/TA funding open to internationals and her 3.93 clears the 3.60 bar, but award is not guaranteed at admission and stipend amount is unpublished.",
+  "pakistan_eligible": true,
+  "tags": ["Computer Science", "AI", "Research Assistantship", "UAE"],
+  "language": {
+    "required": "waivable",
+    "when": "at_application",
+    "tests": ["IELTS", "TOEFL", "PTE", "MOI"],
+    "ielts": "6.0 Academic",
+    "toefl": "79 iBT (PBT 550)",
+    "duolingo": null,
+    "moi_accepted": true,
+    "note": "Exempt if graduate of a university where English was the primary language of instruction (official proof of English-taught bachelor's accepted); home-edition tests not accepted; no Arabic needed for English-taught MSc CS.",
+    "source": "https://www.sharjah.ac.ae/en/Admissions/Masters-Degree"
+  },
+  "application_fee": {
+    "required": true,
+    "amount": "AED 500 (non-refundable); AED 10,000 seat reservation after nomination (credited to tuition)",
+    "waiver": null,
+    "source": "https://www.sharjah.ac.ae/en/Admissions/Masters-Degree"
+  }
+},
+{
+  "id": "mbzuai-aspire-phd-fellowship",
+  "name": "MBZUAI Aspire Ph.D. Fellowship Program (short-term pre-doctoral research fellowship)",
+  "provider": "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)",
+  "category": "research",
+  "country": "United Arab Emirates",
+  "levels": ["Research", "Non-degree"],
+  "funding": "Full",
+  "funding_details": "Up to 3 months in person at MBZUAI Masdar City campus: return-trip flights, health insurance, visa sponsorship and a monthly stipend covering accommodation (amount not published).",
+  "deadline": null,
+  "deadline_precision": "rolling",
+  "opens": null,
+  "deadline_note": "Applications accepted year-round, reviewed on a rolling basis, flexible start date. A summer/autumn 2027 stint after graduation would need applying ~3-4 months ahead (by ~Mar 2027). Official page blocks automated fetching (Cloudflare); details taken from mbzuai.ac.ae search snippets.",
+  "eligibility": "Final-year master's student or prospective Ph.D. applicant holding or completing a STEM degree with GPA >= 3.5/4.0; research experience expected, preferably co-authored publications in top venues. Must name two MBZUAI faculty aligned with research interests. No nationality restriction stated.",
+  "documents": ["Online application form", "Research interests statement (max 2 pages)", "Names of two aligned MBZUAI faculty", "Contact details of one referee", "Official transcript", "Graduation certificate", "English proficiency proof"],
+  "english_test": "TOEFL iBT 90 / IELTS Academic 6.5 / registrar letter confirming English medium of instruction",
+  "official_url": "https://mbzuai.ac.ae/graduate-research-fellowship/",
+  "source_urls": ["https://mbzuai.ac.ae/graduate-research-fellowship/", "https://mbzuai.ac.ae/academics/pathway-programs/aspire-phd-fellowship"],
+  "verified": false,
+  "fit": "medium",
+  "fit_note": "Fully funded AI research stay at a top AI university, but aimed at final-year master's/prospective PhD applicants with publications - she would apply as a prospective PhD applicant after graduating; confirm bachelor's-only eligibility with student.recruitment@mbzuai.ac.ae.",
+  "pakistan_eligible": true,
+  "tags": ["AI", "Machine Learning", "Research Fellowship", "Pre-doctoral"],
+  "language": {
+    "required": "waivable",
+    "when": "at_application",
+    "tests": ["TOEFL", "IELTS", "MOI"],
+    "ielts": "6.5 Academic",
+    "toefl": "90 iBT",
+    "duolingo": null,
+    "moi_accepted": true,
+    "note": "Official letter from the university registrar confirming English as medium of instruction is accepted as proof (from official page snippet; page not fetchable).",
+    "source": "https://mbzuai.ac.ae/graduate-research-fellowship/"
+  },
+  "application_fee": {
+    "required": null,
+    "amount": null,
+    "waiver": "No fee mentioned in available official snippets",
+    "source": "https://mbzuai.ac.ae/graduate-research-fellowship/"
+  }
+}
+]

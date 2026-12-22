@@ -33,3 +33,11 @@ Open gaps: Science Tokyo, Kyoto, NAIST, UNIST, SNU internships; Saudi, Greece, C
 | 22 | University gap: Asia, Middle East, USA, Oceania | uni_world2.json | done (16; conflicts with gov_mea on Qatar Univ; Turkish/Khalifa duplicates) |
 | 23 | Master review + tester | overrides.json | done: 12 duplicates dropped; tester 3 P1 + 3 P2 fixed (IIPP enrolment, Sabanci estimate, POSTECH fee, tick clipping, email docs list, fit rule) |
 | 24 | Daily cloud research routine (RESEARCH_ROUTINE.md) | scheduled task | blocked: GitHub not connected to Claude; repo not pushed |
+
+## Round 4 (2026-12-23): UAE/Saudi, Turkey, Europe internships pass 2, conferences & fellowships
+| # | Job | Output | Status |
+|---|-----|--------|--------|
+| 25 | UAE + Saudi deep sweep | gulf2.json | done (3 new; most funded UAE/Saudi routes already listed or nationals-only) |
+| 26 | Turkey deep sweep (TUBITAK 2215, METU, ITU...) | turkey2.json | done (7; ITU-DeepMind + Ozyegin best; TUBITAK 2215 discontinued) |
+| 27 | Europe internships pass 2 | intern_europe2.json | done (3: IMDEA Software, EPFL E3, BSC; most others partner/home-only) |
+| 28 | Conference travel grants + fellowships | conf_fellow.json | done (13; GSoC, Outreachy, SIGCHI Marsden, EACL, WiML...) |

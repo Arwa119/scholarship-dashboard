@@ -1,0 +1,439 @@
+[
+  {
+    "id": "ozyegin-ms-thesis-cs-ai-scholarship",
+    "name": "Özyeğin University MSc (thesis) Computer Science / Artificial Intelligence / Data Science - Graduate Scholarship Package",
+    "provider": "Özyeğin University, Graduate School of Engineering and Science",
+    "category": "masters",
+    "country": "Türkiye",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Full",
+    "funding_details": "2026-27 thesis-master's packages: 100% tuition waiver + monthly stipend 45,000 / 36,000 / 27,000 TL (packages A/B/C, paid 12 months) + free dorm or 12,000 TL transport subsidy, private health insurance, laptop/desktop, conference support. Full-time thesis students are 'usually' offered the 100% waiver; stipend level depends on university/project resources.",
+    "deadline": "2027-06-30",
+    "deadline_precision": "estimated",
+    "opens": null,
+    "deadline_note": "Graduate School runs separate Fall and Spring calls; Spring 2026-27 call ran 14 Oct - 22 Nov 2026. Fall 2027 call dates not yet published; estimated around May-July 2027 from past Fall-intake pattern (unverified). Check fbe.ozyegin.edu.tr application page from ~April 2027.",
+    "eligibility": "Bachelor's degree (final-year students apply for the term after graduation). International applicants to CS, AI and Data Science thesis MSc are exempt from the ALES/GRE entrance exam (optional, counts as an advantage). Must pass an oral interview. Open to all nationalities incl. Pakistan.",
+    "documents": [
+      "Online application (apply.ozyegin.edu.tr)",
+      "Transcript",
+      "Diploma / graduation certificate (recognition for foreign degrees)",
+      "Statement of purpose in English",
+      "2 reference letters",
+      "CV",
+      "Passport copy",
+      "English proficiency proof or English-medium graduation proof",
+      "GRE/ALES optional"
+    ],
+    "english_test": "Accepted exam (scores shown only as images on official page; TOEFL iBT/PTE/YDS/YÖKDİL/OzU TRACE) or exempt via English-medium degree completed within 2 years of enrolment",
+    "official_url": "https://cs.ozyegin.edu.tr/en/node/1393",
+    "source_urls": [
+      "https://cs.ozyegin.edu.tr/en/node/1393",
+      "https://fbe.ozyegin.edu.tr/en/node/5428",
+      "https://fbe.ozyegin.edu.tr/en/computer-science/overview",
+      "https://admissions.ozyegin.edu.tr/en/graduates-programs/"
+    ],
+    "verified": false,
+    "fit": "high",
+    "fit_note": "CS/AI thesis MSc in Istanbul with tuition waiver, stipend, housing and laptop; no GRE needed for internationals and English-medium BSc exempts from the test; Fall 2027 dates still to be published.",
+    "pakistan_eligible": true,
+    "tags": [
+      "AI",
+      "Computer Science",
+      "Data Science",
+      "Machine Learning",
+      "Stipend",
+      "Türkiye"
+    ],
+    "language": {
+      "required": "waivable",
+      "when": "at_application",
+      "tests": [
+        "TOEFL",
+        "PTE",
+        "MOI"
+      ],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": true,
+      "note": "Graduates of English-medium programmes are exempt for MSc if they graduated within 2 years of enrolment; TOEFL Home Edition not accepted; OzU TRACE exam may be required; Turkish not required. Exact minimum scores are in an image table (Data Science non-thesis page lists TOEFL 78 / PTE 75); undergraduate admissions page says IELTS and Duolingo are not accepted.",
+      "source": "https://cs.ozyegin.edu.tr/en/node/1393"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": "Not stated on Graduate School pages read.",
+      "source": "https://cs.ozyegin.edu.tr/en/node/1393"
+    }
+  },
+  {
+    "id": "tobb-etu-ms-computer-engineering-full-scholarship",
+    "name": "TOBB ETÜ MSc Computer Engineering - Full Scholarship (tuition waiver + monthly stipend)",
+    "provider": "TOBB University of Economics and Technology, Graduate School of Engineering and Science",
+    "category": "masters",
+    "country": "Türkiye",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Full",
+    "funding_details": "Full Scholarship = tuition waiver plus monthly living stipend (2025-26: 33,000 TL/month for master's; TRY 8,550 deducted if living in university guesthouse); Special Achievement Scholarship pays 150% of that. Lower tiers: Research (100% tuition), 50% tuition. Full-scholarship holders contribute to research/teaching.",
+    "deadline": "2027-08-14",
+    "deadline_precision": "estimated",
+    "opens": "2027-08-01",
+    "deadline_note": "International graduate applications for 2026-27 ran online 1-14 Aug 2026 (via international office). 2027-28 window not yet announced; estimated same early-August slot.",
+    "eligibility": "International applicants (any nationality). Must meet ALES or equivalent GRE: internationals without ALES need GRE Quantitative 160 + Analytical Writing 3.0 for scholarship master's (156 for tuition-paying). Computer Engineering full grant also needs language score 75 and GPA 2.5/4; Special Achievement needs ALES 85, language 75, GPA 3.0. Applicants unable to submit exam scores may apply with justification and fulfil later.",
+    "documents": [
+      "Photo",
+      "Passport copy",
+      "Bachelor's diploma",
+      "Transcript",
+      "CV",
+      "Statement of purpose",
+      "2 recommendation letters",
+      "English proficiency certificate",
+      "Research proposal (thesis MSc)",
+      "GRE/ALES score",
+      "Diploma equivalency (after admission)"
+    ],
+    "english_test": "TOEFL iBT, YDS/e-YDS, YÖKDİL or TOBB ETÜ English exam; language score 75 (YDS scale) for full grant; IELTS not listed",
+    "official_url": "https://www.etu.edu.tr/en/enstitu/fen-bilimleri-enstitusu/basvuru-bilgileri",
+    "source_urls": [
+      "https://www.etu.edu.tr/en/enstitu/fen-bilimleri-enstitusu/basvuru-bilgileri",
+      "https://www.etu.edu.tr/en/uluslararasi/sayfa/application-dates-2",
+      "https://www.etu.edu.tr/en/uluslararasi/sayfa/who-can-apply-2",
+      "https://www.etu.edu.tr/en/uluslararasi/sayfa/required-documents-for-application",
+      "https://www.etu.edu.tr/en/uluslararasi/sayfa/tuition-fees-and-scholarship-opportunities-2"
+    ],
+    "verified": false,
+    "fit": "medium",
+    "fit_note": "CS master's with stipend in Ankara open to internationals, but needs a high GRE (Q160) and TOEFL iBT (no IELTS/MOI), and the August window is very late; full grants are competitive.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Engineering",
+      "Stipend",
+      "GRE required",
+      "Türkiye"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "at_application",
+      "tests": [
+        "TOEFL"
+      ],
+      "ielts": null,
+      "toefl": "TOEFL iBT equivalent of 75 on the YDS scale (per YÖK equivalence table; raw iBT figure not given)",
+      "duolingo": null,
+      "moi_accepted": false,
+      "note": "Institute accepts only YDS, e-YDS, TOEFL iBT, YÖKDİL and the TOBB ETÜ English exam (other TOEFL formats not accepted); Turkish not required.",
+      "source": "https://www.etu.edu.tr/en/enstitu/fen-bilimleri-enstitusu/basvuru-bilgileri"
+    },
+    "application_fee": {
+      "required": true,
+      "amount": "TRY 300",
+      "waiver": null,
+      "source": "https://www.etu.edu.tr/en/enstitu/fen-bilimleri-enstitusu/basvuru-bilgileri"
+    }
+  },
+  {
+    "id": "sabanci-pure-summer-research-ytb",
+    "name": "Sabancı University PURE Summer Research Program (with Türkiye Scholarships/YTB summer scholarship)",
+    "provider": "Sabancı University (PURE) with Türkiye Scholarships (YTB)",
+    "category": "internship",
+    "country": "Türkiye",
+    "levels": [
+      "Non-degree",
+      "Research"
+    ],
+    "funding": "Varies",
+    "funding_details": "All accepted external students get free shared campus dorm for 7 weeks; meals, travel, visa, insurance at own cost. 30 international students get a YTB scholarship (2026: 13,000 TL monthly stipend, round-trip flight, accommodation, tuition).",
+    "deadline": "2027-04-28",
+    "deadline_precision": "estimated",
+    "opens": "2027-04-14",
+    "deadline_note": "Summer 2026 external/YTB applications ran 14-28 Apr 2026 (program 6 Jul - 20 Aug 2026). 19 Nov 2026 notice: system currently open only to SU students for PURE Summer 2027; external window expected ~April 2027.",
+    "eligibility": "Undergraduate students of any year and department, domestic or international, who are students during the application period (student certificate required); graduate students not eligible. Must stay on campus all 7 weeks and not hold another internship.",
+    "documents": [
+      "Online application selecting up to 6 projects",
+      "Transcript",
+      "Statement of purpose",
+      "Up to 2 reference letters (optional)",
+      "Passport"
+    ],
+    "english_test": "Not required (adequate English for the project)",
+    "official_url": "https://pure.sabanciuniv.edu/",
+    "source_urls": [
+      "https://pure.sabanciuniv.edu/requirements.php",
+      "https://pure.sabanciuniv.edu/announcements.php",
+      "https://pure.sabanciuniv.edu/calendar.php",
+      "https://turkiyeburslari.gov.tr/announcements/applications-are-now-open-for-the-turkiye-scholarships-sabanci-university-pure-summer-research-program-2026-124"
+    ],
+    "verified": false,
+    "fit": "medium",
+    "fit_note": "CS/AI faculty projects and she is still a student in April 2027, but only 30 YTB-funded places (2.6% acceptance overall); without YTB only housing is free.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Summer research",
+      "AI",
+      "Computer Science",
+      "Türkiye"
+    ],
+    "language": {
+      "required": "no",
+      "when": "not_required",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "No English test required; level expected varies by project.",
+      "source": "https://pure.sabanciuniv.edu/requirements.php"
+    },
+    "application_fee": {
+      "required": false,
+      "amount": null,
+      "waiver": "No application fee; registration and accommodation free for admitted students.",
+      "source": "https://pure.sabanciuniv.edu/requirements.php"
+    }
+  },
+  {
+    "id": "ozyegin-undergraduate-research-summer-program",
+    "name": "Özyeğin University Undergraduate Research Summer Program",
+    "provider": "Özyeğin University",
+    "category": "internship",
+    "country": "Türkiye",
+    "levels": [
+      "Non-degree",
+      "Research"
+    ],
+    "funding": "Partial",
+    "funding_details": "Voluntary research internship: accommodation during summer term, lunch, lab access and training provided; no stipend or travel mentioned.",
+    "deadline": "2027-05-15",
+    "deadline_precision": "estimated",
+    "opens": null,
+    "deadline_note": "2026 (first edition) applications closed 15 May 2026, results 20 May; program June-Aug 2026. 2027 edition not yet announced; estimated same date.",
+    "eligibility": "Undergraduate students from Turkish universities or enrolled in undergraduate programs outside Turkey; selection by faculty project supervisors.",
+    "documents": [
+      "Application form per project (from program page)"
+    ],
+    "english_test": "Not stated",
+    "official_url": "https://www.ozyegin.edu.tr/en/research/summer-research-program/undergraduate-research-summer-internship-program/undergraduate",
+    "source_urls": [
+      "https://www.ozyegin.edu.tr/en/research/summer-research-program/undergraduate-research-summer-internship-program/undergraduate",
+      "https://www.ozyegin.edu.tr/sites/default/files/upload/Arastirma/lisans-yaz-arastirma-2026-en.pdf"
+    ],
+    "verified": false,
+    "fit": "low",
+    "fit_note": "Open to students abroad with CS projects, but unpaid (housing and lunch only, no travel) and a 2027 edition is not confirmed.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Summer research",
+      "Computer Science",
+      "Türkiye"
+    ],
+    "language": {
+      "required": "unknown",
+      "when": "unknown",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "No language rule stated in the program announcement.",
+      "source": "https://www.ozyegin.edu.tr/sites/default/files/upload/Arastirma/lisans-yaz-arastirma-2026-en.pdf"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": "Not stated.",
+      "source": "https://www.ozyegin.edu.tr/sites/default/files/upload/Arastirma/lisans-yaz-arastirma-2026-en.pdf"
+    }
+  },
+  {
+    "id": "itu-google-deepmind-ai-masters-scholarship",
+    "name": "Google DeepMind AI Master's Scholarships at Istanbul Technical University (ITU)",
+    "provider": "Istanbul Technical University AI Center / Google DeepMind (administered via IIE)",
+    "category": "masters",
+    "country": "Türkiye",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Full",
+    "funding_details": "4 semesters: USD 1,000 monthly stipend, one-time USD 2,400 academic travel grant, USD 2,000 equipment grant and USD 2,000 relocation allowance; IIE describes the awards as fully funding the postgraduate degree (tuition not itemised on ITU page).",
+    "deadline": "2027-06-25",
+    "deadline_precision": "estimated",
+    "opens": "2027-04-24",
+    "deadline_note": "Two steps: (1) ITU international graduate admission - Fall 2026 window ran 24 Apr - 26 Jun 2026; (2) scholarship application to info-ai@itu.edu.tr - Fall 2026 deadline 24 Jul 2026 17:00 Istanbul. Fall 2027 call not yet announced; dates estimated from 2026 pattern, and the programme is not guaranteed to run every year.",
+    "eligibility": "Must be admitted to an eligible ITU MSc (Computer Engineering/Computer Science; or EE, Control and Automation, Game and Interaction Technologies on an AI track); international applicants welcome; priority to female candidates and those not currently employed. Scholars take at least 4 AI electives and write an AI thesis. ITU admission needs ALES 55 or GRE Quantitative equivalent.",
+    "documents": [
+      "CV",
+      "Transcript",
+      "Statement of purpose (AI research experience and goals)",
+      "Up to 3 reference letters",
+      "ITU admission: ALES or GRE report",
+      "English test report"
+    ],
+    "english_test": "ITU graduate admission: TOEFL iBT 78 (4 on new scale) / PTE Academic 67 / YDS 65 / ITU Proficiency 65; IELTS not listed",
+    "official_url": "https://ai.itu.edu.tr/deepmindscholarship/",
+    "source_urls": [
+      "https://ai.itu.edu.tr/deepmindscholarship/",
+      "https://lee.itu.edu.tr/en/prospective-students/graduate-admissions",
+      "https://sis.itu.edu.tr/EN/regulations/valid-english-tests-and-minimum-scores.php",
+      "https://iie.org/programs/google-deepmind-ai-masters-scholarships/eligibility-and-application-process"
+    ],
+    "verified": false,
+    "fit": "high",
+    "fit_note": "AI-focused CS master's with USD 1,000/month and grants, priority for women; needs GRE/ALES and TOEFL/PTE (no IELTS/MOI) and the 2027 round is not yet confirmed.",
+    "pakistan_eligible": true,
+    "tags": [
+      "AI",
+      "Machine Learning",
+      "Computer Science",
+      "Women priority",
+      "Stipend",
+      "GRE required",
+      "Türkiye"
+    ],
+    "language": {
+      "required": "yes",
+      "when": "at_application",
+      "tests": [
+        "TOEFL",
+        "PTE"
+      ],
+      "ielts": null,
+      "toefl": "78 iBT (old scale) / 4 (new scale from 26 Jan 2026)",
+      "duolingo": null,
+      "moi_accepted": false,
+      "note": "Accepted: ITU Proficiency 65, TOEFL iBT, PTE Academic 67, YDS/YÖKDİL 65, OTE 111, e-Tep 50; IELTS/Duolingo not listed; exemption only for citizens of native-English countries or recent ITU grads; Turkish not required.",
+      "source": "https://sis.itu.edu.tr/EN/regulations/valid-english-tests-and-minimum-scores.php"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": "Scholarship application by email is free; ITU admission fee not stated on pages read.",
+      "source": "https://lee.itu.edu.tr/en/prospective-students/graduate-admissions"
+    }
+  },
+  {
+    "id": "kadir-has-thesis-ms-computer-engineering-scholarship",
+    "name": "Kadir Has University MSc Computer Engineering (thesis) - 100% Tuition Scholarship",
+    "provider": "Kadir Has University, School of Graduate Studies",
+    "category": "masters",
+    "country": "Türkiye",
+    "levels": [
+      "Masters"
+    ],
+    "funding": "Fee waiver",
+    "funding_details": "Scholarships are tuition waivers only (up to 100% of USD 20,000/year); no stipend unless separately hired as a researcher on a funded project. 100% scholars do academic/teaching assistant tasks up to 10 h/week.",
+    "deadline": "2027-06-30",
+    "deadline_precision": "estimated",
+    "opens": null,
+    "deadline_note": "Spring 2026-27 window was 16 Nov - 11 Dec 2026. Fall 2027 dates not published yet; estimated ~June 2027 (unverified).",
+    "eligibility": "Bachelor's degree held at time of application (no conditional applications; official graduation certificate required). Scholarship decided by programme coordinator on GPA, background and research experience; no separate application. Open to international applicants incl. Pakistan.",
+    "documents": [
+      "CV",
+      "Bachelor's diploma/graduation certificate",
+      "Transcript",
+      "Statement of purpose (max 1000 words)",
+      "Research proposal (max 500 words)",
+      "2 reference letters",
+      "English proof unless exempt",
+      "Passport"
+    ],
+    "english_test": "TOEFL iBT 78 or PTE Academic 67; exempt for graduates of institutions in listed English-speaking countries incl. Pakistan",
+    "official_url": "https://sgs.khas.edu.tr/en/computer-engineering-thesis/",
+    "source_urls": [
+      "https://sgs.khas.edu.tr/en/requirements-and-required-documents/",
+      "https://sgs.khas.edu.tr/en/important-dates/",
+      "https://sgs.khas.edu.tr/en/tuition-fee-and-scholarship/",
+      "https://sgs.khas.edu.tr/en/computer-engineering-thesis/"
+    ],
+    "verified": false,
+    "fit": "medium",
+    "fit_note": "English-taught CS thesis MSc with Pakistan explicitly test-exempt, but tuition-only funding; she must have her degree in hand at application, so realistically Fall 2027 only if results are out by the deadline.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Engineering",
+      "Tuition waiver",
+      "No IELTS needed",
+      "Türkiye"
+    ],
+    "language": {
+      "required": "waivable",
+      "when": "at_application",
+      "tests": [
+        "TOEFL",
+        "PTE",
+        "MOI"
+      ],
+      "ielts": null,
+      "toefl": "78 iBT",
+      "duolingo": null,
+      "moi_accepted": true,
+      "note": "IELTS, Duolingo and TOEFL ITP not accepted; graduates of higher education institutions in listed English-speaking countries (Pakistan is listed) are exempt; Turkish not required for English programmes.",
+      "source": "https://sgs.khas.edu.tr/en/requirements-and-required-documents/"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": "No application fee stated; USD 250 advance deposit on conditional acceptance, refunded to 100% scholarship holders after registration.",
+      "source": "https://sgs.khas.edu.tr/en/tuition-fee-and-scholarship/"
+    }
+  },
+  {
+    "id": "iaeste-turkiye-internship-via-iaeste-pakistan",
+    "name": "IAESTE paid technical internship in Türkiye (via IAESTE Pakistan)",
+    "provider": "IAESTE Türkiye / IAESTE Pakistan (national committees)",
+    "category": "internship",
+    "country": "Türkiye",
+    "levels": [
+      "Non-degree"
+    ],
+    "funding": "Partial",
+    "funding_details": "All IAESTE internships are paid; pay must cover at least food, accommodation and local travel. Local committee arranges lodging. Flights and visa normally at own cost; amount not stated.",
+    "deadline": null,
+    "deadline_precision": "unknown",
+    "opens": null,
+    "deadline_note": "Offers are exchanged between national committees; Pakistani students apply only through IAESTE Pakistan (full member since 1990) whose 2027 nomination dates were not found (iaestepakistan.org.pk unreachable). Other members open 2027 offers from Dec 2026.",
+    "eligibility": "Students enrolled at a university served by an IAESTE Pakistan local committee, in engineering/sciences; nominated by home committee, then accepted or rejected by the Turkish employer. Offers vary (industry or university labs), not necessarily research.",
+    "documents": [
+      "IAESTE Pakistan registration",
+      "Nomination package (CV, transcript, language proof per offer)",
+      "Turkish internship/student visa after acceptance"
+    ],
+    "english_test": "Set per offer (not stated)",
+    "official_url": "https://iaeste.org/member-countries/turkiye",
+    "source_urls": [
+      "https://iaeste.org/member-countries/turkiye",
+      "https://iaeste.org/member-countries/pakistan"
+    ],
+    "verified": false,
+    "fit": "low",
+    "fit_note": "Pakistan has an IAESTE committee so it is technically open, but CS/AI research offers in Türkiye are not guaranteed, it needs enrolment at a participating Pakistani university, and dates are unknown.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Internship",
+      "Paid",
+      "Türkiye",
+      "IAESTE"
+    ],
+    "language": {
+      "required": "unknown",
+      "when": "unknown",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Language requirement is set in each individual offer.",
+      "source": "https://iaeste.org/member-countries/turkiye"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": "Any IAESTE Pakistan registration fee not verified.",
+      "source": "https://iaeste.org/member-countries/pakistan"
+    }
+  }
+]

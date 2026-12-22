@@ -424,5 +424,10 @@
  "ucph-danish-government-scholarship": {
   "funding_details": "Full tuition waiver plus monthly living allowance for 22 months (DKK 11,225/month at 2026 level). Competitive.",
   "_why": "tester: 'partial waivers' claim had no official source"
+ },
+ "sigchi-gary-marsden-travel-awards": {
+  "fit": "medium",
+  "fit_note": "Recurring travel award (7 rounds a year) - only useful once you plan to attend a SIGCHI conference such as CHI 2027; not a priority over master's deadlines.",
+  "_why": "master: recurring travel grant should not displace master's deadlines in the next-5"
  }
 }

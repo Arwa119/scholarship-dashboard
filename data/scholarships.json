@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21",
- "count": 304,
+ "generated": "2026-12-23",
+ "count": 330,
  "scholarships": [
   {
    "id": "guelph-msc-computer-science-thesis",
@@ -4118,6 +4118,765 @@
     "waiver": "Only an ACM web account needed; no fee mentioned",
     "source": "https://women.acm.org/scholarships/"
    }
+  },
+  {
+   "id": "google-summer-of-code-2027",
+   "name": "Google Summer of Code 2027 (GSoC)",
+   "provider": "Google Open Source",
+   "category": "other",
+   "country": "Remote",
+   "levels": [
+    "Bachelor",
+    "Non-degree"
+   ],
+   "funding": "Partial",
+   "funding_details": "Remote paid open-source contributorship; stipend for Pakistan is USD 750 (small), 1,500 (medium) or 3,000 (large project).",
+   "deadline": "2027-03-30",
+   "deadline_precision": "exact",
+   "opens": "2027-03-15",
+   "deadline_note": "Contributor applications 15 Mar 18:00 UTC to 30 Mar 2027 18:00 UTC; coding starts ~24 May 2027. Talk to orgs (published late Feb) before applying.",
+   "eligibility": "Open to students and open-source beginners aged 18+ worldwide (excluding US-sanctioned countries); must be eligible to work in country of residence. Pakistan has a listed stipend tier.",
+   "documents": [
+    "Project proposal",
+    "Contributor registration",
+    "Proof of eligibility on acceptance"
+   ],
+   "english_test": "Not required",
+   "official_url": "https://summerofcode.withgoogle.com/",
+   "source_urls": [
+    "https://developers.google.com/open-source/gsoc/timeline",
+    "https://developers.google.com/open-source/gsoc/help/student-stipends"
+   ],
+   "verified": true,
+   "fit": "high",
+   "fit_note": "Remote, paid, CS-centred, many ML/AI orgs; fits final semester (part-time ~175-350 h) and builds a research/engineering profile.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Open Source",
+    "Remote",
+    "Stipend",
+    "AI",
+    "Software"
+   ],
+   "language": {
+    "required": "no",
+    "when": "not_required",
+    "tests": [],
+    "ielts": null,
+    "toefl": null,
+    "duolingo": null,
+    "moi_accepted": null,
+    "note": "No language test; proposal and communication in English.",
+    "source": "https://developers.google.com/open-source/gsoc/timeline"
+   },
+   "application_fee": {
+    "required": false,
+    "amount": null,
+    "waiver": "Free to apply",
+    "source": "https://summerofcode.withgoogle.com/"
+   },
+   "source_file": "conf_fellow"
+  },
+  {
+   "id": "outreachy-internships",
+   "name": "Outreachy Remote Internships (May-August 2027 cohort)",
+   "provider": "Outreachy (Software Freedom Conservancy)",
+   "category": "other",
+   "country": "Remote",
+   "levels": [
+    "Bachelor",
+    "Non-degree"
+   ],
+   "funding": "Full",
+   "funding_details": "USD 7,000 stipend for a 3-month full-time (30 h/week) remote open-source internship, plus a travel stipend.",
+   "deadline": "2027-02-28",
+   "deadline_precision": "estimated",
+   "opens": null,
+   "deadline_note": "May 2027 cohort dates not yet published (Outreachy still seeking sponsors). Pattern: initial application opens early Feb, due end of Feb (2026: 6-13 Feb). Dec cohort initial app late Aug-early Sep. Northern-hemisphere students must apply for May cohort.",
+   "eligibility": "18+, open worldwide; must face under-representation, systemic bias or discrimination in your country's tech industry (essay-based). Students need 42 consecutive days free of classes/exams during the internship; no other internship or full-time job concurrently; past GSoC/Outreachy interns ineligible.",
+   "documents": [
+    "Initial application with eligibility essays",
+    "Time-commitment / school schedule info",
+    "Open-source contributions during contribution period",
+    "Final project application"
+   ],
+   "english_test": "Not required",
+   "official_url": "https://www.outreachy.org/apply/",
+   "source_urls": [
+    "https://www.outreachy.org/docs/applicant/",
+    "https://www.outreachy.org/"
+   ],
+   "verified": false,
+   "fit": "high",
+   "fit_note": "USD 7,000 remote paid internship; women in Pakistani tech commonly qualify, but May-Aug cohort needs 42 exam-free days and graduation ~June 2027 timing must be checked; GSoC participation would make her ineligible later.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Open Source",
+    "Remote",
+    "Stipend",
+    "Women",
+    "Software"
+   ],
+   "language": {
+    "required": "no",
+    "when": "not_required",
+    "tests": [],
+    "ielts": null,
+    "toefl": null,
+    "duolingo": null,
+    "moi_accepted": null,
+    "note": "No language test stated; essays in English.",
+    "source": "https://www.outreachy.org/docs/applicant/"
+   },
+   "application_fee": {
+    "required": false,
+    "amount": null,
+    "waiver": "No fee mentioned",
+    "source": "https://www.outreachy.org/apply/"
+   },
+   "source_file": "conf_fellow"
+  },
+  {
+   "id": "lfx-mentorship",
+   "name": "LFX Mentorship (Linux Foundation / CNCF)",
+   "provider": "The Linux Foundation",
+   "category": "other",
+   "country": "Remote",
+   "levels": [
+    "Bachelor",
+    "Non-degree"
+   ],
+   "funding": "Partial",
+   "funding_details": "Paid remote open-source mentorship (~3 months); stipend by country (PPP), Pakistan USD 1,500 total, paid in two instalments.",
+   "deadline": "2027-02-10",
+   "deadline_precision": "estimated",
+   "opens": "2027-01-26",
+   "deadline_note": "Three terms/year (Mar-May, Jun-Aug, Sep-Nov). CNCF Term 1 2026 applications ran 26 Jan-10 Feb 2026; 2027 Term 1 expected similar. Other LF programmes post their own windows on the LFX site.",
+   "eligibility": "18+ by programme start, eligible to work in country of residence, able to commit consistent hours; max 3 open applications; only one LFX mentorship per lifetime.",
+   "documents": [
+    "LFX profile",
+    "Resume",
+    "Cover letter / programme tasks"
+   ],
+   "english_test": "Not required",
+   "official_url": "https://mentorship.linuxfoundation.org/",
+   "source_urls": [
+    "https://mentorship.linuxfoundation.org/docs/stipends/stipend-amounts",
+    "https://mentorship.linuxfoundation.org/docs/mentees",
+    "https://github.com/cncf/mentoring/blob/main/programs/lfx-mentorship/2026/01-Mar-May/README.md"
+   ],
+   "verified": false,
+   "fit": "medium",
+   "fit_note": "Open to Pakistanis and paid, but projects are mostly cloud/infra rather than ML research; stipend modest.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Open Source",
+    "Remote",
+    "Stipend",
+    "Cloud",
+    "Software"
+   ],
+   "language": {
+    "required": "no",
+    "when": "not_required",
+    "tests": [],
+    "ielts": null,
+    "toefl": null,
+    "duolingo": null,
+    "moi_accepted": null,
+    "note": "No language requirement stated.",
+    "source": "https://mentorship.linuxfoundation.org/docs/mentees"
+   },
+   "application_fee": {
+    "required": false,
+    "amount": null,
+    "waiver": "No fee mentioned",
+    "source": "https://mentorship.linuxfoundation.org/docs/mentees"
+   },
+   "source_file": "conf_fellow"
+  },
+  {
+   "id": "sigchi-gary-marsden-travel-awards",
+   "name": "ACM SIGCHI Gary Marsden Travel Awards (GMTA)",
+   "provider": "ACM SIGCHI",
+   "category": "other",
+   "country": "Multiple countries",
+   "levels": [
+    "Bachelor",
+    "Masters",
+    "PhD"
+   ],
+   "funding": "Partial",
+   "funding_details": "Covers registration (complimentary code) and reimburses travel/lodging after the conference; amount set per award; advance possible for acute financial need.",
+   "deadline": "2027-01-09",
+   "deadline_precision": "exact",
+   "opens": null,
+   "deadline_note": "Seven rolling deadlines a year (9 Jan, 9 Feb, 9 Mar, 9 May, 9 Jul, 9 Sep, 9 Nov, 23:59 AoE); pick one >1 month before the conference. For CHI 2027 (Pittsburgh, 10-14 May) use 9 Jan or 9 Mar 2027.",
+   "eligibility": "Undergraduate and graduate students, early-career researchers (<=5 years post-graduation) and people with financial hardship or no institutional support, to attend any ACM SIGCHI-sponsored conference. Paper not strictly required per page; see call.",
+   "documents": [
+    "Submittable application",
+    "Optional letter of support from advisor/programme chair",
+    "Receipts after conference"
+   ],
+   "english_test": "Not required",
+   "official_url": "https://sigchi.org/resources/gary-marsden-travel-awards",
+   "source_urls": [
+    "https://sigchi.org/resources/gary-marsden-travel-awards",
+    "https://chi2027.acm.org/?p=583"
+   ],
+   "verified": true,
+   "fit": "medium",
+   "fit_note": "Recurring travel award (7 rounds a year) - only useful once you plan to attend a SIGCHI conference such as CHI 2027; not a priority over master's deadlines.",
+   "pakistan_eligible": true,
+   "tags": [
+    "HCI",
+    "Travel Grant",
+    "Conference",
+    "ACM"
+   ],
+   "language": {
+    "required": "no",
+    "when": "not_required",
+    "tests": [],
+    "ielts": null,
+    "toefl": null,
+    "duolingo": null,
+    "moi_accepted": null,
+    "note": "No language requirement.",
+    "source": "https://sigchi.org/resources/gary-marsden-travel-awards"
+   },
+   "application_fee": {
+    "required": false,
+    "amount": null,
+    "waiver": "No application fee mentioned",
+    "source": "https://sigchi.org/resources/gary-marsden-travel-awards"
+   },
+   "source_file": "conf_fellow"
+  },
+  {
+   "id": "chi-2027-student-volunteers",
+   "name": "CHI 2027 Student Volunteer Programme",
+   "provider": "ACM CHI 2027 (SIGCHI)",
+   "category": "other",
+   "country": "United States",
+   "levels": [
+    "Bachelor",
+    "Masters",
+    "PhD"
+   ],
+   "funding": "Fee waiver",
+   "funding_details": "Waived conference registration, breakfast and lunch on site, SV t-shirt and party; travel and lodging NOT covered (combine with Gary Marsden award).",
+   "deadline": "2027-02-01",
+   "deadline_precision": "exact",
+   "opens": "2026-11-12",
+   "deadline_note": "Lottery enrolment open 12 Nov 2026 to 1 Feb 2027 (AoE) via new.chisv.org; results 8 Feb 2027. CHI 2027 is Pittsburgh, 10-14 May 2027.",
+   "eligibility": "Student status for at least one semester between May 2026 and May 2027 (undergrad, master's or PhD). ~200 spots, 60% random lottery. Min 20 hours volunteering. US visa needed.",
+   "documents": [
+    "CHISV account and lottery enrolment"
+   ],
+   "english_test": "Not required",
+   "official_url": "https://chi2027.acm.org/2026/11/07/call-for-svs/",
+   "source_urls": [
+    "https://chi2027.acm.org/2026/11/07/call-for-svs/",
+    "https://chi2027.acm.org/"
+   ],
+   "verified": true,
+   "fit": "medium",
+   "fit_note": "Eligible as a student and HCI-relevant, but only registration is waived; US visa and travel costs are the catch.",
+   "pakistan_eligible": true,
+   "tags": [
+    "HCI",
+    "Volunteer",
+    "Conference",
+    "ACM"
+   ],
+   "language": {
+    "required": "no",
+    "when": "not_required",
+    "tests": [],
+    "ielts": null,
+    "toefl": null,
+    "duolingo": null,
+    "moi_accepted": null,
+    "note": "No language requirement.",
+    "source": "https://chi2027.acm.org/2026/11/07/call-for-svs/"
+   },
+   "application_fee": {
+    "required": false,
+    "amount": null,
+    "waiver": "No fee mentioned",
+    "source": "https://chi2027.acm.org/2026/11/07/call-for-svs/"
+   },
+   "source_file": "conf_fellow"
+  },
+  {
+   "id": "acl-2027-di-subsidies",
+   "name": "ACL 2027 Diversity & Inclusion Subsidies and Student Volunteers",
+   "provider": "Association for Computational Linguistics (ACL 2027)",
+   "category": "other",
+   "country": "Japan",
+   "levels": [
+    "Bachelor",
+    "Masters",
+    "PhD"
+   ],
+   "funding": "Varies",
+   "funding_details": "Registration waivers, travel/accommodation reimbursement, caregiving and bandwidth support; amounts depend on funds. Student volunteers get free registration.",
+   "deadline": "2027-06-30",
+   "deadline_precision": "estimated",
+   "opens": null,
+   "deadline_note": "ACL 2027 is Kyoto, 17-22 Aug 2027; 2027 calls not yet posted. ACL 2026 (2-7 Jul) had D&I and volunteer deadlines 15 May 2026, ~7 weeks before; similar subsidies run at EMNLP/NAACL/EACL.",
+   "eligibility": "Students and researchers from under-represented communities facing financial barriers; priority to authors/presenters (main or workshop), first-time attendees and those without other support. Volunteers must be full-time students.",
+   "documents": [
+    "Online form with justification",
+    "One-page CV (volunteers)",
+    "Receipts for reimbursement"
+   ],
+   "english_test": "Not required",
+   "official_url": "https://2027.aclweb.org/",
+   "source_urls": [
+    "https://2027.aclweb.org/",
+    "https://2026.aclweb.org/calls/di_subsidies/"
+   ],
+   "verified": false,
+   "fit": "medium",
+   "fit_note": "NLP/LLM-relevant and open internationally, but priority goes to presenters, so a workshop paper is effectively needed.",
+   "pakistan_eligible": true,
+   "tags": [
+    "NLP",
+    "LLM",
+    "Travel Grant",
+    "Conference",
+    "Volunteer"
+   ],
+   "language": {
+    "required": "no",
+    "when": "not_required",
+    "tests": [],
+    "ielts": null,
+    "toefl": null,
+    "duolingo": null,
+    "moi_accepted": null,
+    "note": "No language requirement.",
+    "source": "https://2026.aclweb.org/calls/di_subsidies/"
+   },
+   "application_fee": {
+    "required": false,
+    "amount": null,
+    "waiver": "No fee mentioned",
+    "source": "https://2026.aclweb.org/calls/di_subsidies/"
+   },
+   "source_file": "conf_fellow"
+  },
+  {
+   "id": "aaai-student-scholar-volunteer-program",
+   "name": "AAAI Student Scholar and Volunteer Program (AAAI-28)",
+   "provider": "Association for the Advancement of Artificial Intelligence (AAAI)",
+   "category": "other",
+   "country": "Multiple countries",
+   "levels": [
+    "Bachelor",
+    "Masters",
+    "PhD"
+   ],
+   "funding": "Partial",
+   "funding_details": "Partial travel support plus complimentary technical-programme registration for student volunteers; no fixed amount stated.",
+   "deadline": "2027-12-05",
+   "deadline_precision": "estimated",
+   "opens": null,
+   "deadline_note": "AAAI-27 (Montreal, 16-23 Feb 2027) window was 30 Nov-4 Dec 2026, now closed. AAAI-28 expected similar early-December 2027 window.",
+   "eligibility": "Full-time undergraduate or graduate students, current AAAI members, who submitted at least one paper to the conference; faculty recommendation letter required.",
+   "documents": [
+    "Proof of paper submission",
+    "Faculty advisor recommendation letter",
+    "AAAI membership"
+   ],
+   "english_test": "Not required",
+   "official_url": "https://aaai.org/conference/aaai/aaai-27/student-scholar-volunteer-program/",
+   "source_urls": [
+    "https://aaai.org/conference/aaai/aaai-27/student-scholar-volunteer-program/",
+    "https://aaai.org/conference/aaai/aaai-27/"
+   ],
+   "verified": false,
+   "fit": "medium",
+   "fit_note": "AI-centred but requires being a full-time student with a submitted AAAI paper; by Dec 2027 she would be a master's student.",
+   "pakistan_eligible": true,
+   "tags": [
+    "AI",
+    "Travel Grant",
+    "Conference",
+    "Volunteer"
+   ],
+   "language": {
+    "required": "no",
+    "when": "not_required",
+    "tests": [],
+    "ielts": null,
+    "toefl": null,
+    "duolingo": null,
+    "moi_accepted": null,
+    "note": "No language requirement.",
+    "source": "https://aaai.org/conference/aaai/aaai-27/student-scholar-volunteer-program/"
+   },
+   "application_fee": {
+    "required": false,
+    "amount": null,
+    "waiver": "Free to apply; AAAI student membership fee required",
+    "source": "https://aaai.org/conference/aaai/aaai-27/student-scholar-volunteer-program/"
+   },
+   "source_file": "conf_fellow"
+  },
+  {
+   "id": "ijcai-travel-grants-volunteers",
+   "name": "IJCAI 2027 Travel Grants and Student Volunteers",
+   "provider": "International Joint Conferences on Artificial Intelligence (IJCAI)",
+   "category": "other",
+   "country": "Multiple countries",
+   "levels": [
+    "Bachelor",
+    "Masters",
+    "PhD"
+   ],
+   "funding": "Partial",
+   "funding_details": "Travel grants reimbursed against receipts (amount not fixed); volunteers get free student registration.",
+   "deadline": "2027-06-30",
+   "deadline_precision": "estimated",
+   "opens": null,
+   "deadline_note": "IJCAI 2027 call not yet published. IJCAI-ECAI-26 (Bremen, 15-21 Aug 2026) grant deadline was 4 Jun 2026; expect ~June 2027.",
+   "eligibility": "Students, junior scientists and scientists attending IJCAI; priority to authors of accepted papers, then active participants. Must first seek department/local support.",
+   "documents": [
+    "Travel grant application form",
+    "Case for support",
+    "Advisor/head-of-department letter (students)",
+    "Evidence of other funding sought"
+   ],
+   "english_test": "Not required",
+   "official_url": "https://www.ijcai.org/",
+   "source_urls": [
+    "https://2026.ijcai.org/?p=2723"
+   ],
+   "verified": false,
+   "fit": "medium",
+   "fit_note": "AI conference open to international students, but grants effectively favour accepted-paper authors.",
+   "pakistan_eligible": true,
+   "tags": [
+    "AI",
+    "Travel Grant",
+    "Conference",
+    "Volunteer"
+   ],
+   "language": {
+    "required": "no",
+    "when": "not_required",
+    "tests": [],
+    "ielts": null,
+    "toefl": null,
+    "duolingo": null,
+    "moi_accepted": null,
+    "note": "No language requirement.",
+    "source": "https://2026.ijcai.org/?p=2723"
+   },
+   "application_fee": {
+    "required": false,
+    "amount": null,
+    "waiver": "No fee mentioned",
+    "source": "https://2026.ijcai.org/?p=2723"
+   },
+   "source_file": "conf_fellow"
+  },
+  {
+   "id": "eacl-2027-di-subsidies-volunteers",
+   "name": "EACL 2027 Diversity & Inclusion Subsidies and Student Volunteers",
+   "provider": "European Chapter of the ACL (EACL 2027)",
+   "category": "other",
+   "country": "Greece",
+   "levels": [
+    "Bachelor",
+    "Masters",
+    "PhD"
+   ],
+   "funding": "Varies",
+   "funding_details": "D&I: registration waiver, travel/accommodation, caregiving reimbursed after the conference (amounts depend on funds). Volunteers: free registration incl. ACL membership for >=10 h service; no travel/lodging.",
+   "deadline": "2027-01-10",
+   "deadline_precision": "exact",
+   "opens": "2026-11-16",
+   "deadline_note": "Both D&I subsidies and student volunteer applications close 10 Jan 2027 23:59 AoE; D&I notification 4 Feb, volunteers 18 Jan 2027. EACL 2027 is Athens, 9-14 Mar 2027 (hybrid). SRW grants close 21 Jan 2027.",
+   "eligibility": "D&I open to non-authors; encourages researchers from developing countries, students and those with financial hurdles; travel priority to presenters, first-time attendees and under-represented applicants. Volunteers must be full-time students; presenters prioritised.",
+   "documents": [
+    "Online D&I form with justification",
+    "Volunteer form",
+    "One-page CV (volunteers)",
+    "Optional faculty letter on financial need",
+    "Receipts for reimbursement"
+   ],
+   "english_test": "Not required",
+   "official_url": "https://2027.eacl.org/calls/d-i-subsidies/",
+   "source_urls": [
+    "https://2027.eacl.org/calls/d-i-subsidies/",
+    "https://2027.eacl.org/calls/student-volunteers/",
+    "https://2027.eacl.org/"
+   ],
+   "verified": true,
+   "fit": "medium",
+   "fit_note": "Open now and explicitly welcomes developing-country students, but travel money favours presenters and the deadline is in under 3 weeks; Schengen visa needed.",
+   "pakistan_eligible": true,
+   "tags": [
+    "NLP",
+    "LLM",
+    "Travel Grant",
+    "Conference",
+    "Volunteer"
+   ],
+   "language": {
+    "required": "no",
+    "when": "not_required",
+    "tests": [],
+    "ielts": null,
+    "toefl": null,
+    "duolingo": null,
+    "moi_accepted": null,
+    "note": "No language requirement.",
+    "source": "https://2027.eacl.org/calls/d-i-subsidies/"
+   },
+   "application_fee": {
+    "required": false,
+    "amount": null,
+    "waiver": "No fee mentioned",
+    "source": "https://2027.eacl.org/calls/d-i-subsidies/"
+   },
+   "source_file": "conf_fellow"
+  },
+  {
+   "id": "naacl-2027-di-subsidies-volunteers",
+   "name": "NAACL 2027 Diversity & Inclusion Subsidies and Student Volunteers",
+   "provider": "North American Chapter of the ACL (NAACL 2027)",
+   "category": "other",
+   "country": "United States",
+   "levels": [
+    "Bachelor",
+    "Masters",
+    "PhD"
+   ],
+   "funding": "Varies",
+   "funding_details": "ACL-family D&I subsidies (registration waiver, travel/accommodation reimbursement, caregiving) and free registration for student volunteers; amounts depend on funds.",
+   "deadline": "2027-04-15",
+   "deadline_precision": "estimated",
+   "opens": null,
+   "deadline_note": "NAACL 2027 is San Francisco, 1-5 Jun 2027; calls not yet posted. Estimate based on ACL-family pattern (deadline ~7 weeks before conference).",
+   "eligibility": "Students and researchers from under-represented communities with financial barriers; priority to presenters and first-time attendees. Volunteers must be full-time students.",
+   "documents": [
+    "Online form with justification",
+    "One-page CV (volunteers)",
+    "Receipts"
+   ],
+   "english_test": "Not required",
+   "official_url": "https://2027.naacl.org/",
+   "source_urls": [
+    "https://2027.naacl.org/"
+   ],
+   "verified": false,
+   "fit": "medium",
+   "fit_note": "NLP-relevant and open internationally, but needs a paper for travel priority plus a US visa.",
+   "pakistan_eligible": true,
+   "tags": [
+    "NLP",
+    "LLM",
+    "Travel Grant",
+    "Conference",
+    "Volunteer"
+   ],
+   "language": {
+    "required": "no",
+    "when": "not_required",
+    "tests": [],
+    "ielts": null,
+    "toefl": null,
+    "duolingo": null,
+    "moi_accepted": null,
+    "note": "No language requirement in ACL-family calls.",
+    "source": "https://2027.eacl.org/calls/d-i-subsidies/"
+   },
+   "application_fee": {
+    "required": false,
+    "amount": null,
+    "waiver": "No fee in ACL-family calls",
+    "source": "https://2027.eacl.org/calls/d-i-subsidies/"
+   },
+   "source_file": "conf_fellow"
+  },
+  {
+   "id": "wiml-travel-funding-2027",
+   "name": "WiML (Women in Machine Learning) Travel Funding - ICML 2027 Symposium / NeurIPS 2027 Workshop",
+   "provider": "Women in Machine Learning (WiML)",
+   "category": "other",
+   "country": "Multiple countries",
+   "levels": [
+    "Bachelor",
+    "Masters",
+    "PhD"
+   ],
+   "funding": "Partial",
+   "funding_details": "Reimburses transportation, meals, accommodation, poster printing and visa costs (amount by location/need) after the event; recipients volunteer at the event.",
+   "deadline": "2027-06-15",
+   "deadline_precision": "estimated",
+   "opens": null,
+   "deadline_note": "2027 calls not posted. ICML 2026 symposium funding deadline was 25 May 2026 (~6 weeks pre-conference); ICML 2027 is Rio, 31 Jul-6 Aug 2027, so ~mid-June. NeurIPS 2026 workshop: abstracts 24 Aug, funding 16 Sep 2026 - expect similar for NeurIPS 2027.",
+   "eligibility": "Women or non-binary students, postdocs or equivalent (incl. unemployed recent grads, early-career researchers from under-represented regions); priority to poster presenters without other funding. Not from comprehensively sanctioned countries. Conference registration required.",
+   "documents": [
+    "Funding application listing other funding sources and need",
+    "Extended abstract (for presenter priority)",
+    "Receipts"
+   ],
+   "english_test": "Not required",
+   "official_url": "https://www.wiml.org/events",
+   "source_urls": [
+    "https://sites.google.com/wimlworkshop.org/wimlsymposium-2026/call-for-participation",
+    "https://sites.google.com/wimlworkshop.org/wimlworkshopneurips2026/call-for-participation",
+    "https://icml.cc/Conferences/2027",
+    "https://www.wiml.org/events"
+   ],
+   "verified": false,
+   "fit": "high",
+   "fit_note": "Female ML student, eligible as student; a 2-page abstract (e.g. Mitacs transfer-learning work) gives presenter priority; complements ICML/NeurIPS financial aid.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Machine Learning",
+    "Women",
+    "Travel Grant",
+    "Conference"
+   ],
+   "language": {
+    "required": "no",
+    "when": "not_required",
+    "tests": [],
+    "ielts": null,
+    "toefl": null,
+    "duolingo": null,
+    "moi_accepted": null,
+    "note": "No language requirement.",
+    "source": "https://sites.google.com/wimlworkshop.org/wimlsymposium-2026/call-for-participation"
+   },
+   "application_fee": {
+    "required": false,
+    "amount": null,
+    "waiver": "No fee; conference registration needed (can combine with ICML/NeurIPS financial aid)",
+    "source": "https://sites.google.com/wimlworkshop.org/wimlsymposium-2026/call-for-participation"
+   },
+   "source_file": "conf_fellow"
+  },
+  {
+   "id": "mlh-fellowship",
+   "name": "MLH Fellowship (Software / Production Engineering / Web3 tracks)",
+   "provider": "Major League Hacking (MLH)",
+   "category": "other",
+   "country": "Remote",
+   "levels": [
+    "Bachelor",
+    "Non-degree"
+   ],
+   "funding": "Partial",
+   "funding_details": "12-week remote open-source fellowship with a need-based educational stipend varying by track and country (amount not published).",
+   "deadline": null,
+   "deadline_precision": "rolling",
+   "opens": null,
+   "deadline_note": "Batches run seasonally (Spring/Summer/Fall); applications close a few weeks before each batch. No official 2027 dates found; official site would not render details.",
+   "eligibility": "18+, students; FAQ lists Pakistan among eligible countries. Some regions may be closed per batch.",
+   "documents": [
+    "Online application",
+    "Code sample",
+    "Interviews"
+   ],
+   "english_test": "Not required",
+   "official_url": "https://fellowship.mlh.com/",
+   "source_urls": [
+    "https://fellowship.mlh.com/",
+    "https://mlh.link/fellowship-faq"
+   ],
+   "verified": false,
+   "fit": "medium",
+   "fit_note": "Remote and open to Pakistani students, but tracks are software/SRE/Web3 rather than ML, stipend unpublished and student status ends mid-2027.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Open Source",
+    "Remote",
+    "Stipend",
+    "Software"
+   ],
+   "language": {
+    "required": "no",
+    "when": "not_required",
+    "tests": [],
+    "ielts": null,
+    "toefl": null,
+    "duolingo": null,
+    "moi_accepted": null,
+    "note": "No language requirement stated.",
+    "source": "https://fellowship.mlh.com/"
+   },
+   "application_fee": {
+    "required": false,
+    "amount": null,
+    "waiver": "No fee mentioned",
+    "source": "https://fellowship.mlh.com/"
+   },
+   "source_file": "conf_fellow"
+  },
+  {
+   "id": "acm-sigir-student-travel-grants",
+   "name": "ACM SIGIR Student Travel Grants (SIGIR, CIKM, WSDM, CHIIR, ICTIR, JCDL)",
+   "provider": "ACM SIGIR",
+   "category": "other",
+   "country": "Multiple countries",
+   "levels": [
+    "Bachelor",
+    "Masters",
+    "PhD"
+   ],
+   "funding": "Partial",
+   "funding_details": "Fixed USD 1,000 or 2,000 reimbursement; extra Crouch grants for students living and studying in developing countries.",
+   "deadline": null,
+   "deadline_precision": "rolling",
+   "opens": null,
+   "deadline_note": "Window opens after each conference's acceptance notifications and stays open ~2 weeks (AoE). SIGIR 2027 dates not checked.",
+   "eligibility": "Student ACM SIGIR members who are the presenting author of a full/short/demo paper or a doctoral consortium participant; workshop authors ineligible. Payments subject to US sanctions rules.",
+   "documents": [
+    "Student application with objectives",
+    "Advisor statement of support",
+    "SIGIR membership"
+   ],
+   "english_test": "Not required",
+   "official_url": "https://sigir.org/general-information/travel-grants/",
+   "source_urls": [
+    "https://sigir.org/general-information/travel-grants/"
+   ],
+   "verified": false,
+   "fit": "medium",
+   "fit_note": "Developing-country support for IR/recsys/LLM-retrieval students, but only for presenting authors of accepted papers.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Information Retrieval",
+    "Travel Grant",
+    "Conference",
+    "ACM"
+   ],
+   "language": {
+    "required": "no",
+    "when": "not_required",
+    "tests": [],
+    "ielts": null,
+    "toefl": null,
+    "duolingo": null,
+    "moi_accepted": null,
+    "note": "No language requirement.",
+    "source": "https://sigir.org/general-information/travel-grants/"
+   },
+   "application_fee": {
+    "required": false,
+    "amount": null,
+    "waiver": "Free; SIGIR student membership required",
+    "source": "https://sigir.org/general-information/travel-grants/"
+   },
+   "source_file": "conf_fellow"
   },
   {
    "id": "emjm-sustagri",
@@ -9395,6 +10154,204 @@
    "source_file": "gov_mea"
   },
   {
+   "id": "ajman-msc-advanced-ai-sgra",
+   "name": "Ajman University Sponsored Graduate Research Assistantship (SGRA) - MSc Advanced Artificial Intelligence (thesis option)",
+   "provider": "Ajman University, Deanship of Research and Graduate Studies",
+   "category": "masters",
+   "country": "United Arab Emirates",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "SGRA (thesis master's): 100% tuition per study plan plus AED 4,000/month stipend for Fall and Spring semesters, in return for up to 20 h/week research duties; min CGPA 3.5 to hold. Max 3 GA positions per eligible programme per year; tuition otherwise AED 2,500/credit (30 credits).",
+   "deadline": "2027-08-27",
+   "deadline_precision": "estimated",
+   "opens": null,
+   "deadline_note": "No separate GA deadline: GA positions are offered at the start of the Fall semester, generally only to newly registered students. Fall 2026 last day of admission was 28 Aug 2026; Fall 2027 expected ~late Aug 2027 - apply months earlier to allow visa and GA selection. Contact the College of Engineering and IT about GA positions when applying.",
+   "eligibility": "Bachelor's in the same discipline (CS/IT) with CGPA >= 3.0/4.0 (GA requires 3.5), degree equivalency by UAE MOHESR for foreign degrees. No nationality restriction stated; international students admitted (university not responsible if visa is refused). GA must be full-time with no other job.",
+   "documents": [
+    "Online application",
+    "Official transcripts and graduation certificate",
+    "Degree equivalency certificate (foreign degree)",
+    "English proficiency certificate",
+    "Passport copy",
+    "CV",
+    "2 recommendation letters",
+    "Photo",
+    "Certificate of good conduct",
+    "Medical report (completed in the UAE)"
+   ],
+   "english_test": "IELTS Academic 6.0 / TOEFL iBT 79 / TOEFL ITP 550 / EmSAT English 1400 (conditional admission from IELTS 5.5)",
+   "official_url": "https://www.ajman.ac.ae/en/admissions/graduate/admissions-requirements",
+   "source_urls": [
+    "https://www.ajman.ac.ae/upload/docs/(Ver-2_2)_ARP-13(P)-2025_GA_Policy_-_Updated.pdf",
+    "https://www.ajman.ac.ae/upload/docs/Graduate_Student_Catalog_2026-2027.pdf",
+    "https://www.ajman.ac.ae/en/admissions/graduate/admissions-requirements"
+   ],
+   "verified": false,
+   "fit": "medium",
+   "fit_note": "AI master's with genuinely full GA package (tuition + AED 4k/month) open to internationals, but only ~3 GA seats per programme, competitive and decided after admission; lower research profile than MBZUAI/KAUST.",
+   "pakistan_eligible": true,
+   "tags": [
+    "AI",
+    "Machine Learning",
+    "Graduate Assistantship",
+    "UAE"
+   ],
+   "language": {
+    "required": "yes",
+    "when": "at_application",
+    "tests": [
+     "IELTS",
+     "TOEFL",
+     "EmSAT"
+    ],
+    "ielts": "6.0 Academic (5.5 for conditional admission)",
+    "toefl": "79 iBT (ITP 550)",
+    "duolingo": null,
+    "moi_accepted": false,
+    "note": "Exemption only for K-12 and bachelor's completed in English in UK/USA/Australia/NZ, so Pakistan MOI does not qualify; IELTS 5.5 allows conditional admission with 6.0 required by end of conditional period. No Arabic needed for English-taught MSc.",
+    "source": "https://www.ajman.ac.ae/en/admissions/graduate/admissions-requirements"
+   },
+   "application_fee": {
+    "required": true,
+    "amount": "AED 2,000 (application and admission fee; AED 1,700 refunded if rejected)",
+    "waiver": null,
+    "source": "https://www.ajman.ac.ae/upload/docs/Graduate_Student_Catalog_2026-2027.pdf"
+   },
+   "source_file": "gulf2"
+  },
+  {
+   "id": "sharjah-msc-cs-ra-ta-scholarship",
+   "name": "University of Sharjah Research/Teaching Assistant (RA/TA) Scholarship - MSc Computer Science",
+   "provider": "University of Sharjah, College of Graduate Studies / College of Computing and Informatics",
+   "category": "masters",
+   "country": "United Arab Emirates",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "RA/TA positions for international master's students are paid scholarships covering tuition and living expenses (UoS SDG report), in return for 20 h/week university work; stipend amount not published. Fallback: 30% tuition discount on master's by academic standing.",
+   "deadline": "2027-07-01",
+   "deadline_precision": "estimated",
+   "opens": null,
+   "deadline_note": "Fall 2026 master's admission deadline was 1 Jul 2026 (later extended); Spring 2027 window ran 5 Oct-12 Nov 2026. Fall 2027 dates not yet published - expect ~Mar-Jul 2027; apply early as RA/TA awards depend on departmental selection and availability.",
+   "eligibility": "Bachelor's in CS or related; non-UAE nationals need CGPA >= 3.60/4.00 for RA/TA. Must work only at the university (20 h/week); remedial courses not covered. International students eligible; foreign degree needs MoHESR recognition.",
+   "documents": [
+    "Online application",
+    "Passport copy",
+    "Certified bachelor's degree and transcript",
+    "Photo",
+    "English proficiency proof (IELTS/TOEFL/PTE or proof of English-medium bachelor's)",
+    "2 recommendation letters from professors"
+   ],
+   "english_test": "IELTS Academic 6.0 / TOEFL iBT 79 / TOEFL PBT 550 / PTE Academic; waived for English-medium bachelor's",
+   "official_url": "https://www.sharjah.ac.ae/en/Admissions/Masters-Degree",
+   "source_urls": [
+    "https://www.sharjah.ac.ae/en/Admissions/Masters-Degree",
+    "https://www.sharjah.ac.ae/-/media/project/uos/sites/uos/departments/oir/sdg/sdg-1/uos_sdg-135.pdf",
+    "https://www.sharjah.ac.ae/Academics/Graduate-Studies"
+   ],
+   "verified": false,
+   "fit": "medium",
+   "fit_note": "English-taught CS master's with RA/TA funding open to internationals and her 3.93 clears the 3.60 bar, but award is not guaranteed at admission and stipend amount is unpublished.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Computer Science",
+    "AI",
+    "Research Assistantship",
+    "UAE"
+   ],
+   "language": {
+    "required": "waivable",
+    "when": "at_application",
+    "tests": [
+     "IELTS",
+     "TOEFL",
+     "PTE",
+     "MOI"
+    ],
+    "ielts": "6.0 Academic",
+    "toefl": "79 iBT (PBT 550)",
+    "duolingo": null,
+    "moi_accepted": true,
+    "note": "Exempt if graduate of a university where English was the primary language of instruction (official proof of English-taught bachelor's accepted); home-edition tests not accepted; no Arabic needed for English-taught MSc CS.",
+    "source": "https://www.sharjah.ac.ae/en/Admissions/Masters-Degree"
+   },
+   "application_fee": {
+    "required": true,
+    "amount": "AED 500 (non-refundable); AED 10,000 seat reservation after nomination (credited to tuition)",
+    "waiver": null,
+    "source": "https://www.sharjah.ac.ae/en/Admissions/Masters-Degree"
+   },
+   "source_file": "gulf2"
+  },
+  {
+   "id": "mbzuai-aspire-phd-fellowship",
+   "name": "MBZUAI Aspire Ph.D. Fellowship Program (short-term pre-doctoral research fellowship)",
+   "provider": "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)",
+   "category": "research",
+   "country": "United Arab Emirates",
+   "levels": [
+    "Research",
+    "Non-degree"
+   ],
+   "funding": "Full",
+   "funding_details": "Up to 3 months in person at MBZUAI Masdar City campus: return-trip flights, health insurance, visa sponsorship and a monthly stipend covering accommodation (amount not published).",
+   "deadline": null,
+   "deadline_precision": "rolling",
+   "opens": null,
+   "deadline_note": "Applications accepted year-round, reviewed on a rolling basis, flexible start date. A summer/autumn 2027 stint after graduation would need applying ~3-4 months ahead (by ~Mar 2027). Official page blocks automated fetching (Cloudflare); details taken from mbzuai.ac.ae search snippets.",
+   "eligibility": "Final-year master's student or prospective Ph.D. applicant holding or completing a STEM degree with GPA >= 3.5/4.0; research experience expected, preferably co-authored publications in top venues. Must name two MBZUAI faculty aligned with research interests. No nationality restriction stated.",
+   "documents": [
+    "Online application form",
+    "Research interests statement (max 2 pages)",
+    "Names of two aligned MBZUAI faculty",
+    "Contact details of one referee",
+    "Official transcript",
+    "Graduation certificate",
+    "English proficiency proof"
+   ],
+   "english_test": "TOEFL iBT 90 / IELTS Academic 6.5 / registrar letter confirming English medium of instruction",
+   "official_url": "https://mbzuai.ac.ae/graduate-research-fellowship/",
+   "source_urls": [
+    "https://mbzuai.ac.ae/graduate-research-fellowship/",
+    "https://mbzuai.ac.ae/academics/pathway-programs/aspire-phd-fellowship"
+   ],
+   "verified": false,
+   "fit": "medium",
+   "fit_note": "Fully funded AI research stay at a top AI university, but aimed at final-year master's/prospective PhD applicants with publications - she would apply as a prospective PhD applicant after graduating; confirm bachelor's-only eligibility with student.recruitment@mbzuai.ac.ae.",
+   "pakistan_eligible": true,
+   "tags": [
+    "AI",
+    "Machine Learning",
+    "Research Fellowship",
+    "Pre-doctoral"
+   ],
+   "language": {
+    "required": "waivable",
+    "when": "at_application",
+    "tests": [
+     "TOEFL",
+     "IELTS",
+     "MOI"
+    ],
+    "ielts": "6.5 Academic",
+    "toefl": "90 iBT",
+    "duolingo": null,
+    "moi_accepted": true,
+    "note": "Official letter from the university registrar confirming English as medium of instruction is accepted as proof (from official page snippet; page not fetchable).",
+    "source": "https://mbzuai.ac.ae/graduate-research-fellowship/"
+   },
+   "application_fee": {
+    "required": null,
+    "amount": null,
+    "waiver": "No fee mentioned in available official snippets",
+    "source": "https://mbzuai.ac.ae/graduate-research-fellowship/"
+   },
+   "source_file": "gulf2"
+  },
+  {
    "id": "daad-study-scholarships-all-disciplines",
    "name": "DAAD Study Scholarships - Master Studies for All Academic Disciplines",
    "provider": "DAAD (German Academic Exchange Service)",
@@ -13517,6 +14474,182 @@
    }
   },
   {
+   "id": "imdea-software-research-internships",
+   "name": "IMDEA Software Institute Research Internships (open call)",
+   "provider": "IMDEA Software Institute (Madrid)",
+   "category": "internship",
+   "country": "Spain",
+   "levels": [
+    "Bachelor",
+    "Masters",
+    "Non-degree"
+   ],
+   "funding": "Full",
+   "funding_details": "Paid internship with a monthly stipend (amount not published on the call page) plus access to Spanish public health care, unemployment and retirement benefits.",
+   "deadline": null,
+   "deadline_precision": "rolling",
+   "opens": null,
+   "deadline_note": "Open call with no cut-off dates; internships of 3-12 months can start any time of year. Specific topic postings (e.g. ML, security, synthesis) appear on the careers site with their own deadlines.",
+   "eligibility": "Undergraduate or master's level candidates who have obtained, or are close to obtaining, a degree in Computer Science or a closely related field; full command of English. No nationality restriction stated; open to graduates (no enrolment requirement stated).",
+   "documents": [
+    "CV",
+    "Statement of research interests (online form)"
+   ],
+   "english_test": "Not required (full command of English expected)",
+   "official_url": "https://software.imdea.org/careers/call-for-internships/",
+   "source_urls": [
+    "https://software.imdea.org/careers/call-for-internships/"
+   ],
+   "verified": true,
+   "fit": "high",
+   "fit_note": "CS research institute (PL, security, ML/optimisation) taking paid interns year-round with no enrolment requirement, so it works as a post-graduation summer 2027 internship before a Fall 2027 master's.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Computer Science",
+    "Software",
+    "Security",
+    "Machine Learning",
+    "Rolling"
+   ],
+   "language": {
+    "required": "no",
+    "when": "not_required",
+    "tests": [],
+    "ielts": null,
+    "toefl": null,
+    "duolingo": null,
+    "moi_accepted": null,
+    "note": "Call page requires full command of English (working language) but asks for no test certificate.",
+    "source": "https://software.imdea.org/careers/call-for-internships/"
+   },
+   "application_fee": {
+    "required": null,
+    "amount": null,
+    "waiver": "No fee mentioned; applications via online form.",
+    "source": "https://software.imdea.org/careers/call-for-internships/"
+   },
+   "source_file": "intern_europe2"
+  },
+  {
+   "id": "epfl-e3-excellence-in-engineering",
+   "name": "E3 - EPFL Excellence in Engineering Summer Internship Program",
+   "provider": "EPFL School of Engineering (STI)",
+   "category": "internship",
+   "country": "Switzerland",
+   "levels": [
+    "Bachelor",
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "Monthly living allowance CHF 1,800 (Lausanne/Sion/Fribourg) or CHF 2,500 (Geneva/Neuchatel), prorated, plus travel costs refunded (economy airfare).",
+   "deadline": "2027-11-01",
+   "deadline_precision": "estimated",
+   "opens": null,
+   "deadline_note": "2027 edition closed 1 Nov 2026. Next (summer 2028) expected ~1 Nov 2027; recruitment mid-Nov to early March, results mid-March. Only usable if she is enrolled in a Bachelor/Master at application and throughout the internship (e.g. as a master's student in 2028).",
+   "eligibility": "Bachelor or Master students worldwide (not EPFL or ERIP-partner universities) who have completed at least 2 Bachelor years, top 10% of class, interested in PhD/research. Must hold student status at home university for the entire internship; PhD students excluded.",
+   "documents": [
+    "CV",
+    "Transcripts (Bachelor and Master so far)",
+    "Statement of purpose (max ~2 pages)",
+    "Passport scan",
+    "Reference letters (optional)"
+   ],
+   "english_test": "Not required",
+   "official_url": "https://eee.epfl.ch/",
+   "source_urls": [
+    "https://eee.epfl.ch/selection-criteria",
+    "https://eee.epfl.ch/program-at-a-glance",
+    "https://eee.epfl.ch/faq",
+    "https://actu.epfl.ch/news/apply-to-the-e3-epfl-excellence-in-engineering-p-6"
+   ],
+   "verified": false,
+   "fit": "medium",
+   "fit_note": "Funded, worldwide and English-friendly, but engineering-school labs (robotics, EE, signal processing, some ML) and the must-be-enrolled rule means summer 2027 (after June graduation) is out; realistic for summer 2028 as a master's student.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Engineering",
+    "Robotics",
+    "Machine Learning",
+    "Switzerland",
+    "Undergraduate"
+   ],
+   "language": {
+    "required": "no",
+    "when": "not_required",
+    "tests": [],
+    "ielts": null,
+    "toefl": null,
+    "duolingo": null,
+    "moi_accepted": null,
+    "note": "FAQ: English certificates not required; may be uploaded as an optional document.",
+    "source": "https://eee.epfl.ch/faq"
+   },
+   "application_fee": {
+    "required": null,
+    "amount": null,
+    "waiver": "No fee mentioned in FAQ.",
+    "source": "https://eee.epfl.ch/faq"
+   },
+   "source_file": "intern_europe2"
+  },
+  {
+   "id": "bsc-international-summer-hpc-internship",
+   "name": "BSC International Summer HPC Internship Programme",
+   "provider": "Barcelona Supercomputing Center (BSC-CNS)",
+   "category": "internship",
+   "country": "Spain",
+   "levels": [
+    "Bachelor"
+   ],
+   "funding": "Partial",
+   "funding_details": "2023 call: stipend EUR 1,166.67 gross/month plus EUR 350 gross/month mobility allowance for candidates from outside Barcelona; relocation/travel not covered. Up to 10 weeks, June-September.",
+   "deadline": "2027-03-31",
+   "deadline_precision": "estimated",
+   "opens": null,
+   "deadline_note": "No 2027 call found (BSC site and calls portal block automated access). Past calls closed 21 Mar 2023 and 7 Apr 2025; 2027 edition expected to close ~late March/early April 2027 - check bsc.es Join us.",
+   "eligibility": "Undergraduates of any nationality with excellent academic record and at least one full year completed; no undergraduate degree conferred at the time of the internship; home university must sign a compulsory student agreement with BSC; high level of English.",
+   "documents": [
+    "CV with academic records",
+    "2 reference letters",
+    "Cover letter / motivation statement",
+    "Ranked choice of 3 host groups"
+   ],
+   "english_test": "Not required (high level of English expected)",
+   "official_url": "https://www.bsc.es/join-us/excellence-career-opportunities/bsc-international-summer-hpc-internship-programme",
+   "source_urls": [
+    "https://ewebapps.bsc.es/calls/call/10"
+   ],
+   "verified": false,
+   "fit": "medium",
+   "fit_note": "HPC/AI/CS research open to any nationality, but the degree must not be conferred during the internship and a university agreement is required - check whether UET confers the degree after the summer; stipend modest and travel not covered.",
+   "pakistan_eligible": true,
+   "tags": [
+    "HPC",
+    "Computer Science",
+    "AI",
+    "Undergraduate",
+    "Spain"
+   ],
+   "language": {
+    "required": "no",
+    "when": "not_required",
+    "tests": [],
+    "ielts": null,
+    "toefl": null,
+    "duolingo": null,
+    "moi_accepted": null,
+    "note": "2023 call asks for a high level of English but lists no test certificate.",
+    "source": "https://ewebapps.bsc.es/calls/call/10"
+   },
+   "application_fee": {
+    "required": null,
+    "amount": null,
+    "waiver": "No fee mentioned in 2023 call.",
+    "source": "https://ewebapps.bsc.es/calls/call/10"
+   },
+   "source_file": "intern_europe2"
+  },
+  {
    "id": "kaust-vsrp-internship",
    "name": "KAUST Visiting Student Research Program (VSRP) / Research Internship",
    "provider": "King Abdullah University of Science and Technology (KAUST)",
@@ -14241,6 +15374,450 @@
     "waiver": "No application-fee waiver stated; HKD 21,600 tuition waived only for nominated exchange students (programme fee HKD 17,700 also payable on acceptance)",
     "source": "https://summercampus.hkust.edu.hk/hkust-summer-ug-research-program"
    }
+  },
+  {
+   "id": "ozyegin-ms-thesis-cs-ai-scholarship",
+   "name": "Özyeğin University MSc (thesis) Computer Science / Artificial Intelligence / Data Science - Graduate Scholarship Package",
+   "provider": "Özyeğin University, Graduate School of Engineering and Science",
+   "category": "masters",
+   "country": "Türkiye",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "2026-27 thesis-master's packages: 100% tuition waiver + monthly stipend 45,000 / 36,000 / 27,000 TL (packages A/B/C, paid 12 months) + free dorm or 12,000 TL transport subsidy, private health insurance, laptop/desktop, conference support. Full-time thesis students are 'usually' offered the 100% waiver; stipend level depends on university/project resources.",
+   "deadline": "2027-06-30",
+   "deadline_precision": "estimated",
+   "opens": null,
+   "deadline_note": "Graduate School runs separate Fall and Spring calls; Spring 2026-27 call ran 14 Oct - 22 Nov 2026. Fall 2027 call dates not yet published; estimated around May-July 2027 from past Fall-intake pattern (unverified). Check fbe.ozyegin.edu.tr application page from ~April 2027.",
+   "eligibility": "Bachelor's degree (final-year students apply for the term after graduation). International applicants to CS, AI and Data Science thesis MSc are exempt from the ALES/GRE entrance exam (optional, counts as an advantage). Must pass an oral interview. Open to all nationalities incl. Pakistan.",
+   "documents": [
+    "Online application (apply.ozyegin.edu.tr)",
+    "Transcript",
+    "Diploma / graduation certificate (recognition for foreign degrees)",
+    "Statement of purpose in English",
+    "2 reference letters",
+    "CV",
+    "Passport copy",
+    "English proficiency proof or English-medium graduation proof",
+    "GRE/ALES optional"
+   ],
+   "english_test": "Accepted exam (scores shown only as images on official page; TOEFL iBT/PTE/YDS/YÖKDİL/OzU TRACE) or exempt via English-medium degree completed within 2 years of enrolment",
+   "official_url": "https://cs.ozyegin.edu.tr/en/node/1393",
+   "source_urls": [
+    "https://cs.ozyegin.edu.tr/en/node/1393",
+    "https://fbe.ozyegin.edu.tr/en/node/5428",
+    "https://fbe.ozyegin.edu.tr/en/computer-science/overview",
+    "https://admissions.ozyegin.edu.tr/en/graduates-programs/"
+   ],
+   "verified": false,
+   "fit": "high",
+   "fit_note": "CS/AI thesis MSc in Istanbul with tuition waiver, stipend, housing and laptop; no GRE needed for internationals and English-medium BSc exempts from the test; Fall 2027 dates still to be published.",
+   "pakistan_eligible": true,
+   "tags": [
+    "AI",
+    "Computer Science",
+    "Data Science",
+    "Machine Learning",
+    "Stipend",
+    "Türkiye"
+   ],
+   "language": {
+    "required": "waivable",
+    "when": "at_application",
+    "tests": [
+     "TOEFL",
+     "PTE",
+     "MOI"
+    ],
+    "ielts": null,
+    "toefl": null,
+    "duolingo": null,
+    "moi_accepted": true,
+    "note": "Graduates of English-medium programmes are exempt for MSc if they graduated within 2 years of enrolment; TOEFL Home Edition not accepted; OzU TRACE exam may be required; Turkish not required. Exact minimum scores are in an image table (Data Science non-thesis page lists TOEFL 78 / PTE 75); undergraduate admissions page says IELTS and Duolingo are not accepted.",
+    "source": "https://cs.ozyegin.edu.tr/en/node/1393"
+   },
+   "application_fee": {
+    "required": null,
+    "amount": null,
+    "waiver": "Not stated on Graduate School pages read.",
+    "source": "https://cs.ozyegin.edu.tr/en/node/1393"
+   },
+   "source_file": "turkey2"
+  },
+  {
+   "id": "tobb-etu-ms-computer-engineering-full-scholarship",
+   "name": "TOBB ETÜ MSc Computer Engineering - Full Scholarship (tuition waiver + monthly stipend)",
+   "provider": "TOBB University of Economics and Technology, Graduate School of Engineering and Science",
+   "category": "masters",
+   "country": "Türkiye",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "Full Scholarship = tuition waiver plus monthly living stipend (2025-26: 33,000 TL/month for master's; TRY 8,550 deducted if living in university guesthouse); Special Achievement Scholarship pays 150% of that. Lower tiers: Research (100% tuition), 50% tuition. Full-scholarship holders contribute to research/teaching.",
+   "deadline": "2027-08-14",
+   "deadline_precision": "estimated",
+   "opens": "2027-08-01",
+   "deadline_note": "International graduate applications for 2026-27 ran online 1-14 Aug 2026 (via international office). 2027-28 window not yet announced; estimated same early-August slot.",
+   "eligibility": "International applicants (any nationality). Must meet ALES or equivalent GRE: internationals without ALES need GRE Quantitative 160 + Analytical Writing 3.0 for scholarship master's (156 for tuition-paying). Computer Engineering full grant also needs language score 75 and GPA 2.5/4; Special Achievement needs ALES 85, language 75, GPA 3.0. Applicants unable to submit exam scores may apply with justification and fulfil later.",
+   "documents": [
+    "Photo",
+    "Passport copy",
+    "Bachelor's diploma",
+    "Transcript",
+    "CV",
+    "Statement of purpose",
+    "2 recommendation letters",
+    "English proficiency certificate",
+    "Research proposal (thesis MSc)",
+    "GRE/ALES score",
+    "Diploma equivalency (after admission)"
+   ],
+   "english_test": "TOEFL iBT, YDS/e-YDS, YÖKDİL or TOBB ETÜ English exam; language score 75 (YDS scale) for full grant; IELTS not listed",
+   "official_url": "https://www.etu.edu.tr/en/enstitu/fen-bilimleri-enstitusu/basvuru-bilgileri",
+   "source_urls": [
+    "https://www.etu.edu.tr/en/enstitu/fen-bilimleri-enstitusu/basvuru-bilgileri",
+    "https://www.etu.edu.tr/en/uluslararasi/sayfa/application-dates-2",
+    "https://www.etu.edu.tr/en/uluslararasi/sayfa/who-can-apply-2",
+    "https://www.etu.edu.tr/en/uluslararasi/sayfa/required-documents-for-application",
+    "https://www.etu.edu.tr/en/uluslararasi/sayfa/tuition-fees-and-scholarship-opportunities-2"
+   ],
+   "verified": false,
+   "fit": "medium",
+   "fit_note": "CS master's with stipend in Ankara open to internationals, but needs a high GRE (Q160) and TOEFL iBT (no IELTS/MOI), and the August window is very late; full grants are competitive.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Computer Engineering",
+    "Stipend",
+    "GRE required",
+    "Türkiye"
+   ],
+   "language": {
+    "required": "yes",
+    "when": "at_application",
+    "tests": [
+     "TOEFL"
+    ],
+    "ielts": null,
+    "toefl": "TOEFL iBT equivalent of 75 on the YDS scale (per YÖK equivalence table; raw iBT figure not given)",
+    "duolingo": null,
+    "moi_accepted": false,
+    "note": "Institute accepts only YDS, e-YDS, TOEFL iBT, YÖKDİL and the TOBB ETÜ English exam (other TOEFL formats not accepted); Turkish not required.",
+    "source": "https://www.etu.edu.tr/en/enstitu/fen-bilimleri-enstitusu/basvuru-bilgileri"
+   },
+   "application_fee": {
+    "required": true,
+    "amount": "TRY 300",
+    "waiver": null,
+    "source": "https://www.etu.edu.tr/en/enstitu/fen-bilimleri-enstitusu/basvuru-bilgileri"
+   },
+   "source_file": "turkey2"
+  },
+  {
+   "id": "sabanci-pure-summer-research-ytb",
+   "name": "Sabancı University PURE Summer Research Program (with Türkiye Scholarships/YTB summer scholarship)",
+   "provider": "Sabancı University (PURE) with Türkiye Scholarships (YTB)",
+   "category": "internship",
+   "country": "Türkiye",
+   "levels": [
+    "Non-degree",
+    "Research"
+   ],
+   "funding": "Varies",
+   "funding_details": "All accepted external students get free shared campus dorm for 7 weeks; meals, travel, visa, insurance at own cost. 30 international students get a YTB scholarship (2026: 13,000 TL monthly stipend, round-trip flight, accommodation, tuition).",
+   "deadline": "2027-04-28",
+   "deadline_precision": "estimated",
+   "opens": "2027-04-14",
+   "deadline_note": "Summer 2026 external/YTB applications ran 14-28 Apr 2026 (program 6 Jul - 20 Aug 2026). 19 Nov 2026 notice: system currently open only to SU students for PURE Summer 2027; external window expected ~April 2027.",
+   "eligibility": "Undergraduate students of any year and department, domestic or international, who are students during the application period (student certificate required); graduate students not eligible. Must stay on campus all 7 weeks and not hold another internship.",
+   "documents": [
+    "Online application selecting up to 6 projects",
+    "Transcript",
+    "Statement of purpose",
+    "Up to 2 reference letters (optional)",
+    "Passport"
+   ],
+   "english_test": "Not required (adequate English for the project)",
+   "official_url": "https://pure.sabanciuniv.edu/",
+   "source_urls": [
+    "https://pure.sabanciuniv.edu/requirements.php",
+    "https://pure.sabanciuniv.edu/announcements.php",
+    "https://pure.sabanciuniv.edu/calendar.php",
+    "https://turkiyeburslari.gov.tr/announcements/applications-are-now-open-for-the-turkiye-scholarships-sabanci-university-pure-summer-research-program-2026-124"
+   ],
+   "verified": false,
+   "fit": "medium",
+   "fit_note": "CS/AI faculty projects and she is still a student in April 2027, but only 30 YTB-funded places (2.6% acceptance overall); without YTB only housing is free.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Summer research",
+    "AI",
+    "Computer Science",
+    "Türkiye"
+   ],
+   "language": {
+    "required": "no",
+    "when": "not_required",
+    "tests": [],
+    "ielts": null,
+    "toefl": null,
+    "duolingo": null,
+    "moi_accepted": null,
+    "note": "No English test required; level expected varies by project.",
+    "source": "https://pure.sabanciuniv.edu/requirements.php"
+   },
+   "application_fee": {
+    "required": false,
+    "amount": null,
+    "waiver": "No application fee; registration and accommodation free for admitted students.",
+    "source": "https://pure.sabanciuniv.edu/requirements.php"
+   },
+   "source_file": "turkey2"
+  },
+  {
+   "id": "ozyegin-undergraduate-research-summer-program",
+   "name": "Özyeğin University Undergraduate Research Summer Program",
+   "provider": "Özyeğin University",
+   "category": "internship",
+   "country": "Türkiye",
+   "levels": [
+    "Non-degree",
+    "Research"
+   ],
+   "funding": "Partial",
+   "funding_details": "Voluntary research internship: accommodation during summer term, lunch, lab access and training provided; no stipend or travel mentioned.",
+   "deadline": "2027-05-15",
+   "deadline_precision": "estimated",
+   "opens": null,
+   "deadline_note": "2026 (first edition) applications closed 15 May 2026, results 20 May; program June-Aug 2026. 2027 edition not yet announced; estimated same date.",
+   "eligibility": "Undergraduate students from Turkish universities or enrolled in undergraduate programs outside Turkey; selection by faculty project supervisors.",
+   "documents": [
+    "Application form per project (from program page)"
+   ],
+   "english_test": "Not stated",
+   "official_url": "https://www.ozyegin.edu.tr/en/research/summer-research-program/undergraduate-research-summer-internship-program/undergraduate",
+   "source_urls": [
+    "https://www.ozyegin.edu.tr/en/research/summer-research-program/undergraduate-research-summer-internship-program/undergraduate",
+    "https://www.ozyegin.edu.tr/sites/default/files/upload/Arastirma/lisans-yaz-arastirma-2026-en.pdf"
+   ],
+   "verified": false,
+   "fit": "low",
+   "fit_note": "Open to students abroad with CS projects, but unpaid (housing and lunch only, no travel) and a 2027 edition is not confirmed.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Summer research",
+    "Computer Science",
+    "Türkiye"
+   ],
+   "language": {
+    "required": "unknown",
+    "when": "unknown",
+    "tests": [],
+    "ielts": null,
+    "toefl": null,
+    "duolingo": null,
+    "moi_accepted": null,
+    "note": "No language rule stated in the program announcement.",
+    "source": "https://www.ozyegin.edu.tr/sites/default/files/upload/Arastirma/lisans-yaz-arastirma-2026-en.pdf"
+   },
+   "application_fee": {
+    "required": null,
+    "amount": null,
+    "waiver": "Not stated.",
+    "source": "https://www.ozyegin.edu.tr/sites/default/files/upload/Arastirma/lisans-yaz-arastirma-2026-en.pdf"
+   },
+   "source_file": "turkey2"
+  },
+  {
+   "id": "itu-google-deepmind-ai-masters-scholarship",
+   "name": "Google DeepMind AI Master's Scholarships at Istanbul Technical University (ITU)",
+   "provider": "Istanbul Technical University AI Center / Google DeepMind (administered via IIE)",
+   "category": "masters",
+   "country": "Türkiye",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "4 semesters: USD 1,000 monthly stipend, one-time USD 2,400 academic travel grant, USD 2,000 equipment grant and USD 2,000 relocation allowance; IIE describes the awards as fully funding the postgraduate degree (tuition not itemised on ITU page).",
+   "deadline": "2027-06-25",
+   "deadline_precision": "estimated",
+   "opens": "2027-04-24",
+   "deadline_note": "Two steps: (1) ITU international graduate admission - Fall 2026 window ran 24 Apr - 26 Jun 2026; (2) scholarship application to info-ai@itu.edu.tr - Fall 2026 deadline 24 Jul 2026 17:00 Istanbul. Fall 2027 call not yet announced; dates estimated from 2026 pattern, and the programme is not guaranteed to run every year.",
+   "eligibility": "Must be admitted to an eligible ITU MSc (Computer Engineering/Computer Science; or EE, Control and Automation, Game and Interaction Technologies on an AI track); international applicants welcome; priority to female candidates and those not currently employed. Scholars take at least 4 AI electives and write an AI thesis. ITU admission needs ALES 55 or GRE Quantitative equivalent.",
+   "documents": [
+    "CV",
+    "Transcript",
+    "Statement of purpose (AI research experience and goals)",
+    "Up to 3 reference letters",
+    "ITU admission: ALES or GRE report",
+    "English test report"
+   ],
+   "english_test": "ITU graduate admission: TOEFL iBT 78 (4 on new scale) / PTE Academic 67 / YDS 65 / ITU Proficiency 65; IELTS not listed",
+   "official_url": "https://ai.itu.edu.tr/deepmindscholarship/",
+   "source_urls": [
+    "https://ai.itu.edu.tr/deepmindscholarship/",
+    "https://lee.itu.edu.tr/en/prospective-students/graduate-admissions",
+    "https://sis.itu.edu.tr/EN/regulations/valid-english-tests-and-minimum-scores.php",
+    "https://iie.org/programs/google-deepmind-ai-masters-scholarships/eligibility-and-application-process"
+   ],
+   "verified": false,
+   "fit": "high",
+   "fit_note": "AI-focused CS master's with USD 1,000/month and grants, priority for women; needs GRE/ALES and TOEFL/PTE (no IELTS/MOI) and the 2027 round is not yet confirmed.",
+   "pakistan_eligible": true,
+   "tags": [
+    "AI",
+    "Machine Learning",
+    "Computer Science",
+    "Women priority",
+    "Stipend",
+    "GRE required",
+    "Türkiye"
+   ],
+   "language": {
+    "required": "yes",
+    "when": "at_application",
+    "tests": [
+     "TOEFL",
+     "PTE"
+    ],
+    "ielts": null,
+    "toefl": "78 iBT (old scale) / 4 (new scale from 26 Jan 2026)",
+    "duolingo": null,
+    "moi_accepted": false,
+    "note": "Accepted: ITU Proficiency 65, TOEFL iBT, PTE Academic 67, YDS/YÖKDİL 65, OTE 111, e-Tep 50; IELTS/Duolingo not listed; exemption only for citizens of native-English countries or recent ITU grads; Turkish not required.",
+    "source": "https://sis.itu.edu.tr/EN/regulations/valid-english-tests-and-minimum-scores.php"
+   },
+   "application_fee": {
+    "required": null,
+    "amount": null,
+    "waiver": "Scholarship application by email is free; ITU admission fee not stated on pages read.",
+    "source": "https://lee.itu.edu.tr/en/prospective-students/graduate-admissions"
+   },
+   "source_file": "turkey2"
+  },
+  {
+   "id": "kadir-has-thesis-ms-computer-engineering-scholarship",
+   "name": "Kadir Has University MSc Computer Engineering (thesis) - 100% Tuition Scholarship",
+   "provider": "Kadir Has University, School of Graduate Studies",
+   "category": "masters",
+   "country": "Türkiye",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Fee waiver",
+   "funding_details": "Scholarships are tuition waivers only (up to 100% of USD 20,000/year); no stipend unless separately hired as a researcher on a funded project. 100% scholars do academic/teaching assistant tasks up to 10 h/week.",
+   "deadline": "2027-06-30",
+   "deadline_precision": "estimated",
+   "opens": null,
+   "deadline_note": "Spring 2026-27 window was 16 Nov - 11 Dec 2026. Fall 2027 dates not published yet; estimated ~June 2027 (unverified).",
+   "eligibility": "Bachelor's degree held at time of application (no conditional applications; official graduation certificate required). Scholarship decided by programme coordinator on GPA, background and research experience; no separate application. Open to international applicants incl. Pakistan.",
+   "documents": [
+    "CV",
+    "Bachelor's diploma/graduation certificate",
+    "Transcript",
+    "Statement of purpose (max 1000 words)",
+    "Research proposal (max 500 words)",
+    "2 reference letters",
+    "English proof unless exempt",
+    "Passport"
+   ],
+   "english_test": "TOEFL iBT 78 or PTE Academic 67; exempt for graduates of institutions in listed English-speaking countries incl. Pakistan",
+   "official_url": "https://sgs.khas.edu.tr/en/computer-engineering-thesis/",
+   "source_urls": [
+    "https://sgs.khas.edu.tr/en/requirements-and-required-documents/",
+    "https://sgs.khas.edu.tr/en/important-dates/",
+    "https://sgs.khas.edu.tr/en/tuition-fee-and-scholarship/",
+    "https://sgs.khas.edu.tr/en/computer-engineering-thesis/"
+   ],
+   "verified": false,
+   "fit": "medium",
+   "fit_note": "English-taught CS thesis MSc with Pakistan explicitly test-exempt, but tuition-only funding; she must have her degree in hand at application, so realistically Fall 2027 only if results are out by the deadline.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Computer Engineering",
+    "Tuition waiver",
+    "No IELTS needed",
+    "Türkiye"
+   ],
+   "language": {
+    "required": "waivable",
+    "when": "at_application",
+    "tests": [
+     "TOEFL",
+     "PTE",
+     "MOI"
+    ],
+    "ielts": null,
+    "toefl": "78 iBT",
+    "duolingo": null,
+    "moi_accepted": true,
+    "note": "IELTS, Duolingo and TOEFL ITP not accepted; graduates of higher education institutions in listed English-speaking countries (Pakistan is listed) are exempt; Turkish not required for English programmes.",
+    "source": "https://sgs.khas.edu.tr/en/requirements-and-required-documents/"
+   },
+   "application_fee": {
+    "required": null,
+    "amount": null,
+    "waiver": "No application fee stated; USD 250 advance deposit on conditional acceptance, refunded to 100% scholarship holders after registration.",
+    "source": "https://sgs.khas.edu.tr/en/tuition-fee-and-scholarship/"
+   },
+   "source_file": "turkey2"
+  },
+  {
+   "id": "iaeste-turkiye-internship-via-iaeste-pakistan",
+   "name": "IAESTE paid technical internship in Türkiye (via IAESTE Pakistan)",
+   "provider": "IAESTE Türkiye / IAESTE Pakistan (national committees)",
+   "category": "internship",
+   "country": "Türkiye",
+   "levels": [
+    "Non-degree"
+   ],
+   "funding": "Partial",
+   "funding_details": "All IAESTE internships are paid; pay must cover at least food, accommodation and local travel. Local committee arranges lodging. Flights and visa normally at own cost; amount not stated.",
+   "deadline": null,
+   "deadline_precision": "unknown",
+   "opens": null,
+   "deadline_note": "Offers are exchanged between national committees; Pakistani students apply only through IAESTE Pakistan (full member since 1990) whose 2027 nomination dates were not found (iaestepakistan.org.pk unreachable). Other members open 2027 offers from Dec 2026.",
+   "eligibility": "Students enrolled at a university served by an IAESTE Pakistan local committee, in engineering/sciences; nominated by home committee, then accepted or rejected by the Turkish employer. Offers vary (industry or university labs), not necessarily research.",
+   "documents": [
+    "IAESTE Pakistan registration",
+    "Nomination package (CV, transcript, language proof per offer)",
+    "Turkish internship/student visa after acceptance"
+   ],
+   "english_test": "Set per offer (not stated)",
+   "official_url": "https://iaeste.org/member-countries/turkiye",
+   "source_urls": [
+    "https://iaeste.org/member-countries/turkiye",
+    "https://iaeste.org/member-countries/pakistan"
+   ],
+   "verified": false,
+   "fit": "low",
+   "fit_note": "Pakistan has an IAESTE committee so it is technically open, but CS/AI research offers in Türkiye are not guaranteed, it needs enrolment at a participating Pakistani university, and dates are unknown.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Internship",
+    "Paid",
+    "Türkiye",
+    "IAESTE"
+   ],
+   "language": {
+    "required": "unknown",
+    "when": "unknown",
+    "tests": [],
+    "ielts": null,
+    "toefl": null,
+    "duolingo": null,
+    "moi_accepted": null,
+    "note": "Language requirement is set in each individual offer.",
+    "source": "https://iaeste.org/member-countries/turkiye"
+   },
+   "application_fee": {
+    "required": null,
+    "amount": null,
+    "waiver": "Any IAESTE Pakistan registration fee not verified.",
+    "source": "https://iaeste.org/member-countries/pakistan"
+   },
+   "source_file": "turkey2"
   },
   {
    "id": "kaust-ms-fellowship",

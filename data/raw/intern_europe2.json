@@ -1,0 +1,175 @@
+[
+  {
+    "id": "imdea-software-research-internships",
+    "name": "IMDEA Software Institute Research Internships (open call)",
+    "provider": "IMDEA Software Institute (Madrid)",
+    "category": "internship",
+    "country": "Spain",
+    "levels": [
+      "Bachelor",
+      "Masters",
+      "Non-degree"
+    ],
+    "funding": "Full",
+    "funding_details": "Paid internship with a monthly stipend (amount not published on the call page) plus access to Spanish public health care, unemployment and retirement benefits.",
+    "deadline": null,
+    "deadline_precision": "rolling",
+    "opens": null,
+    "deadline_note": "Open call with no cut-off dates; internships of 3-12 months can start any time of year. Specific topic postings (e.g. ML, security, synthesis) appear on the careers site with their own deadlines.",
+    "eligibility": "Undergraduate or master's level candidates who have obtained, or are close to obtaining, a degree in Computer Science or a closely related field; full command of English. No nationality restriction stated; open to graduates (no enrolment requirement stated).",
+    "documents": [
+      "CV",
+      "Statement of research interests (online form)"
+    ],
+    "english_test": "Not required (full command of English expected)",
+    "official_url": "https://software.imdea.org/careers/call-for-internships/",
+    "source_urls": [
+      "https://software.imdea.org/careers/call-for-internships/"
+    ],
+    "verified": true,
+    "fit": "high",
+    "fit_note": "CS research institute (PL, security, ML/optimisation) taking paid interns year-round with no enrolment requirement, so it works as a post-graduation summer 2027 internship before a Fall 2027 master's.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Computer Science",
+      "Software",
+      "Security",
+      "Machine Learning",
+      "Rolling"
+    ],
+    "language": {
+      "required": "no",
+      "when": "not_required",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Call page requires full command of English (working language) but asks for no test certificate.",
+      "source": "https://software.imdea.org/careers/call-for-internships/"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": "No fee mentioned; applications via online form.",
+      "source": "https://software.imdea.org/careers/call-for-internships/"
+    }
+  },
+  {
+    "id": "epfl-e3-excellence-in-engineering",
+    "name": "E3 - EPFL Excellence in Engineering Summer Internship Program",
+    "provider": "EPFL School of Engineering (STI)",
+    "category": "internship",
+    "country": "Switzerland",
+    "levels": [
+      "Bachelor",
+      "Masters"
+    ],
+    "funding": "Full",
+    "funding_details": "Monthly living allowance CHF 1,800 (Lausanne/Sion/Fribourg) or CHF 2,500 (Geneva/Neuchatel), prorated, plus travel costs refunded (economy airfare).",
+    "deadline": "2027-11-01",
+    "deadline_precision": "estimated",
+    "opens": null,
+    "deadline_note": "2027 edition closed 1 Nov 2026. Next (summer 2028) expected ~1 Nov 2027; recruitment mid-Nov to early March, results mid-March. Only usable if she is enrolled in a Bachelor/Master at application and throughout the internship (e.g. as a master's student in 2028).",
+    "eligibility": "Bachelor or Master students worldwide (not EPFL or ERIP-partner universities) who have completed at least 2 Bachelor years, top 10% of class, interested in PhD/research. Must hold student status at home university for the entire internship; PhD students excluded.",
+    "documents": [
+      "CV",
+      "Transcripts (Bachelor and Master so far)",
+      "Statement of purpose (max ~2 pages)",
+      "Passport scan",
+      "Reference letters (optional)"
+    ],
+    "english_test": "Not required",
+    "official_url": "https://eee.epfl.ch/",
+    "source_urls": [
+      "https://eee.epfl.ch/selection-criteria",
+      "https://eee.epfl.ch/program-at-a-glance",
+      "https://eee.epfl.ch/faq",
+      "https://actu.epfl.ch/news/apply-to-the-e3-epfl-excellence-in-engineering-p-6"
+    ],
+    "verified": false,
+    "fit": "medium",
+    "fit_note": "Funded, worldwide and English-friendly, but engineering-school labs (robotics, EE, signal processing, some ML) and the must-be-enrolled rule means summer 2027 (after June graduation) is out; realistic for summer 2028 as a master's student.",
+    "pakistan_eligible": true,
+    "tags": [
+      "Engineering",
+      "Robotics",
+      "Machine Learning",
+      "Switzerland",
+      "Undergraduate"
+    ],
+    "language": {
+      "required": "no",
+      "when": "not_required",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "FAQ: English certificates not required; may be uploaded as an optional document.",
+      "source": "https://eee.epfl.ch/faq"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": "No fee mentioned in FAQ.",
+      "source": "https://eee.epfl.ch/faq"
+    }
+  },
+  {
+    "id": "bsc-international-summer-hpc-internship",
+    "name": "BSC International Summer HPC Internship Programme",
+    "provider": "Barcelona Supercomputing Center (BSC-CNS)",
+    "category": "internship",
+    "country": "Spain",
+    "levels": [
+      "Bachelor"
+    ],
+    "funding": "Partial",
+    "funding_details": "2023 call: stipend EUR 1,166.67 gross/month plus EUR 350 gross/month mobility allowance for candidates from outside Barcelona; relocation/travel not covered. Up to 10 weeks, June-September.",
+    "deadline": "2027-03-31",
+    "deadline_precision": "estimated",
+    "opens": null,
+    "deadline_note": "No 2027 call found (BSC site and calls portal block automated access). Past calls closed 21 Mar 2023 and 7 Apr 2025; 2027 edition expected to close ~late March/early April 2027 - check bsc.es Join us.",
+    "eligibility": "Undergraduates of any nationality with excellent academic record and at least one full year completed; no undergraduate degree conferred at the time of the internship; home university must sign a compulsory student agreement with BSC; high level of English.",
+    "documents": [
+      "CV with academic records",
+      "2 reference letters",
+      "Cover letter / motivation statement",
+      "Ranked choice of 3 host groups"
+    ],
+    "english_test": "Not required (high level of English expected)",
+    "official_url": "https://www.bsc.es/join-us/excellence-career-opportunities/bsc-international-summer-hpc-internship-programme",
+    "source_urls": [
+      "https://ewebapps.bsc.es/calls/call/10"
+    ],
+    "verified": false,
+    "fit": "medium",
+    "fit_note": "HPC/AI/CS research open to any nationality, but the degree must not be conferred during the internship and a university agreement is required - check whether UET confers the degree after the summer; stipend modest and travel not covered.",
+    "pakistan_eligible": true,
+    "tags": [
+      "HPC",
+      "Computer Science",
+      "AI",
+      "Undergraduate",
+      "Spain"
+    ],
+    "language": {
+      "required": "no",
+      "when": "not_required",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "2023 call asks for a high level of English but lists no test certificate.",
+      "source": "https://ewebapps.bsc.es/calls/call/10"
+    },
+    "application_fee": {
+      "required": null,
+      "amount": null,
+      "waiver": "No fee mentioned in 2023 call.",
+      "source": "https://ewebapps.bsc.es/calls/call/10"
+    }
+  }
+]
