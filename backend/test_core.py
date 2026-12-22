@@ -49,4 +49,14 @@ assert slow_docs(mk(documents=["CV", "IELTS/TOEFL", "Signed agreement", "Degree 
 assert slow_docs(mk(documents=["IELTS", "Transcript"], language={"moi_accepted": True})) == ["Transcript"]
 from backend.remind import docs_line
 assert docs_line(mk(documents=["CV", "IELTS", "3 reference letters (academic)", "3 reference letters"])) == "3 reference letters, IELTS"
+from backend.remind import english, fee, closing_soon, RED, GREEN, AMBER
+e = mk(language={"required": "yes", "when": "at_application", "tests": ["IELTS", "TOEFL", "Duolingo"],
+                 "ielts": "6.5 overall (6.0 each)", "toefl": "90 iBT", "duolingo": "120", "moi_accepted": False})
+assert english(e) == ("IELTS 6.5 · TOEFL 90 · Duolingo 120 · test score needed by the deadline", RED)
+assert english(mk(language={"required": "yes", "when": "unknown", "tests": ["IELTS"], "ielts": "7.5"}))[0] == "IELTS 7.5 · timing not stated"
+assert english(mk(language={"required": "waivable", "moi_accepted": True}))[1] == GREEN
+assert fee(mk(application_fee={"required": True, "amount": "CAD 125 (online); CAD 150 paper"})) == ("Application fee: CAD 125", AMBER)
+assert fee(mk(application_fee={"required": False})) == ("Free to apply", GREEN)
+soon = closing_soon(items, next_up(items, 2, T), T)
+assert [s["id"] for s in soon] == ["med"]  # live, within 30 days, not low fit, not a twin, not already in top
 print("ok")
