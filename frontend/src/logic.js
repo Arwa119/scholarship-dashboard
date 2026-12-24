@@ -92,7 +92,8 @@ export function langHint(s) {
   if (L.duolingo) bits.push(`Duolingo ${String(L.duolingo).match(/\d+/)?.[0] ?? L.duolingo}`)
   if (L.when === 'after_selection') bits.push('test can follow the offer')
   else if (L.when === 'at_application' && L.moi_accepted !== true) bits.push('test score needed by the deadline')
-  if (!bits.length && tests.length) bits.push(`${tests.slice(0, 2).join(' / ')} required`)
+  const named = [...tests.filter((t) => L[t.toLowerCase()]), ...tests.filter((t) => !L[t.toLowerCase()])] // tests with a stated score first
+  if (!bits.length && tests.length) bits.push(`${named.slice(0, 2).join(' / ')} required`)
   return bits.join(', ') || 'Language rules: check the official page'
 }
 

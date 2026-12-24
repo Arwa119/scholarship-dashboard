@@ -37,9 +37,12 @@ def docs_line(s):
     return ", ".join(docs[:4])
 
 
-def score(v):
-    m = re.search(r"\d+(\.\d+)?", str(v or ""))
-    return m.group() if m else None
+def score(v, test=""):
+    """First real score in the text; CEFR levels like 'B2' are not scores. New-scale TOEFL (1-6) gets '/6'."""
+    m = re.search(r"(?<![A-Za-z\d.])\d+(\.\d+)?", str(v or ""))
+    if not m:
+        return None
+    return m.group() + "/6" if test == "toefl" and float(m.group()) <= 6 else m.group()
 
 
 def english(s):
@@ -47,8 +50,8 @@ def english(s):
     L = s.get("language") or {}
     if L.get("taught_in") or L.get("required") == "no":
         return lang_hint(s), GREEN
-    scores = [f"{k} {score(L.get(f))}" for k, f in (("IELTS", "ielts"), ("TOEFL", "toefl"), ("Duolingo", "duolingo"))
-              if score(L.get(f))]
+    scores = [f"{k} {score(L.get(f), f)}" for k, f in (("IELTS", "ielts"), ("TOEFL", "toefl"), ("Duolingo", "duolingo"))
+              if score(L.get(f), f)]
     hint = lang_hint(s)
     if scores:  # the scores already name the tests; keep only the timing / MOI part of the hint
         hint = re.sub(r"Duolingo [\d.]+(, )?", "", hint).strip(", ")
@@ -58,7 +61,8 @@ def english(s):
         return text, GREEN
     if L.get("when") == "after_selection":
         return text, AMBER
-    return text, RED if L.get("required") in ("yes", "waivable") else GREY
+    # red only when the official page says the score is due with the application
+    return text, RED if L.get("when") == "at_application" and L.get("required") in ("yes", "waivable") else GREY
 
 
 def fee(s):
@@ -94,12 +98,20 @@ def badge(text, colour):
 
 
 def closing_soon(all_items, top, today):
-    """Every other live deadline within SOON_DAYS days, so nothing urgent is missed."""
+    """Every other live deadline within SOON_DAYS days. High fit first, so the MAX_SOON cut never hides them;
+    the kept items are then shown in date order."""
     ids = {s["id"] for s in top}
-    return sorted((s for s in all_items
-                   if s["id"] not in ids and not s.get("same_application_as") and s.get("fit") in ("high", "medium")
-                   and status(s, today) in ("open", "closing", "upcoming", "estimated")
-                   and days_left(s, today) <= SOON_DAYS), key=lambda s: s["deadline"])
+    live = [s for s in all_items
+            if s["id"] not in ids and not s.get("same_application_as") and s.get("fit") in ("high", "medium")
+            and status(s, today) in ("open", "closing", "upcoming", "estimated")
+            and days_left(s, today) <= SOON_DAYS]
+    live.sort(key=lambda s: (s["fit"] != "high", s["deadline"]))
+    return sorted(live[:MAX_SOON], key=lambda s: s["deadline"]) + live[MAX_SOON:]
+
+
+def short_due(s):
+    text = ("~" if s.get("deadline_precision") == "estimated" else "") + date.fromisoformat(s["deadline"]).strftime("%d %b")
+    return text + ("" if s.get("verified") else " [unconfirmed]")
 
 
 def build(items, url, today=None, soon=()):
@@ -135,9 +147,9 @@ def build(items, url, today=None, soon=()):
             prep_html.append(f'<li style="margin:4px 0"><b>{escape(short(s["name"], 72))}</b>: {escape(docs_line(s))}</li>')
 
     soon = list(soon)
-    soon_txt = [f"- {date.fromisoformat(s['deadline']).strftime('%d %b')} · {short(s['name'], 60)} ({s.get('country', '')})"
+    soon_txt = [f"- {short_due(s)} · {short(s['name'], 60)} ({s.get('country', '')})"
                 f" · {fee(s)[0]} · English: {english(s)[0]}" for s in soon[:MAX_SOON]]
-    soon_html = [f'<li style="margin:6px 0"><b>{date.fromisoformat(s["deadline"]).strftime("%d %b")}</b> &middot; '
+    soon_html = [f'<li style="margin:6px 0"><b>{escape(short_due(s))}</b> &middot; '
                  f'<a href="{escape(s["official_url"])}" style="color:#1d2a3a">{escape(short(s["name"], 60))}</a> '
                  f'<span style="color:#6b6557">({escape(s.get("country", ""))})</span><br>'
                  f'{badge(fee(s)[0], fee(s)[1])}{badge("English: " + english(s)[0], english(s)[1])}</li>' for s in soon[:MAX_SOON]]
@@ -157,7 +169,7 @@ def build(items, url, today=None, soon=()):
     link = f'<a href="{escape(url)}" style="color:#2f5d50">Open the dashboard</a> for eligibility and the full checklist. ' if url else ""
     legend = ('Badges: <span style="color:#9b2c1a">red</span> = test score needed by the deadline, '
               '<span style="color:#7a4f00">amber</span> = fee to pay or test can follow the offer, '
-              '<span style="color:#1f5c45">green</span> = free / no test / English-medium letter accepted. ')
+              '<span style="color:#1f5c45">green</span> = free / no test / English-medium letter accepted, grey = not stated on the official page. ')
     html = ('<div style="font-family:Georgia,serif;max-width:600px;margin:auto;color:#1d2a3a">'
             '<p style="font-size:15px">Good morning! Here is what to work on next:</p>'
             f'<table style="width:100%;border-collapse:collapse;font-family:Arial,sans-serif">{"".join(rows)}</table>'

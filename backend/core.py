@@ -89,7 +89,8 @@ def lang_hint(s):
     elif L.get("when") == "at_application" and L.get("moi_accepted") is not True:
         bits.append("test score needed by the deadline")
     if not bits and tests:
-        bits.append(" / ".join(tests[:2]) + " required")
+        named = sorted(tests, key=lambda t: not L.get(t.lower()))  # tests with a stated score first
+        bits.append(" / ".join(named[:2]) + " required")
     return ", ".join(bits) or "Language rules: check the official page"
 
 

@@ -42,7 +42,7 @@ export default function Countries() {
     <section aria-labelledby="ctry-h">
       <header className="masthead masthead-single">
         <div>
-          <p className="eyebrow">Funded master’s by emailing professors · {all.length} countries · checked {data.generated}</p>
+          <p className="eyebrow">Funded master’s by emailing professors · {all.length} countries · checked {new Date(data.generated + 'T00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}</p>
           <h1 id="ctry-h">Where cold emails work</h1>
           <p className="sub">
             Countries where a professor can fund your master’s (research or teaching assistantship, or an acceptance letter that unlocks a scholarship),

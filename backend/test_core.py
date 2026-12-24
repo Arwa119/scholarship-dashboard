@@ -59,4 +59,11 @@ assert fee(mk(application_fee={"required": True, "amount": "CAD 125 (online); CA
 assert fee(mk(application_fee={"required": False})) == ("Free to apply", GREEN)
 soon = closing_soon(items, next_up(items, 2, T), T)
 assert [s["id"] for s in soon] == ["med"]  # live, within 30 days, not low fit, not a twin, not already in top
+from backend.remind import score, short_due, GREY
+assert score("B2") is None and score("6.5 overall (6.0 each)") == "6.5" and score("4.5 new scale", "toefl") == "4.5/6" and score("90 iBT", "toefl") == "90"
+assert english(mk(language={"required": "yes", "when": "unknown", "tests": ["IELTS"], "ielts": "7.5"}))[1] == GREY
+assert short_due(mk(deadline="2027-01-20", deadline_precision="estimated", verified=False)) == "~20 Jan [unconfirmed]"
+many = [mk(id=f"m{i}", deadline=f"2027-01-{i + 1:02d}", deadline_precision="exact", fit="medium") for i in range(20)] +        [mk(id="hi", deadline="2027-01-18", deadline_precision="exact", fit="high")]
+assert "hi" in [s["id"] for s in closing_soon(many, [], T)[:15]]  # high fit is never cut off
+assert lang_hint(mk(language={"required": "yes", "when": "unknown", "tests": ["IELTS", "Cambridge", "TOEFL"], "ielts": "7.5", "toefl": "110"})) == "IELTS / TOEFL required"
 print("ok")

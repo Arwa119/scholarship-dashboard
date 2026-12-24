@@ -66,6 +66,7 @@ def main():
             s["country"] = ("Europe (multi-country)" if s["category"] == "erasmus"
                             else "Multiple countries" if c.startswith(("Multiple", "Varies", "UK, USA"))
                             else c.split(" (")[0].strip())
+            s["country"] = {"Turkey": "Türkiye", "Turkiye": "Türkiye"}.get(s["country"], s["country"])
             pos = index.get(s["id"], index.get(norm(s["name"])))
             if pos is not None:
                 # two agents covered the same programme: keep the verified copy

@@ -73,7 +73,7 @@ function Language({ s }) {
       {L.required !== 'no' && (
         <p className="scores">
           {score('ielts', 'IELTS')}{score('toefl', 'TOEFL')}
-          {L.duolingo ? score('duolingo', 'Duolingo') : <span className="score no"><b>Duolingo</b> {detNo ? 'not accepted' : 'not listed'}</span>}
+          {L.duolingo ? score('duolingo', 'Duolingo') : tests.includes('Duolingo') ? <span className="score"><b>Duolingo</b> accepted (no minimum stated)</span> : <span className="score no"><b>Duolingo</b> {detNo ? 'not accepted' : 'not listed'}</span>}
           {tests.filter((t) => !['IELTS', 'TOEFL', 'Duolingo', 'MOI'].includes(t)).map((t) => <span key={t} className="score"><b>{t}</b> accepted</span>)}
         </p>
       )}
@@ -228,7 +228,7 @@ export default function App() {
   const stats = useMemo(() => {
     const by = (k) => all.filter((s) => status(s) === k).length
     return [
-      ['Closing in 30 days', by('closing')],
+      ['Closing in 30 days', all.filter((s) => s.fit !== 'low' && status(s) === 'closing').length],
       ['Open now', by('open')],
       ['High fit, still open', all.filter((s) => s.fit === 'high' && ['open', 'closing', 'upcoming'].includes(status(s))).length],
       ['Days to next deadline', top.length ? daysLeft(top[0]) : '–'],
