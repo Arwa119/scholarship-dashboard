@@ -1,0 +1,59 @@
+[
+ {
+  "id": "koc-kusrp-2027",
+  "name": "Koç University Summer Research Program (KUSRP) 2027",
+  "provider": "Koç University, Istanbul",
+  "category": "internship",
+  "country": "Turkey",
+  "levels": [
+   "Research"
+  ],
+  "funding": "Partial",
+  "funding_details": "No stipend. Accommodation may be provided subject to availability (Turkish page); free to apply.",
+  "deadline": null,
+  "deadline_precision": "unknown",
+  "opens": null,
+  "deadline_note": "2027 page is live but the deadline and project list are not published yet; programme runs July-August, at least 7 weeks.",
+  "eligibility": "Open to international undergraduate and graduate students; check whether recent graduates (June 2027) may participate.",
+  "documents": [
+   "Application form",
+   "CV",
+   "Transcript",
+   "2 professor recommendation letters",
+   "Statement of purpose",
+   "Photo",
+   "Passport"
+  ],
+  "english_test": "No test named on the programme page",
+  "official_url": "https://research.ku.edu.tr/research-outreach/summer-research/kusrp/",
+  "source_urls": [
+   "https://research.ku.edu.tr/research-outreach/summer-research/kusrp/"
+  ],
+  "verified": false,
+  "fit": "low",
+  "fit_note": "Research in Turkey at a top university, but unfunded (no stipend; housing only if available) - only worth it if you can cover travel and living costs.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Turkey",
+   "Summer research",
+   "AI"
+  ],
+  "language": {
+   "required": "unknown",
+   "when": "unknown",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "No English test named on the programme page.",
+   "source": "https://research.ku.edu.tr/research-outreach/summer-research/kusrp/"
+  },
+  "application_fee": {
+   "required": false,
+   "amount": null,
+   "waiver": "Free to apply",
+   "source": "https://research.ku.edu.tr/research-outreach/summer-research/kusrp/"
+  }
+ }
+]

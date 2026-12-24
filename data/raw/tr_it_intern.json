@@ -1,0 +1,117 @@
+[
+  {
+    "id": "wfp-internship-programme-hq-rome",
+    "name": "WFP Internship Programme (HQ Rome and other duty stations)",
+    "provider": "United Nations World Food Programme (WFP)",
+    "category": "internship",
+    "country": "Italy",
+    "levels": [
+      "Bachelor",
+      "Non-degree"
+    ],
+    "funding": "Partial",
+    "funding_details": "Monthly stipend up to USD 1,000 (amount depends on duty station), medical/accident insurance, and round-trip appointment and repatriation travel for nationals of developing economies studying in their home country; visa support.",
+    "deadline": null,
+    "deadline_precision": "rolling",
+    "opens": null,
+    "deadline_note": "No annual call: individual internship vacancies (2-8 months) are posted year-round on the WFP careers site with their own deadlines; HQ Rome posts include IT/data/technology divisions.",
+    "eligibility": "Currently enrolled in an undergraduate or graduate programme, or graduated within the last 6 months, and attended classes in the past 12 months; at least two years of undergraduate studies completed; fluent English. No nationality restriction stated; no immediate relatives working for WFP.",
+    "documents": [
+      "Online profile/CV on WFP careers portal",
+      "Proof of enrolment or degree (as requested in vacancy)",
+      "Motivation (per vacancy)"
+    ],
+    "english_test": "Not required (fluency in English required; no test named)",
+    "official_url": "https://www.wfp.org/careers/internships",
+    "source_urls": [
+      "https://www.wfp.org/careers/internships"
+    ],
+    "verified": false,
+    "fit": "medium",
+    "fit_note": "Funded and open to Pakistani final-year students or grads within 6 months of graduation (so usable summer-autumn 2027), but it is an operational UN internship, not CS research; pick Technology/data vacancies.",
+    "pakistan_eligible": true,
+    "tags": [
+      "UN",
+      "Internship",
+      "Data",
+      "IT",
+      "Humanitarian",
+      "Rolling"
+    ],
+    "language": {
+      "required": "no",
+      "when": "not_required",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Fluent English required; working knowledge of another UN language is an asset; no test score requested on the programme page.",
+      "source": "https://www.wfp.org/careers/internships"
+    },
+    "application_fee": {
+      "required": false,
+      "amount": null,
+      "waiver": "UN recruitment does not charge applicants; no fee mentioned on the internship page.",
+      "source": "https://www.wfp.org/careers/internships"
+    }
+  },
+  {
+    "id": "fao-internship-programme-rome",
+    "name": "FAO Internship Programme (HQ Rome and decentralized offices)",
+    "provider": "Food and Agriculture Organization of the United Nations (FAO)",
+    "category": "internship",
+    "country": "Italy",
+    "levels": [
+      "Bachelor",
+      "Non-degree"
+    ],
+    "funding": "Partial",
+    "funding_details": "Stipend in local currency not exceeding USD 700/month and medical coverage for service-incurred illness/injury; no travel or accommodation support.",
+    "deadline": null,
+    "deadline_precision": "rolling",
+    "opens": null,
+    "deadline_note": "Applications go to periodic 'Calls for Expression of Interest' on the FAO career portal; no fixed annual deadline; candidates must re-apply to new calls if not selected.",
+    "eligibility": "National of an FAO Member country (Pakistan is a member); enrolled in an undergraduate or graduate degree at application or a recent graduate; aged 21-30 at internship start; working knowledge of at least one FAO language (English suffices). Internship lasts 3-11 months.",
+    "documents": [
+      "Online application on FAO career portal",
+      "Motivation letter",
+      "Evidence of attendance at a recognized university"
+    ],
+    "english_test": "Not required (working knowledge of English or another FAO language)",
+    "official_url": "https://www.fao.org/employment/young-talent-programme/internship-programme/en/",
+    "source_urls": [
+      "https://www.fao.org/employment/young-talent-programme/internship-programme/en/",
+      "https://www.fao.org/employment/young-talent-programme/internship-programme/faqs/en"
+    ],
+    "verified": false,
+    "fit": "medium",
+    "fit_note": "Open to a Pakistani final-year student or recent grad and partly funded, but the USD 700 stipend will not cover Rome costs, no travel is paid, and roles are operational (look for statistics/data/IT units), not CS research.",
+    "pakistan_eligible": true,
+    "tags": [
+      "UN",
+      "Internship",
+      "Data",
+      "Statistics",
+      "Agriculture",
+      "Rolling"
+    ],
+    "language": {
+      "required": "no",
+      "when": "not_required",
+      "tests": [],
+      "ielts": null,
+      "toefl": null,
+      "duolingo": null,
+      "moi_accepted": null,
+      "note": "Working knowledge of at least one FAO official language required; a second is an asset; no test named on the programme pages.",
+      "source": "https://www.fao.org/employment/young-talent-programme/internship-programme/en/"
+    },
+    "application_fee": {
+      "required": false,
+      "amount": null,
+      "waiver": "No fee mentioned on programme page or FAQ.",
+      "source": "https://www.fao.org/employment/young-talent-programme/internship-programme/faqs/en"
+    }
+  }
+]

@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-24",
- "count": 339,
+ "count": 352,
  "scholarships": [
   {
    "id": "guelph-msc-computer-science-thesis",
@@ -64,7 +64,8 @@
     "moi_accepted": false,
     "note": "CS waiver only in exceptional cases for degrees from English-speaking countries (e.g. Canada/UK/USA/Australia) with committee approval; Duolingo 120 listed by Graduate Studies though some departments say it is no longer accepted - confirm; scores requested on post-submission checklist.",
     "source": "https://graduatestudies.uoguelph.ca/future/international/english"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "mcmaster-msc-computer-science-thesis",
@@ -128,7 +129,8 @@
     "moi_accepted": true,
     "note": "Engineering: applicants who completed a university degree whose official language of instruction is English are exempt (no country restriction stated); proof submitted as part of the application; Duolingo not listed (several McMaster grad units reject it); PTE 70 on how-to-apply page vs 63 on FAQ.",
     "source": "https://www.eng.mcmaster.ca/future-students/future-graduate-students/how-to-apply/faqs/"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "queens-msc-computing-research",
@@ -193,7 +195,8 @@
     "moi_accepted": true,
     "note": "SGSPA: exemption may be requested if within 12 months before application you completed at least one full year at a post-secondary institution with English as official language of instruction (no country restriction); scores needed for a complete application; department minimums may be higher.",
     "source": "https://www.queensu.ca/grad-postdoc/grad-studies/apply"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "western-msc-computer-science-thesis",
@@ -253,7 +256,8 @@
     "moi_accepted": false,
     "note": "CS dept lists only TOEFL/IELTS (SGPS generally accepts Duolingo 115 - confirm with CS); exemption only for 2+ years at English-speaking institution in a listed majority-English country, Pakistan not listed.",
     "source": "https://csd.uwo.ca/graduate/future/faq.html"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "ontario-tech-msc-computer-science",
@@ -314,7 +318,8 @@
     "moi_accepted": true,
     "note": "Also CAEL 70; Duolingo listed only for MBAI/MFDA/MITS/MEng etc., not MSc CS; exempt after 3+ years of full-time degree study taught and examined in English (no country list); applicants meeting ELP at application get first priority.",
     "source": "https://gradstudies.ontariotechu.ca/future_students/application_process_and_requirement/step%203/english-language-proficiency.php"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "carleton-mcs-computer-science-thesis",
@@ -344,7 +349,7 @@
    "source_urls": [
     "https://graduate.carleton.ca/apply-online/deadlines-2/graduate-program-deadlines/"
    ],
-   "verified": false,
+   "verified": true,
    "fit": "medium",
    "fit_note": "Strong CS/AI fit, but international funding is not guaranteed.",
    "pakistan_eligible": true,
@@ -376,7 +381,8 @@
     "moi_accepted": false,
     "note": "University-wide minimums (no CS-specific rule found); exemption only for degrees from listed English-speaking countries (Pakistan not listed) and MOI letters alone are not accepted; CAEL 70 also accepted; timing/conditional admission not stated.",
     "source": "https://graduate.carleton.ca/international/english-second-language/"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "uottawa-mcs-computer-science-thesis",
@@ -465,7 +471,7 @@
    "source_urls": [
     "https://www.trentu.ca/futurestudents/program/computer-science-msc"
    ],
-   "verified": false,
+   "verified": true,
    "fit": "medium",
    "fit_note": "Funded CS thesis MSc; smaller program, supervisor contact required.",
    "pakistan_eligible": true,
@@ -496,7 +502,8 @@
     "moi_accepted": true,
     "note": "2+ years at a university elsewhere where English is the main language of instruction may submit alternate proof (institution letter/transcript); results due in time for application deadline; Duolingo explicitly not accepted.",
     "source": "https://www.trentu.ca/graduatestudies/admissions/how-apply/international-applicants"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "algoma-msc-computer-science-thesis",
@@ -591,7 +598,7 @@
     "https://brocku.ca/mathematics-science/computer-science/programs/msc-program/msc-application/",
     "https://brocku.ca/admissions/deadlines/"
    ],
-   "verified": false,
+   "verified": true,
    "fit": "medium",
    "fit_note": "CS thesis MSc with funded assistantship and a new AI specialization.",
    "pakistan_eligible": true,
@@ -622,7 +629,8 @@
     "moi_accepted": null,
     "note": "Exempt only after 3+ years of study in an exempt country with English instruction; Pakistan's status on the list not confirmed (site blocks fetching); Duolingo not on graduate list.",
     "source": "https://brocku.ca/graduate-studies/future-students/international/english-language-proficiency/"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "laurentian-msc-computational-sciences",
@@ -700,9 +708,9 @@
    "funding": "Varies",
    "funding_details": "University states funding cannot be guaranteed; scholarships, GAs and faculty research scholarships based on merit/need.",
    "deadline": "2027-02-01",
-   "deadline_precision": "estimated",
+   "deadline_precision": "rolling",
    "opens": null,
-   "deadline_note": "Program page shows Fall 2027 'Open' but no international Fall date; Lakehead recommends applying by 1 Feb for Fall and accepts on a continuing basis. Confirm with Faculty of Graduate Studies.",
+   "deadline_note": "Lakehead recommends a complete package by 1 Feb for a Fall start and accepts applications on a continual basis; Computer Science Fall 2027 listed as Open with no fixed international date. Apply by 1 Feb 2027.",
    "eligibility": "Bachelor's in CS or related field; three references required for Thesis and Thesis AI streams.",
    "documents": [
     "Transcript",
@@ -719,7 +727,7 @@
    "source_urls": [
     "https://www.lakeheadu.ca/programs/graduate/programs/masters/computer-science"
    ],
-   "verified": false,
+   "verified": true,
    "fit": "medium",
    "fit_note": "CS thesis MSc with an AI stream, but funding is not guaranteed.",
    "pakistan_eligible": true,
@@ -752,7 +760,8 @@
     "moi_accepted": true,
     "note": "Official Registrar-signed letter confirming 3+ years English-medium undergraduate degree accepted (no country restriction); CAEL 60 also accepted.",
     "source": "https://www.lakeheadu.ca/programs/graduate/Graduate-english-requirements"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "tmu-masc-electrical-computer-engineering",
@@ -1121,7 +1130,8 @@
     "note": "French-language programme: no English requirement; French proof (DALF/DELF/TCF/TEF B2) required unless degree from a francophone university.",
     "source": "https://etudier.uqo.ca/programmes/3097",
     "taught_in": "French"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "concordia-mcompsc-computer-science-thesis",
@@ -1183,7 +1193,8 @@
     "moi_accepted": null,
     "note": "Exemption only for 3+ years at a university in a listed country where English is the primary language (list on separate page, Pakistan not confirmed); proof required prior to admission, timing vs deadline not stated.",
     "source": "https://www.concordia.ca/admissions/graduate/requirements/english-language-proficiency.html"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "hec-msc-data-science-business-analytics-thesis",
@@ -1212,7 +1223,7 @@
    "source_urls": [
     "https://www.hec.ca/en/programs/masters/master-data-science-and-business-analytics"
    ],
-   "verified": false,
+   "verified": true,
    "fit": "medium",
    "fit_note": "Data science thesis option in a business school, adjacent to CS, with unguaranteed funding.",
    "pakistan_eligible": true,
@@ -1244,7 +1255,8 @@
     "moi_accepted": true,
     "note": "Intermediate-advanced English required unless e.g. 60 credits completed at an English-language university (no country restriction stated; confirm UET counts); proof uploaded within 5 business days after submitting the application; Duolingo not listed; TOEIC/Cambridge FCE 160 also accepted.",
     "source": "https://www.hec.ca/en/programs/admission/language-requirements"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "mcgill-msc-computer-science-thesis",
@@ -1337,7 +1349,7 @@
     "https://www.polymtl.ca/admission/etudes-superieures/dates-limites-de-reception-des-demandes-dadmission",
     "https://www.polymtl.ca/aide-financiere/bourses/exemption-des-droits-de-scolarite-majores-maitrise"
    ],
-   "verified": false,
+   "verified": true,
    "fit": "medium",
    "fit_note": "Computer engineering research master's, but in French and dependent on a supervisor.",
    "pakistan_eligible": true,
@@ -1368,7 +1380,8 @@
     "moi_accepted": null,
     "note": "Test in French (TFI 605) or English required; file not assessed without official final results, no conditional admission; exemption for degrees from an anglophone education system recognised by Polytechnique (Pakistan status unknown); English-route admits must pass a French course to graduate. Read via official-domain search snippet.",
     "source": "https://www.polymtl.ca/admission/etudes-superieures/conditions-dadmission/5-exigences-linguistiques/51-exigences-linguistiques-pour-le-doctorat-et-la-maitrise-recherche"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "udem-maitrise-informatique",
@@ -1426,7 +1439,8 @@
     "note": "Programme page lists no English test; programme not on UdeM's list of graduate programmes with the new French requirement, though admissions may ask non-French-educated applicants for a French test case by case.",
     "source": "https://admission.umontreal.ca/programmes/maitrise-en-informatique/",
     "taught_in": "French"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "uqam-maitrise-informatique-memoire",
@@ -1482,7 +1496,8 @@
     "note": "Sufficient French required (French test/interview may be requested); English courses may be imposed only if technical-reading English is judged weak.",
     "source": "https://etudier.uqam.ca/programme?code=2283",
     "taught_in": "French"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "ets-maitrise-avec-memoire",
@@ -1541,7 +1556,8 @@
     "moi_accepted": true,
     "note": "Proof of French OR English; English route: TOEIC 725, TOEFL, IELTS, or a degree of 3+ years taught exclusively in English (no country restriction stated); English-route admits need a confirmed thesis supervisor and may need a French course to graduate.",
     "source": "https://www.etsmtl.ca/en/study-at-ets/registration/ets-language-policy-graduate-studies"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "laval-maitrise-informatique-memoire",
@@ -1600,7 +1616,8 @@
     "note": "Instruction is in French; knowledge of French/English is not an admission condition but French mastery is essential.",
     "source": "https://www.ulaval.ca/etudes/programmes/maitrise-en-informatique-avec-memoire",
     "taught_in": "French"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "inrs-maitrise-telecommunications",
@@ -1686,7 +1703,7 @@
    "source_urls": [
     "https://www.uqar.ca/programmes-formations-et-admission/admission/etudiant-es-etrangers/admission-pour-etudiants-internationaux/"
    ],
-   "verified": true,
+   "verified": false,
    "fit": "medium",
    "fit_note": "CS research master's, but in French and requires a supervisor first.",
    "pakistan_eligible": true,
@@ -1713,7 +1730,8 @@
     "note": "No English requirement; applicants who cannot prove French proficiency must submit a passing French test result before the file is reviewed, then sit an institutional French exam on arrival.",
     "source": "https://www.uqar.ca/etudes/etudier-a-l-uqar/programmes-d-etudes/3017",
     "taught_in": "French"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "uqac-maitrise-informatique-memoire",
@@ -1768,7 +1786,8 @@
     "note": "No language test listed for admission; French-language institution with optional French course for non-francophones.",
     "source": "https://www.uqac.ca/programme/3017-maitrise-en-informatique/",
     "taught_in": "French"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "sherbrooke-maitrise-informatique-recherche",
@@ -1798,7 +1817,7 @@
     "https://www.usherbrooke.ca/admission/programme/654/maitrise-en-informatique/",
     "https://www.usherbrooke.ca/admission/da/planifier-demande/dates-limites/2e-3e-cycles/personnes-candidates-internationales"
    ],
-   "verified": false,
+   "verified": true,
    "fit": "medium",
    "fit_note": "Strong CS/ML research master's, but taught in French and needs a supervisor first.",
    "pakistan_eligible": true,
@@ -1827,7 +1846,8 @@
     "note": "Taught mainly in French with French placement test; only the non-francophone cybersecurity track requires strong English via a UdeS language-centre assessment unless the diploma is from an English-language institution.",
     "source": "https://www.usherbrooke.ca/admission/programme/654/maitrise-en-informatique/",
     "taught_in": "French"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "bishops-msc-computer-science-thesis",
@@ -2077,7 +2097,8 @@
     "moi_accepted": false,
     "note": "Exemption requires degree in English from a listed English-primary country; Pakistan not on list; scores self-reported at application, official results verified later.",
     "source": "https://www.sfu.ca/gradstudies/apply/applying/english-language.html"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "ubco-msc-computer-science",
@@ -2141,7 +2162,8 @@
     "moi_accepted": true,
     "note": "Test required only for applicants from a university outside Canada where English is not the primary language of instruction (no country list); scores needed before an offer, unofficial upload with application.",
     "source": "https://gradstudies.ok.ubc.ca/how-to-apply/english-proficiency-requirements/"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "uvic-msc-computer-science",
@@ -2218,8 +2240,8 @@
    "funding_details": "No guaranteed funding found; typical support via supervisor grants, TA/RA positions and UNBC graduate awards.",
    "deadline": "2027-01-15",
    "deadline_precision": "exact",
-   "opens": null,
-   "deadline_note": "First deadline 15 Jan for September intake (page shows no year); international applicants strongly urged to meet it; later international deadline not fixed. Admission contingent on a faculty member agreeing to supervise, so contact supervisors first.",
+   "opens": "2026-10-01",
+   "deadline_note": "First deadline 15 Jan for September intake (applications open 1 Oct); first deadline guarantees consideration and entrance-award eligibility; international second deadline is set later per IRCC timelines. Admission contingent on a faculty member agreeing to supervise, so contact supervisors first.",
    "eligibility": "4-year bachelor's; admission contingent on finding a supervisor; at least 2 of 3 references must speak to research potential.",
    "documents": [
     "Online application",
@@ -2265,7 +2287,8 @@
     "moi_accepted": true,
     "note": "Pakistan is exempt only for degrees from named institutions, which include UET Lahore; tests otherwise expected with application (late results make the application late/incomplete and ineligible for awards).",
     "source": "https://www.unbc.ca/admissions/graduate/english-language-proficiency"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "ufv-msc-computer-science",
@@ -2453,7 +2476,8 @@
     "moi_accepted": true,
     "note": "Faculty of Science thresholds (also PTE 76, CAEL 70, Cambridge 180); FGS lets the program waive testing for a degree from a recognized institution where the language of instruction is English (discretionary); ELP must be met prior to admission.",
     "source": "https://calendar.ucalgary.ca/pages/AtZIGQMl4WHoCe2qWSTP"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "ualberta-msc-computing-science-thesis",
@@ -2580,7 +2604,8 @@
     "moi_accepted": true,
     "note": "UET Lahore is on the ELP exempt-universities list (degree completion required); ELP due by admission document deadline; conditional ELP offer via EAP possible with IELTS 6.0 each.",
     "source": "https://www.ulethbridge.ca/ross/admissions/grad/elr"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "usask-msc-computer-science-thesis",
@@ -2703,7 +2728,8 @@
     "moi_accepted": true,
     "note": "Exempt with a 4-year degree from an institution where English is the language of instruction; Regina's ELP list marks Pakistan 'No' but names UET Lahore (and LUMS, FAST, NED etc.) as qualifying; ELP is part of the complete application by the deadline.",
     "source": "https://www.uregina.ca/admissions/undergraduate/elp-list-by-country.html"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "umanitoba-msc-computer-science",
@@ -2765,7 +2791,8 @@
     "moi_accepted": false,
     "note": "Proof must be submitted with the application; exemption only for degrees from Canada or listed countries (Pakistan not listed, no MOI route); PTE 61, Cambridge C1/C2 180.",
     "source": "https://umanitoba.ca/graduate-studies/admissions/requirements"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "uwinnipeg-msc-applied-computer-science-society",
@@ -2826,7 +2853,8 @@
     "moi_accepted": false,
     "note": "Pakistan not on English Exempt Countries list; waivers only for Canadian study/residency; students not admitted until met (calendar says test within 2 years of filing application).",
     "source": "https://www.uwinnipeg.ca/future-student/docs/english-language-requirements-policy.pdf"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "dalhousie-mcsc-computer-science-thesis",
@@ -2903,7 +2931,7 @@
    "deadline": "2027-02-15",
    "deadline_precision": "exact",
    "opens": null,
-   "deadline_note": "UNVERIFIED: program page blocks automated fetching; official-domain search snippet gives 15 Feb for September start with StFX scholarship consideration, but the same page also mentions a 'Deadline to apply December 1' (unclear intake; if it applies, Fall 2027 is closed). Confirm with Graduate Coordinator.",
+   "deadline_note": "UNVERIFIED (stfx.ca blocks fetching, read via official-domain search snippet): apply by 15 Feb for September start for StFX scholarship consideration; the '1 December' on the page is the CGS-M scholarship deadline, not the programme deadline. Applications without a verifiable potential supervisor are incomplete and not reviewed. Confirm with the Graduate Coordinator.",
    "eligibility": "Strong 4-year CS degree with demonstrated scholarly potential; supervisor fit expected. Open to international applicants.",
    "documents": [
     "Online application",
@@ -2949,7 +2977,8 @@
     "moi_accepted": null,
     "note": "Per 2025-26 calendar and graduate admission page (site blocks fetching; read via official-domain search snippets); one newer programme page lists Duolingo 125 - confirm; results max 2 years old; CAEL 70 / PTE 60 also accepted.",
     "source": "https://www.stfx.ca/applications-admissions/admissions-information/admission-requirements/admission-requirements-2"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "acadia-msc-computer-science-thesis",
@@ -2982,7 +3011,7 @@
     "https://www2.acadiau.ca/academics/graduate/computer-science.html",
     "https://cs.acadiau.ca/grad_guide.html"
    ],
-   "verified": false,
+   "verified": true,
    "fit": "medium",
    "fit_note": "CS thesis MSc open to internationals, but funding is very limited and a supervisor must be secured first.",
    "pakistan_eligible": true,
@@ -3012,7 +3041,8 @@
     "moi_accepted": false,
     "note": "Requirement must be met at application for most programs, but MSc CS may give conditional admission to academically admissible applicants with a supervisor; Duolingo explicitly not accepted; no English-medium degree exemption listed; CAEL 70 also accepted.",
     "source": "https://www2.acadiau.ca/academics/graduate/computer-science.html"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "unb-mcs-computer-science-thesis",
@@ -3075,7 +3105,8 @@
     "moi_accepted": null,
     "note": "Applications are not reviewed until the language requirement is met and uploaded; SGS exempts 2+ years at an English-speaking institution in the last 5 years but CS page says the requirement will not be waived and Pakistan is not on the country list - confirm.",
     "source": "https://www.unb.ca/gradstudies/admissions/international.html"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "umoncton-msc-informatique",
@@ -3614,7 +3645,8 @@
     "amount": null,
     "waiver": "No fee mentioned; FAQ says HLFF covers hotel and meals for selected young researchers, travel grants available",
     "source": "https://www.heidelberg-laureate-forum.org/young-researchers/faq/"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "neurips-financial-assistance",
@@ -4062,7 +4094,8 @@
     "amount": null,
     "waiver": null,
     "source": "https://iclr.cc/Conferences/2026/FinancialAssistance"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "acm-w-conference-scholarship",
@@ -4117,7 +4150,8 @@
     "amount": null,
     "waiver": "Only an ACM web account needed; no fee mentioned",
     "source": "https://women.acm.org/scholarships/"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "csc-type-b-tianjin-university-high-level-postgraduate",
@@ -4397,6 +4431,679 @@
    "source_file": "china2"
   },
   {
+   "id": "csc-type-b-npu-northwestern-polytechnical",
+   "name": "Chinese Government Scholarship - University Program (Type B), Northwestern Polytechnical University",
+   "provider": "China Scholarship Council / Northwestern Polytechnical University (agency 10699)",
+   "category": "masters",
+   "country": "China",
+   "levels": [
+    "Masters",
+    "PhD"
+   ],
+   "funding": "Full",
+   "funding_details": "Full award covers tuition, dormitory, stipend CNY 3,000/month (master's) and medical insurance CNY 800/yr; partial awards also possible.",
+   "deadline": "2027-02-28",
+   "deadline_precision": "exact",
+   "opens": "2026-11-01",
+   "deadline_note": "Batch 1 closed 31 Dec 2026 17:00 GMT+8; batch 2 (final CSC) 1 Jan - 28 Feb 2027 17:00 GMT+8. Self-funded admission continues to 30 Apr 2027.",
+   "eligibility": "Master's applicants under 30 on 1 Sep 2027, bachelor's by 1 Sep 2027 (pre-graduation certificate accepted), average 80%+ for CSC applicants.",
+   "documents": [
+    "CSC application form (send CSC serial number to NPU)",
+    "Pre-graduation certificate and transcripts",
+    "Study plan (NPU template)",
+    "2 recommendation letters (assoc. prof+)",
+    "Physical Examination Form for Foreigners",
+    "Non-criminal record",
+    "IELTS/TOEFL/Duolingo/PTE score",
+    "Passport",
+    "Bank statement 5,000 USD",
+    "Supervisor acceptance letter (mandatory for Electronics & Information, Automation and some other schools; bonus point elsewhere)"
+   ],
+   "english_test": "IELTS 6.5 (no band below 5.5) / TOEFL 85 / Duolingo 120 / PTE 58; only native speakers exempt",
+   "official_url": "https://studyat.nwpu.edu.cn/info/1009/10571.htm",
+   "source_urls": [
+    "https://studyat.nwpu.edu.cn/info/1009/10571.htm",
+    "https://studyat.nwpu.edu.cn/info/1303/8791.htm"
+   ],
+   "verified": true,
+   "fit": "high",
+   "fit_note": "Full CSC with late Feb deadline and Duolingo accepted; under-30 rule fine; needs a test score (no MOI rule stated) - check 2027 major list for English-taught CS.",
+   "pakistan_eligible": true,
+   "tags": [
+    "CSC",
+    "Type B",
+    "China",
+    "Computer Science",
+    "Duolingo"
+   ],
+   "language": {
+    "required": "yes",
+    "when": "at_application",
+    "tests": [
+     "IELTS",
+     "TOEFL",
+     "Duolingo",
+     "PTE"
+    ],
+    "ielts": "6.5 overall (5.5 each)",
+    "toefl": "85",
+    "duolingo": "120",
+    "moi_accepted": null,
+    "note": "Only native English speakers are exempt; no MOI rule stated on the master's admission page.",
+    "source": "https://studyat.nwpu.edu.cn/info/1303/8791.htm"
+   },
+   "application_fee": {
+    "required": true,
+    "amount": "CNY 600",
+    "waiver": "Non-refundable, paid via online portal.",
+    "source": "https://studyat.nwpu.edu.cn/info/1303/8791.htm"
+   },
+   "source_file": "china2"
+  },
+  {
+   "id": "csc-cup-dalian-university-of-technology",
+   "name": "Chinese Government Scholarship - Chinese University Program, Dalian University of Technology",
+   "provider": "China Scholarship Council / Dalian University of Technology (agency 10141)",
+   "category": "masters",
+   "country": "China",
+   "levels": [
+    "Masters",
+    "PhD"
+   ],
+   "funding": "Full",
+   "funding_details": "Tuition exempt, free on-campus accommodation, CNY 3,000/month for master's, CSC comprehensive medical insurance; travel self-funded.",
+   "deadline": "2027-02-15",
+   "deadline_precision": "exact",
+   "opens": "2026-11-01",
+   "deadline_note": "Window 1 Nov 2026 - 15 Feb 2027 (20:00 Beijing per DUT site); CSC system agency 10141 plus DUT online system.",
+   "eligibility": "Non-Chinese citizens in good health; bachelor's degree and under 35 for master's.",
+   "documents": [
+    "CSC application form",
+    "Degree and transcripts",
+    "Study plan 1000+ words signed by DUT supervisor",
+    "Foreigner Physical Examination Form (English)",
+    "Non-criminal certificate (or signed No Criminal Record Commitment temporarily)",
+    "Language certificate or English-instruction certificate",
+    "Optional supervisor acceptance letter (template provided)",
+    "Recommendation letters"
+   ],
+   "english_test": "TOEFL 80 / IELTS 5.5 / Duolingo 100, or certificate that previous study was in English",
+   "official_url": "https://sie.dlut.edu.cn/English/Scholarship1/CSC_Scholarship/Chinese_University_Program.htm",
+   "source_urls": [
+    "https://sie.dlut.edu.cn/English/Scholarship1/CSC_Scholarship/Chinese_University_Program.htm"
+   ],
+   "verified": true,
+   "fit": "high",
+   "fit_note": "Full CSC, low language bar with MOI accepted; study plan must be signed by a DUT supervisor so contact one early; confirm CS is in Attachment 7 English-taught list.",
+   "pakistan_eligible": true,
+   "tags": [
+    "CSC",
+    "Type B",
+    "China",
+    "Computer Science",
+    "Software",
+    "MOI accepted",
+    "Duolingo"
+   ],
+   "language": {
+    "required": "waivable",
+    "when": "at_application",
+    "tests": [
+     "TOEFL",
+     "IELTS",
+     "Duolingo",
+     "MOI"
+    ],
+    "ielts": "5.5",
+    "toefl": "80",
+    "duolingo": "100",
+    "moi_accepted": true,
+    "note": "Certificate that previous study was in English accepted; otherwise department may test by interview.",
+    "source": "https://sie.dlut.edu.cn/English/Scholarship1/CSC_Scholarship/Chinese_University_Program.htm"
+   },
+   "application_fee": {
+    "required": null,
+    "amount": null,
+    "waiver": "Not stated on the CSC programme page.",
+    "source": "https://sie.dlut.edu.cn/English/Scholarship1/CSC_Scholarship/Chinese_University_Program.htm"
+   },
+   "source_file": "china2"
+  },
+  {
+   "id": "csc-high-level-postgraduate-beihang",
+   "name": "Chinese Government Scholarship - High-level Postgraduate Program (Type B), Beihang University",
+   "provider": "China Scholarship Council / Beihang University (agency 10006)",
+   "category": "masters",
+   "country": "China",
+   "levels": [
+    "Masters",
+    "PhD"
+   ],
+   "funding": "Full",
+   "funding_details": "Tuition, free dormitory or accommodation subsidy, stipend (CSC master's rate CNY 3,000/month) and comprehensive medical insurance; travel not covered.",
+   "deadline": "2027-01-22",
+   "deadline_precision": "exact",
+   "opens": "2026-11-01",
+   "deadline_note": "Three batches: 25 Nov 2026, 28 Dec 2026, 22 Jan 2027 (final). Apply in both Beihang online system and CSC system. Self-funded admission open to 30 May 2027.",
+   "eligibility": "Non-Chinese citizens in good health, bachelor's holders under 35 for master's; final-year students submit proof of student status with expected graduation date.",
+   "documents": [
+    "CSC application form",
+    "Supervisor acceptance (pre-admission) letter on Beihang form",
+    "Study plan 1000+ words signed by supervisor",
+    "Notarized diploma/student-status proof and sealed transcripts",
+    "2 recommendation letters",
+    "Foreigner Physical Examination Form",
+    "Non-criminal record",
+    "IELTS/TOEFL/Duolingo",
+    "Resume",
+    "Integrity commitment letter",
+    "Application fee receipt"
+   ],
+   "english_test": "IELTS 6.0 Academic / TOEFL 90 / Duolingo 105 (GRE recommended)",
+   "official_url": "https://is.buaa.edu.cn/en/info/1416/3091.htm",
+   "source_urls": [
+    "https://is.buaa.edu.cn/en/info/1416/3091.htm",
+    "https://is.buaa.edu.cn/en/lxsq/yjs/ssyjs.htm"
+   ],
+   "verified": true,
+   "fit": "high",
+   "fit_note": "English-taught Computer Science and Technology and Software Engineering master's; needs supervisor letter and a test score by 22 Jan 2027 - tight.",
+   "pakistan_eligible": true,
+   "tags": [
+    "CSC",
+    "Type B",
+    "China",
+    "Computer Science",
+    "Software Engineering",
+    "AI",
+    "Professor letter required",
+    "Duolingo"
+   ],
+   "language": {
+    "required": "yes",
+    "when": "at_application",
+    "tests": [
+     "IELTS",
+     "TOEFL",
+     "Duolingo"
+    ],
+    "ielts": "6.0 Academic",
+    "toefl": "90",
+    "duolingo": "105",
+    "moi_accepted": null,
+    "note": "No MOI waiver stated for English-taught programmes; scores must be within 2 years.",
+    "source": "https://is.buaa.edu.cn/en/info/1416/3091.htm"
+   },
+   "application_fee": {
+    "required": true,
+    "amount": "CNY 400",
+    "waiver": "Bank remittance only, non-refundable; Beihang fresh graduates exempt.",
+    "source": "https://is.buaa.edu.cn/en/info/1416/3091.htm"
+   },
+   "source_file": "china2"
+  },
+  {
+   "id": "csc-type-b-bit-beijing-institute-of-technology",
+   "name": "Chinese Government Scholarship - University Program (Type B), Beijing Institute of Technology",
+   "provider": "China Scholarship Council / Beijing Institute of Technology",
+   "category": "masters",
+   "country": "China",
+   "levels": [
+    "Masters",
+    "PhD"
+   ],
+   "funding": "Full",
+   "funding_details": "Tuition, free dormitory or subsidy, stipend CNY 3,000/month (master's), insurance CNY 800/yr. BIT International Student Scholarship (first prize = tuition+accommodation+stipend+insurance) is a fallback with 1 May 2027 deadline.",
+   "deadline": "2027-02-15",
+   "deadline_precision": "exact",
+   "opens": "2026-10-15",
+   "deadline_note": "Round 1: 15 Oct 2026 - 15 Feb 2027; round 2: 16 Feb - 15 Apr 2027. Beijing Govt Scholarship and BIT International Student Scholarship deadline 1 May 2027.",
+   "eligibility": "Bachelor's holders applying to BIT master's programmes (general CSC rules: non-Chinese, under 35 for master's).",
+   "documents": [
+    "CSC application form",
+    "BIT online application (apply.isc.bit.edu.cn)",
+    "Degree/transcripts",
+    "Study plan",
+    "Recommendation letters",
+    "Physical examination form",
+    "Non-criminal record",
+    "Language certificate"
+   ],
+   "english_test": "Unknown - not found on BIT's English pages during this check",
+   "official_url": "https://isc.bit.edu.cn/aboutbit/faq/b163461.htm",
+   "source_urls": [
+    "https://isc.bit.edu.cn/aboutbit/faq/b163461.htm",
+    "https://isc.bit.edu.cn/admissionsaid/Postgraduate/index.htm"
+   ],
+   "verified": true,
+   "fit": "medium",
+   "fit_note": "Full CSC with two rounds to April, Computer Science and Technology listed; English-taught status, language and document rules not confirmed.",
+   "pakistan_eligible": true,
+   "tags": [
+    "CSC",
+    "Type B",
+    "China",
+    "Computer Science",
+    "Cyberspace Security"
+   ],
+   "language": {
+    "required": "unknown",
+    "when": "unknown",
+    "tests": [],
+    "ielts": null,
+    "toefl": null,
+    "duolingo": null,
+    "moi_accepted": null,
+    "note": "BIT's 2027 master's language rule was not found on its English site; ask master_phd@bit.edu.cn.",
+    "source": "https://isc.bit.edu.cn/admissionsaid/Postgraduate/index.htm"
+   },
+   "application_fee": {
+    "required": null,
+    "amount": null,
+    "waiver": "Master's fee not confirmed (CNY 600 seen only for undergraduates).",
+    "source": "https://isc.bit.edu.cn/aboutbit/faq/b163461.htm"
+   },
+   "source_file": "china2"
+  },
+  {
+   "id": "csc-type-b-ustc-masters",
+   "name": "Chinese Government Scholarship (Type B) - USTC International Master's Programs",
+   "provider": "China Scholarship Council / University of Science and Technology of China",
+   "category": "masters",
+   "country": "China",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "Tuition waiver, comprehensive medical insurance, monthly living stipend (CSC master's rate CNY 3,000) and on-campus dorm or housing subsidy.",
+   "deadline": "2027-01-20",
+   "deadline_precision": "exact",
+   "opens": "2026-10-25",
+   "deadline_note": "Type B window 25 Oct 2026 - 20 Jan 2027: apply on CSC Study in China site, print form, upload to USTC portal and select Type B. USTC Scholarship (Type C) and CAS-ANSO (Type A) run to 28 Feb 2027; you may apply to several types but hold only one.",
+   "eligibility": "Non-Chinese ordinary passport holders under 35 on 1 Sep 2027 with a bachelor's degree; expected graduates may submit a pre-graduation certificate confirming degree by July 2027.",
+   "documents": [
+    "CSC application form",
+    "Passport (valid to Sep 2028)",
+    "Study/research proposal 1000+ words",
+    "CV",
+    "Foreigner Physical Examination Form (within 6 months)",
+    "2 recommendation letters (with referee contacts)",
+    "IELTS/TOEFL",
+    "Notarized degree/pre-graduation certificate and transcripts",
+    "Certificate of No Criminal Record",
+    "Student-status proof"
+   ],
+   "english_test": "Valid IELTS or TOEFL report (no minimum stated on guide); native speakers exempt",
+   "official_url": "https://ic.ustc.edu.cn/?abroad=ustc-fellowship-for-masters-programs",
+   "source_urls": [
+    "https://ic.ustc.edu.cn/?abroad=ustc-fellowship-for-masters-programs",
+    "https://ic.ustc.edu.cn/?abroad=75"
+   ],
+   "verified": true,
+   "fit": "high",
+   "fit_note": "Top CS school (Computer Science and Technology open to internationals), no supervisor needed, full award; requires an IELTS/TOEFL score by 20 Jan 2027.",
+   "pakistan_eligible": true,
+   "tags": [
+    "CSC",
+    "Type B",
+    "China",
+    "Computer Science",
+    "AI",
+    "No professor letter needed"
+   ],
+   "language": {
+    "required": "yes",
+    "when": "at_application",
+    "tests": [
+     "IELTS",
+     "TOEFL"
+    ],
+    "ielts": null,
+    "toefl": null,
+    "duolingo": null,
+    "moi_accepted": null,
+    "note": "Guide asks for valid IELTS/TOEFL for English-taught programmes; only native English speakers exempt; no MOI or Duolingo mention.",
+    "source": "https://ic.ustc.edu.cn/?abroad=75"
+   },
+   "application_fee": {
+    "required": null,
+    "amount": null,
+    "waiver": "No fee mentioned on the admission guide or fellowship page.",
+    "source": "https://ic.ustc.edu.cn/?abroad=75"
+   },
+   "source_file": "china2"
+  },
+  {
+   "id": "ustc-scholarship-type-c-masters",
+   "name": "USTC Scholarship (Type C, Level A) for International Master's Programs",
+   "provider": "University of Science and Technology of China",
+   "category": "masters",
+   "country": "China",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Varies",
+   "funding_details": "Level A: tuition waiver, medical insurance, monthly stipend and dorm/housing subsidy (same as CSC); Level B: tuition waiver only.",
+   "deadline": "2027-02-28",
+   "deadline_precision": "exact",
+   "opens": "2026-11-17",
+   "deadline_note": "Type C window 17 Nov 2026 - 28 Feb 2027 via USTC online system only (no CSC form). Overall admission window to 31 Mar 2027.",
+   "eligibility": "Under 35 on 1 Sep 2027, bachelor's (or pre-graduation certificate for July 2027 graduates), meets USTC master's admission rules; one scholarship only.",
+   "documents": [
+    "Passport",
+    "Study/research proposal 1000+ words",
+    "CV",
+    "Foreigner Physical Examination Form",
+    "2 recommendation letters",
+    "IELTS/TOEFL",
+    "Notarized degree/pre-graduation certificate and transcripts",
+    "Certificate of No Criminal Record"
+   ],
+   "english_test": "Valid IELTS or TOEFL report; native speakers exempt",
+   "official_url": "https://ic.ustc.edu.cn/?abroad=ustc-fellowship-for-masters-programs",
+   "source_urls": [
+    "https://ic.ustc.edu.cn/?abroad=ustc-fellowship-for-masters-programs",
+    "https://ic.ustc.edu.cn/?abroad=75"
+   ],
+   "verified": true,
+   "fit": "high",
+   "fit_note": "Later fallback to USTC CSC with no supervisor needed; only Level A is fully funded.",
+   "pakistan_eligible": true,
+   "tags": [
+    "University scholarship",
+    "China",
+    "Computer Science",
+    "AI",
+    "No professor letter needed"
+   ],
+   "language": {
+    "required": "yes",
+    "when": "at_application",
+    "tests": [
+     "IELTS",
+     "TOEFL"
+    ],
+    "ielts": null,
+    "toefl": null,
+    "duolingo": null,
+    "moi_accepted": null,
+    "note": "IELTS/TOEFL evidence required for English-taught programmes; no MOI waiver stated.",
+    "source": "https://ic.ustc.edu.cn/?abroad=75"
+   },
+   "application_fee": {
+    "required": null,
+    "amount": null,
+    "waiver": "Not stated.",
+    "source": "https://ic.ustc.edu.cn/?abroad=75"
+   },
+   "source_file": "china2"
+  },
+  {
+   "id": "csc-type-b-sjtu-university-route",
+   "name": "Chinese Government Scholarship via SJTU (University route, Type B) - International Master's 2027",
+   "provider": "China Scholarship Council / Shanghai Jiao Tong University",
+   "category": "masters",
+   "country": "China",
+   "levels": [
+    "Masters",
+    "PhD"
+   ],
+   "funding": "Full",
+   "funding_details": "CSC full scholarship: tuition, accommodation, stipend (master's CNY 3,000/month) and medical insurance. Non-nominated applicants are auto-considered for Shanghai Govt / SJTU scholarships (31 Mar 2027).",
+   "deadline": "2027-02-15",
+   "deadline_precision": "exact",
+   "opens": "2026-11-05",
+   "deadline_note": "First CSC round closed 15 Dec 2026; final CSC deadline through the university 15 Feb 2027 (Beijing time). Shanghai Govt/SJTU scholarships 31 Mar 2027; self-funded 31 May 2027.",
+   "eligibility": "Non-Chinese ordinary passport holders, master's applicants no older than 35, bachelor's-equivalent degree; final-year students may apply with expected-graduation certificate.",
+   "documents": [
+    "Bachelor's certificate or expected-graduation certificate",
+    "CSCSE degree verification report (after graduation)",
+    "Transcripts and GPA statement",
+    "Language proof",
+    "Passport (valid 12 months from enrolment)",
+    "ID photo",
+    "2 recommendation letters",
+    "Letter of Intent for Supervision (required for School of Computer Science master's)"
+   ],
+   "english_test": "Per SJTU language requirements document; SJTU graduate pages cite IELTS 6.0 (5.5 each) / TOEFL 85-90",
+   "official_url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/268",
+   "source_urls": [
+    "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/268",
+    "https://gc.sjtu.edu.cn/?p=69963"
+   ],
+   "verified": true,
+   "fit": "high",
+   "fit_note": "Elite CS school; School of Computer Science requires a supervisor Letter of Intent - cold-email early; language document not fully read.",
+   "pakistan_eligible": true,
+   "tags": [
+    "CSC",
+    "Type B",
+    "China",
+    "Computer Science",
+    "AI",
+    "Professor letter required"
+   ],
+   "language": {
+    "required": "yes",
+    "when": "at_application",
+    "tests": [
+     "IELTS",
+     "TOEFL"
+    ],
+    "ielts": "6.0 overall (5.5 each) - per SJTU graduate page, confirm in 2027 language PDF",
+    "toefl": "85-90 iBT (pre-2026 scale) - confirm",
+    "duolingo": null,
+    "moi_accepted": null,
+    "note": "Exemption listed only for recognized English-speaking countries; MOI acceptance not confirmed.",
+    "source": "https://gc.sjtu.edu.cn/?p=69963"
+   },
+   "application_fee": {
+    "required": true,
+    "amount": "CNY 800",
+    "waiver": "Non-refundable.",
+    "source": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/268"
+   },
+   "source_file": "china2"
+  },
+  {
+   "id": "csc-high-level-postgraduate-cug-wuhan",
+   "name": "Chinese Government Scholarship - High Level Postgraduate Program, China University of Geosciences (Wuhan)",
+   "provider": "China Scholarship Council / China University of Geosciences, Wuhan (code 10491)",
+   "category": "masters",
+   "country": "China",
+   "levels": [
+    "Masters",
+    "PhD"
+   ],
+   "funding": "Full",
+   "funding_details": "Full tuition waiver, on-campus accommodation waived, stipend CNY 3,000/month (master's), insurance subsidy CNY 800/yr.",
+   "deadline": "2027-02-28",
+   "deadline_precision": "exact",
+   "opens": "2026-10-16",
+   "deadline_note": "Apply only via the CSC portal (Type B, code 10491), 16 Oct 2026 - 28 Feb 2027; no separate CUG portal.",
+   "eligibility": "Non-Chinese passport holders, GPA above 3.5/4.0 (~85%), bachelor's degree and under 35 for master's.",
+   "documents": [
+    "CSC application form",
+    "CUG Supervisor's Recommendation Form signed by intended supervisor",
+    "Degree and transcripts",
+    "Physical examination form (within 6 months)",
+    "Non-criminal record (within 6 months)",
+    "IELTS/TOEFL/Duolingo or English MOI proof",
+    "Study plan",
+    "Recommendation letters"
+   ],
+   "english_test": "IELTS 6.0 / TOEFL iBT 80 / Duolingo or English medium-of-instruction proof",
+   "official_url": "https://eniec.cug.edu.cn/Scholarships/Chinese_Government_Scholarships/High_Level_Postgraduate_Program.htm",
+   "source_urls": [
+    "https://eniec.cug.edu.cn/Scholarships/Chinese_Government_Scholarships/High_Level_Postgraduate_Program.htm"
+   ],
+   "verified": true,
+   "fit": "high",
+   "fit_note": "English-taught Computer Science and Technology master's, MOI accepted, no fee, GPA bar met; needs a supervisor's signed recommendation form.",
+   "pakistan_eligible": true,
+   "tags": [
+    "CSC",
+    "Type B",
+    "China",
+    "Computer Science",
+    "MOI accepted",
+    "No application fee"
+   ],
+   "language": {
+    "required": "waivable",
+    "when": "at_application",
+    "tests": [
+     "IELTS",
+     "TOEFL",
+     "Duolingo",
+     "MOI"
+    ],
+    "ielts": "6.0",
+    "toefl": "80 iBT",
+    "duolingo": null,
+    "moi_accepted": true,
+    "note": "Proof that the previous degree was taught in English accepted; Duolingo accepted but no minimum stated.",
+    "source": "https://eniec.cug.edu.cn/Scholarships/Chinese_Government_Scholarships/High_Level_Postgraduate_Program.htm"
+   },
+   "application_fee": {
+    "required": false,
+    "amount": null,
+    "waiver": "Page states there is no application fee.",
+    "source": "https://eniec.cug.edu.cn/Scholarships/Chinese_Government_Scholarships/High_Level_Postgraduate_Program.htm"
+   },
+   "source_file": "china2"
+  },
+  {
+   "id": "csc-high-level-postgraduate-ustb",
+   "name": "Chinese Government Scholarship - High-Level Postgraduate Program (Type B), University of Science and Technology Beijing",
+   "provider": "China Scholarship Council / USTB (code 10008)",
+   "category": "masters",
+   "country": "China",
+   "levels": [
+    "Masters",
+    "PhD"
+   ],
+   "funding": "Full",
+   "funding_details": "Tuition, accommodation, medical insurance and CNY 3,000/month living allowance for master's (2-3 years).",
+   "deadline": "2027-03-10",
+   "deadline_precision": "exact",
+   "opens": "2026-11-01",
+   "deadline_note": "High-Level Postgraduate window 1 Nov 2026 - 10 Mar 2027; Silk Road programme expected Mar-Apr 2027.",
+   "eligibility": "Non-Chinese citizens in good health, bachelor's degree and under 35 for master's.",
+   "documents": [
+    "CSC application form",
+    "Passport",
+    "Transcripts and degree",
+    "2 recommendation letters",
+    "Personal statement 1000+ words",
+    "Health certificate",
+    "Non-criminal record",
+    "Financial guarantee commitment",
+    "Optional supervisor acceptance letter"
+   ],
+   "english_test": "IELTS 6.0 / TOEFL 80 or other official certificate",
+   "official_url": "https://iscen.ustb.edu.cn/Scholarships/5ed63217f45546b486b0d5a422e8dae9.htm",
+   "source_urls": [
+    "https://iscen.ustb.edu.cn/Scholarships/5ed63217f45546b486b0d5a422e8dae9.htm"
+   ],
+   "verified": true,
+   "fit": "medium",
+   "fit_note": "Late March deadline and supervisor letter optional, but English-taught CS/AI master's not confirmed on the page.",
+   "pakistan_eligible": true,
+   "tags": [
+    "CSC",
+    "Type B",
+    "China"
+   ],
+   "language": {
+    "required": "yes",
+    "when": "at_application",
+    "tests": [
+     "IELTS",
+     "TOEFL"
+    ],
+    "ielts": "6.0",
+    "toefl": "80",
+    "duolingo": null,
+    "moi_accepted": null,
+    "note": "Required if English is not the official language of home country; MOI not mentioned.",
+    "source": "https://iscen.ustb.edu.cn/Scholarships/5ed63217f45546b486b0d5a422e8dae9.htm"
+   },
+   "application_fee": {
+    "required": true,
+    "amount": null,
+    "waiver": "Type B fee is non-refundable; amount not stated.",
+    "source": "https://iscen.ustb.edu.cn/Scholarships/5ed63217f45546b486b0d5a422e8dae9.htm"
+   },
+   "source_file": "china2"
+  },
+  {
+   "id": "tsinghua-advanced-computing-masters-cgs",
+   "name": "Tsinghua University Master in Advanced Computing (English-taught) - Chinese Government Scholarship / Beijing Govt Scholarship",
+   "provider": "Tsinghua University, Department of Computer Science and Technology",
+   "category": "masters",
+   "country": "China",
+   "levels": [
+    "Masters",
+    "PhD"
+   ],
+   "funding": "Varies",
+   "funding_details": "Full CGS covers tuition (RMB 39,000/yr), dorm or subsidy, stipend and medical insurance; Beijing Govt Scholarship covers tuition + insurance for one year. Only pre-admitted students considered for CGS.",
+   "deadline": "2027-02-27",
+   "deadline_precision": "exact",
+   "opens": "2027-01-01",
+   "deadline_note": "Round 1 (recommended for CGS) closed 15 Dec 2026 17:00; round 2 runs 1 Jan - 27 Feb 2027 17:00 Beijing, CGS chances lower in round 2. Winter break 21 Jan - 17 Feb may delay verification.",
+   "eligibility": "Foreign nationals with a bachelor's obtained before Tsinghua's 2027 registration date; good health and character.",
+   "documents": [
+    "Personal statement (online)",
+    "Degree certificate + CSCSE authentication",
+    "Transcripts (GPA certificate if needed)",
+    "IELTS/TOEFL",
+    "2 recommendation letters (associate prof+)",
+    "Passport",
+    "Nationality status documents"
+   ],
+   "english_test": "IELTS 6.5 / TOEFL iBT 85 (pre-21 Jan 2026 scale)",
+   "official_url": "https://ac.cs.tsinghua.edu.cn/application.html",
+   "source_urls": [
+    "https://ac.cs.tsinghua.edu.cn/application.html",
+    "https://yz.tsinghua.edu.cn/en/info/1035/1581.htm"
+   ],
+   "verified": true,
+   "fit": "medium",
+   "fit_note": "Flagship English-taught CS master's, but the best CGS round has closed; round 2 gives admission with uncertain funding and needs IELTS 6.5.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Tsinghua",
+    "China",
+    "Computer Science",
+    "Advanced Computing",
+    "AI",
+    "CGS"
+   ],
+   "language": {
+    "required": "yes",
+    "when": "at_application",
+    "tests": [
+     "IELTS",
+     "TOEFL"
+    ],
+    "ielts": "6.5",
+    "toefl": "85 iBT",
+    "duolingo": null,
+    "moi_accepted": null,
+    "note": "Programme page lists no waiver (some other Tsinghua departments accept an English-taught degree certificate).",
+    "source": "https://ac.cs.tsinghua.edu.cn/application.html"
+   },
+   "application_fee": {
+    "required": true,
+    "amount": "RMB 800",
+    "waiver": "Non-refundable, cannot be covered by CGS.",
+    "source": "https://yz.tsinghua.edu.cn/en/info/1035/1581.htm"
+   },
+   "source_file": "china2"
+  },
+  {
    "id": "google-summer-of-code-2027",
    "name": "Google Summer of Code 2027 (GSoC)",
    "provider": "Google Open Source",
@@ -4511,7 +5218,8 @@
     "waiver": "No fee mentioned",
     "source": "https://www.outreachy.org/apply/"
    },
-   "source_file": "conf_fellow"
+   "source_file": "conf_fellow",
+   "last_checked": "2026-12-24"
   },
   {
    "id": "lfx-mentorship",
@@ -4525,10 +5233,10 @@
    ],
    "funding": "Partial",
    "funding_details": "Paid remote open-source mentorship (~3 months); stipend by country (PPP), Pakistan USD 1,500 total, paid in two instalments.",
-   "deadline": "2027-02-10",
-   "deadline_precision": "estimated",
-   "opens": "2027-01-26",
-   "deadline_note": "Three terms/year (Mar-May, Jun-Aug, Sep-Nov). CNCF Term 1 2026 applications ran 26 Jan-10 Feb 2026; 2027 Term 1 expected similar. Other LF programmes post their own windows on the LFX site.",
+   "deadline": "2027-02-16",
+   "deadline_precision": "exact",
+   "opens": "2027-02-03",
+   "deadline_note": "CNCF LFX 2027 Term 1 (Mar-May): mentee applications 3 Feb 00:00 UTC - 16 Feb 23:59 UTC 2027; selection 3-5 Mar; program 8 Mar - 28 May 2027. Term status 'Planning', so dates could shift. Other LF programmes post their own windows.",
    "eligibility": "18+ by programme start, eligible to work in country of residence, able to commit consistent hours; max 3 open applications; only one LFX mentorship per lifetime.",
    "documents": [
     "LFX profile",
@@ -4542,7 +5250,7 @@
     "https://mentorship.linuxfoundation.org/docs/mentees",
     "https://github.com/cncf/mentoring/blob/main/programs/lfx-mentorship/2026/01-Mar-May/README.md"
    ],
-   "verified": false,
+   "verified": true,
    "fit": "medium",
    "fit_note": "Open to Pakistanis and paid, but projects are mostly cloud/infra rather than ML research; stipend modest.",
    "pakistan_eligible": true,
@@ -4570,7 +5278,8 @@
     "waiver": "No fee mentioned",
     "source": "https://mentorship.linuxfoundation.org/docs/mentees"
    },
-   "source_file": "conf_fellow"
+   "source_file": "conf_fellow",
+   "last_checked": "2026-12-24"
   },
   {
    "id": "sigchi-gary-marsden-travel-awards",
@@ -4628,7 +5337,8 @@
     "waiver": "No application fee mentioned",
     "source": "https://sigchi.org/resources/gary-marsden-travel-awards"
    },
-   "source_file": "conf_fellow"
+   "source_file": "conf_fellow",
+   "last_checked": "2026-12-24"
   },
   {
    "id": "chi-2027-student-volunteers",
@@ -4684,7 +5394,8 @@
     "waiver": "No fee mentioned",
     "source": "https://chi2027.acm.org/2026/11/07/call-for-svs/"
    },
-   "source_file": "conf_fellow"
+   "source_file": "conf_fellow",
+   "last_checked": "2026-12-24"
   },
   {
    "id": "acl-2027-di-subsidies",
@@ -4921,7 +5632,8 @@
     "waiver": "No fee mentioned",
     "source": "https://2027.eacl.org/calls/d-i-subsidies/"
    },
-   "source_file": "conf_fellow"
+   "source_file": "conf_fellow",
+   "last_checked": "2026-12-24"
   },
   {
    "id": "naacl-2027-di-subsidies-volunteers",
@@ -5180,7 +5892,7 @@
     "Europass CV in English"
    ],
    "english_test": "IELTS 6.0 (5.5 each) / TOEFL iBT 79 / PTE 55 (51 each) / Cambridge B2 First 169 — at application; MOI not accepted; no Duolingo",
-   "official_url": "https://sustagri-em.eu/sites/sustagri-em/application-and-selection/how-to-apply.html",
+   "official_url": "https://sustagri-em.eu/sites/sustagri-em/application-and-selection/calendar.html",
    "source_urls": [
     "https://sustagri-em.eu/",
     "https://sustagri-em.eu/sites/sustagri-em/application-and-selection/calendar.html",
@@ -5220,7 +5932,8 @@
     "moi_accepted": false,
     "note": "Copy of certificate mandatory to apply (originals at registration); waiver only for UKBA majority-English-speaking country list (Pakistan not on it); no MOI route stated.",
     "source": "https://sustagri-em.eu/sites/sustagri-em/application-and-selection/how-to-apply.html"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "emjm-grenfin",
@@ -5285,7 +5998,8 @@
     "moi_accepted": false,
     "note": "B2 fulfilled during application phase; online tests accepted; exemption only for nationality/degree from USA, Canada, Australia, NZ, Ireland, UK; Duolingo not on recognised list.",
     "source": "https://assets.greening-energy-market-finance-emjm.eu/document/GrEnFIn___Language_Certificates_2026_2027_1791557055522_5968ba27a50b0671.pdf"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "emjm-europubhealth-plus",
@@ -5350,7 +6064,8 @@
     "moi_accepted": false,
     "note": "Applications not meeting the language criteria at submission are not considered; English-degree exemption limited to listed English-speaking countries, except pathway C which accepts an English-taught degree from any country.",
     "source": "https://www.europubhealth.org/admission-requirements/"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "emjm-replay-games",
@@ -5540,7 +6255,8 @@
     "moi_accepted": false,
     "note": "Certificate must be available by 15 Jan 2027 deadline; Duolingo, IELTS Online and PTE Online explicitly not accepted; MOI statement alone not sufficient, exemption only for listed countries (Pakistan not listed).",
     "source": "https://www.gem-msc.eu/apply-to-gem/admission-and-eligibility/"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "emjm-cyber",
@@ -5599,7 +6315,8 @@
     "moi_accepted": null,
     "note": "Official site cyber-t.eu refused connections during check; secondary sources say certified B2 (IELTS/TOEFL) - unverified.",
     "source": "https://www.cyber-t.eu/eligibility-requirements/"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "emjm-europhotonics",
@@ -5805,7 +6522,8 @@
     "moi_accepted": true,
     "note": "Certificate max 4 years old or official MOI certificate for 1+ year of English-taught study (no country restriction); required documents by 17 Feb 2027; Italian visa may require a B2 certificate.",
     "source": "https://www.intermaths.eu/apply"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "emjm-digicrea",
@@ -5874,7 +6592,8 @@
     "moi_accepted": true,
     "note": "B2 minimum (C1 recommended); degrees taught 100% in English accepted via university letter, diploma mention or official MOI document; Duolingo explicitly not accepted; TOEIC 650 also accepted.",
     "source": "https://master-digicrea.univ-st-etienne.fr/en/join-digicrea/how-to-apply.html"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "emjm-eminent",
@@ -5941,7 +6660,8 @@
     "moi_accepted": false,
     "note": "Upper B2 from a test centre (no online home tests), max 3 years old at start of application phase; MOI certificates explicitly not sufficient; exemption only for degrees from EU/AU/CA/IE/NZ/UK/US/CH; Duolingo not listed.",
     "source": "https://eminent-master.eu/application-requirement/"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "emjm-carto",
@@ -6212,7 +6932,8 @@
     "moi_accepted": false,
     "note": "No other tests approved; English-medium exemption only for degrees from AU, CA, NZ, UK, US, CH or EU/EEA; TRF or test registration number required in the application.",
     "source": "https://www.master-ediss.eu/admission-requirements/"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "emjm-quanteem-plus",
@@ -6652,7 +7373,8 @@
     "moi_accepted": false,
     "note": "Scores must reach Aalto by 12 Jan 2027 or the application is rejected; English-medium degree exemption only for EU/EEA, AU, CA, NZ, SG, ZA, CH, UK, US; Duolingo explicitly not accepted.",
     "source": "https://www.unite-codas-master.eu/admission.html"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "em-geotech",
@@ -6738,7 +7460,7 @@
    "deadline": "2027-01-18",
    "deadline_precision": "exact",
    "opens": "2026-10-20",
-   "deadline_note": "Portal was offline after a ULB cybersecurity incident (17 Dec 2026) and the 18 Jan date could not be re-confirmed on 19 Dec; check the site. Grant (EACEA) applicants: 20 Oct 2026 - 18 Jan 2027, 11:00 UTC (strict); reference letters by 25 Jan 2027. Self-funded opens 1 Mar 2027; non-EU deadline 15 May 2027. ULB posted a cybersecurity incident on 17 Dec 2026 making the portal temporarily unavailable; check the status.",
+   "deadline_note": "Grant (EACEA) applicants: 20 Oct 2026 - 18 Jan 2027, 11:00 UTC (strict); reference letters by 25 Jan 2027. Portal was down after a ULB cybersecurity incident (17 Dec 2026) but access was restored on 23 Dec 2026. Self-funded opens 1 Mar 2027; non-EU deadline 15 May 2027.",
    "eligibility": "Bachelor's (180 ECTS) in Computer Science or equivalent from a university listed in WHED or the THE/ARWU/QS rankings; final-year students may apply (conditional acceptance). Expected prerequisites: databases/SQL, algorithms, probability and statistics, programming. Previous EMJM scholarship holders cannot get another.",
    "documents": [
     "Online application form",
@@ -6760,7 +7482,7 @@
     "https://deai.ulb.be/home/students/tuition-fees-scholarships/",
     "https://deai.ulb.be/files/application_manual_deai.pdf"
    ],
-   "verified": false,
+   "verified": true,
    "fit": "high",
    "fit_note": "CS/AI/data-engineering core; final-year students may apply and the English bar is low (IELTS 5.5).",
    "pakistan_eligible": true,
@@ -6797,7 +7519,8 @@
     "moi_accepted": true,
     "note": "B2 proof uploaded as mandatory attachment; official certificate from university that at least one previous degree was taught in English is accepted (test preferred); official TOEFL results may follow after deadline but a copy must be uploaded; Duolingo not listed.",
     "source": "https://deai.ulb.be/files/application_manual_deai.pdf"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "em-imaging",
@@ -6865,7 +7588,8 @@
     "moi_accepted": false,
     "note": "English-medium degree exempts only if from EU/EEA, CH, US, CA, UK, IE, AU or NZ; Pakistan not eligible; proof uploaded in round 1 (23 Nov 2026 - 12 Jan 2027). Duolingo not listed.",
     "source": "https://emjm-imaging.eu/application-and-admission/"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "em-imlex",
@@ -6935,7 +7659,8 @@
     "moi_accepted": false,
     "note": "Certificate is a compulsory enclosure (tests from 2 Dec 2024); English-taught degree waiver only for EU/EEA and listed countries, Pakistan not listed; Duolingo not accepted.",
     "source": "https://imlex.org/how-to-apply/admission-criteria/"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "em-eu4m",
@@ -7277,7 +8002,8 @@
     "moi_accepted": true,
     "note": "Certificate must be uploaded with the application; previous studies in English with an official university letter can usually be accepted (automatic only for AU/UK/US/NZ/ZA/CA); TOEIC 850 also accepted; Duolingo not listed.",
     "source": "https://www.smaccs.eu/admissions/admission-criteria/"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "em-aiss",
@@ -7344,7 +8070,8 @@
     "moi_accepted": false,
     "note": "Proof must be submitted by the 2 Feb 2027 deadline; English-medium exemption only for studies in US/CA/AU/NZ/UK/CH/EU-EEA; Duolingo not listed.",
     "source": "https://aissprogram.eu/application-procedure/"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "em-emai",
@@ -7448,7 +8175,7 @@
     "https://ipcv.eu/application-and-selection/application/",
     "https://ipcv.eu/application-and-selection/apply-now/"
    ],
-   "verified": true,
+   "verified": false,
    "fit": "high",
    "fit_note": "AI/computer-vision master for CS grads; she graduates before the summer 2027 cutoff and a UET MOI letter may replace the test.",
    "pakistan_eligible": true,
@@ -7481,7 +8208,8 @@
     "moi_accepted": true,
     "note": "B2 required; official statement from university that the entire Bachelor's was taught in English is accepted (no country restriction); must be attached in eMundus by the deadline; Duolingo not mentioned.",
     "source": "https://ipcv.eu/application-and-selection/application/"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "em-neurodata",
@@ -7616,7 +8344,8 @@
     "moi_accepted": true,
     "note": "B2 required; a university letter stating the diploma was taught in English and certifying the CEFR level is accepted; proof uploaded with the application (21 Oct 2026 - 7 Feb 2027).",
     "source": "https://master-photonics4security.eu/how/"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "em-multicom",
@@ -7750,7 +8479,8 @@
     "moi_accepted": true,
     "note": "Proof due by 10 June; sworn statement allowed if test not available by the application deadline; exempt if higher-education degree taught entirely in English. Site blocks fetching - read via search snippet of official page.",
     "source": "https://emsse.eu/admission-and-scholarships/admission/"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "em-maia",
@@ -7822,7 +8552,8 @@
     "moi_accepted": true,
     "note": "CEFR B2 minimum per FAQ table (PTE Academic 59, Cambridge B2 First); Duolingo and TOEFL Home Edition explicitly not accepted; English-taught bachelor satisfies it with an official university letter; documents due by deadline.",
     "source": "https://maiamaster.org/admission/faqs/"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "em-emmah",
@@ -7951,7 +8682,8 @@
     "moi_accepted": true,
     "note": "Studied in English = eligible with official confirmation letter from university; TOEIC 800 also accepted; no other test recognised (no Duolingo/PTE); results max 3 years old.",
     "source": "https://www.mathsdisc.eu/admission/how-to-apply/"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "em-microscom",
@@ -8271,7 +9003,8 @@
     "moi_accepted": true,
     "note": "B2 certificate per the Call; waived with proof of 1+ year study in an English-language school/university (no country restriction stated); if not yet tested, submit a note with intended test date and send results before selection results.",
     "source": "https://emmbiome.eu/requirements/"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "cas-anso-scholarship-masters",
@@ -8340,7 +9073,8 @@
     "amount": null,
     "waiver": "ANSO scholarship coverage includes an 'Application fee waiver' (UCAS/USTC admission fee) for awardees; fee amount for non-awardees not stated",
     "source": "https://www.anso.org.cn/programmes/talent/scholarship/"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "csc-chinese-university-program-type-b",
@@ -8377,7 +9111,7 @@
     "https://english.ucas.ac.cn/index.php/admission/international-students/financial-aid/6824-call-for-2027-chinese-government-scholarship-for-international-students-to-study-at-ucas",
     "https://english.ucas.ac.cn/index.php/admission/international-students/notice/6821-call-for-2027-master-s-doctoral-degree-programs-for-international-students"
    ],
-   "verified": false,
+   "verified": true,
    "fit": "high",
    "fit_note": "Fully funded English-taught CS/AI master's at many Chinese universities; Pakistanis apply directly, no HEC quota needed.",
    "pakistan_eligible": true,
@@ -8408,7 +9142,8 @@
     "amount": null,
     "waiver": "CSC/CampusChina portal states no fee; host universities set their own admission fees (e.g. Fudan CNY 800 non-waivable in its call) - check the chosen university",
     "source": "https://www.campuschina.org/"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "malaysia-international-scholarship-mis",
@@ -8856,7 +9591,8 @@
     "amount": null,
     "waiver": null,
     "source": "https://education-in-russia.com/"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "morocco-amci-scholarship-hec",
@@ -9472,7 +10208,8 @@
     "waiver": null,
     "source": "https://apply.nthu.edu.tw/article/42-申請前須知"
    },
-   "source_file": "gov_apac"
+   "source_file": "gov_apac",
+   "last_checked": "2026-12-24"
   },
   {
    "id": "unimelb-melbourne-research-scholarship-mphil-eng-it",
@@ -9490,7 +10227,7 @@
    "deadline": "2027-01-17",
    "deadline_precision": "exact",
    "opens": null,
-   "deadline_note": "Engineering and IT rounds: Round 3 (Jul-Dec 2027 start) closes 17 Jan 2027, outcomes by 15 Mar; Round 4 closes 25 Apr 2027, outcomes by 18 Jun. Most awards in Rounds 1-3. Read via official-domain search snippet (site blocks bots).",
+   "deadline_note": "Engineering and IT 2027 scholarship rounds: Round 3 (Jul-Dec 2027 start) closes 17 Jan 2027, outcomes 15 Mar 2027; Round 4 closes 25 Apr 2027, outcomes 18 Jun 2027. Most awards in Rounds 1-3; only complete admission applications by the closing date are considered.",
    "eligibility": "International applicants eligible; automatic consideration when applying to the MPhil by the round date. Needs a research-intensive 4-year bachelor's (honours-equivalent) and supervisor alignment; degree must be completed before commencement (mid-2027 graduation is tight for a Jul-Dec start).",
    "documents": [
     "Online graduate research application",
@@ -9519,15 +10256,21 @@
     "CS"
    ],
    "language": {
-    "required": "unknown",
-    "when": "unknown",
-    "tests": [],
-    "ielts": null,
-    "toefl": null,
+    "required": "yes",
+    "when": "after_selection",
+    "tests": [
+     "IELTS",
+     "TOEFL",
+     "PTE",
+     "Cambridge",
+     "LanguageCert"
+    ],
+    "ielts": "6.5 Academic (6.0 each)",
+    "toefl": "81 iBT (W19 S19 R16 L16)",
     "duolingo": null,
     "moi_accepted": null,
-    "note": "Language page blocked to fetch; check Melbourne graduate research English requirements.",
-    "source": "https://study.unimelb.edu.au/how-to-apply/graduate-research/international-applications/applications"
+    "note": "Also PTE 64 (60 each), Cambridge C1 169, LanguageCert 67, MET 58; Duolingo not listed; prior study in English counts only if 'recognised' (Pakistan status not stated); can apply while awaiting test, requirement must be met before a conditional offer is confirmed.",
+    "source": "https://study.unimelb.edu.au/find/courses/graduate/master-of-philosophy-engineering-and-it/entry-requirements/"
    },
    "application_fee": {
     "required": null,
@@ -9535,7 +10278,8 @@
     "waiver": null,
     "source": null
    },
-   "source_file": "gov_apac"
+   "source_file": "gov_apac",
+   "last_checked": "2026-12-24"
   },
   {
    "id": "mext-university-recommendation-special-programs",
@@ -9986,7 +10730,8 @@
     "waiver": null,
     "source": "https://www.qu.edu.qa/en-us/students/admission/graduate/application-timeline"
    },
-   "source_file": "gov_mea"
+   "source_file": "gov_mea",
+   "last_checked": "2026-12-24"
   },
   {
    "id": "aus-graduate-assistantship",
@@ -10766,10 +11511,10 @@
    ],
    "funding": "Full",
    "funding_details": "Tuition waiver, monthly stipend of HUF 43,700 for 12 months, free dormitory or HUF 40,000/month housing contribution, and medical insurance.",
-   "deadline": "2027-01-15",
+   "deadline": "2027-02-01",
    "deadline_precision": "exact",
-   "opens": null,
-   "deadline_note": "2027/28 call: submit by 15 Jan 2027, 14:00 CET, to Tempus Public Foundation and to the Sending Partner (HEC Pakistan, which may set an earlier internal deadline). Results by 15 Jul 2027.",
+   "opens": "2026-12-15",
+   "deadline_note": "2027/28 deadline EXTENDED (22 Dec 2026) from 15 Jan to 1 Feb 2027, 14:00 CET; application opened 15 Dec 2026. Also apply via the Sending Partner (HEC Pakistan), which may set its own earlier internal deadline. Results by 15 Jul 2027.",
    "eligibility": "Citizen of a Sending Partner country (Pakistan is listed). For a Master's: a Bachelor's degree or equivalent, plus meeting the host university's admission and language requirements. Nomination by the Sending Partner is required.",
    "documents": [
     "Online application form with photo",
@@ -10782,7 +11527,7 @@
     "Medical certificate (only if awarded)"
    ],
    "english_test": "Host-institution minimum (IELTS/TOEFL etc.) or proof of English-medium previous study — can follow by 1 Aug 2027 with declaration; MOI accepted",
-   "official_url": "https://stipendiumhungaricum.hu/apply/",
+   "official_url": "https://apply.stipendiumhungaricum.hu/",
    "source_urls": [
     "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/",
     "https://stipendiumhungaricum.hu/apply/",
@@ -10820,7 +11565,8 @@
     "moi_accepted": true,
     "note": "Upload proof of English with the application by 15 Jan 2027: a test score or a letter that your degree was taught in English (UET letter). A declaration with the certificate by 1 Aug 2027 is only for applicants already waiting for test results.",
     "source": "https://stipendiumhungaricum.hu/wp-content/uploads/2026/12/BA_MA_OTM_Call_for_Applications_2027_28.pdf"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "swedish-institute-sisgp",
@@ -10942,7 +11688,8 @@
     "moi_accepted": null,
     "note": "Eiffel 2027 rules set no language test; applications are filed by the French host institution, so its programme requirement applies.",
     "source": "https://www.campusfrance.org/system/files/medias/documents/2026-10/reglementation_bourse_eiffel_2027_EN.pdf"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "master-mind-flanders",
@@ -10958,7 +11705,7 @@
    "deadline": "2027-02-01",
    "deadline_precision": "exact",
    "opens": null,
-   "deadline_note": "Host-specific deadlines. University of Antwerp is 1 Feb 2027 and includes the CS Master's (Networks, Data Science & AI, Software Engineering). KU Leuven is reported as 15 Jan 2027 but I did not verify it. The 2027-28 call is open.",
+   "deadline_note": "Host-specific deadlines. University of Antwerp: 1 Feb 2027 (5 scholarships; EUR 5,375 grant plus EEA-rate tuition), includes the CS Master's. KU Leuven host link still points to 2026-27 page, its 2027-28 date not verified. 2027-28 call open; no nationality restriction.",
    "eligibility": "Any nationality except Russia, previous degree not from a Flemish institution, and not already enrolled in Flanders. Strong academic record, plus the host programme's academic and language requirements.",
    "documents": [
     "Master's programme application",
@@ -10976,7 +11723,7 @@
     "https://www.studyinflanders.be/scholarships/master-mind-scholarships/how-to-apply",
     "https://www.uantwerpen.be/en/study/scholarships/master-mind/"
    ],
-   "verified": false,
+   "verified": true,
    "fit": "medium",
    "fit_note": "CS/AI Master's are eligible at UAntwerp and KU Leuven, but funding is partial.",
    "pakistan_eligible": true,
@@ -11006,7 +11753,8 @@
     "moi_accepted": null,
     "note": "C1 (or equivalent official test) needed with the scholarship application, max 3 years old; a letter of exemption from the host institution can replace it, but criteria are set by the host (read via official-domain search snippet).",
     "source": "https://www.studyinflanders.be/scholarships/master-mind-scholarships/eligibility-criteria"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "vlir-uos-icp-connect",
@@ -11671,7 +12419,8 @@
     "moi_accepted": false,
     "note": "Oxford 'higher level'. Take IELTS, not TOEFL: TOEFL tests from 21 Jan 2026 are not accepted until Oxford reviews the new format. Duolingo not accepted; waivers only at department discretion. Whether the score can follow the offer was not confirmed (application guide blocked).",
     "source": "https://www.ox.ac.uk/admissions/graduate/courses/msc-advanced-computer-science"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "weidenfeld-hoffmann-oxford",
@@ -11687,7 +12436,7 @@
    "deadline": "2027-01-06",
    "deadline_precision": "exact",
    "opens": null,
-   "deadline_note": "Apply via the Oxford graduate application by the course's Dec/Jan deadline and select Weidenfeld-Hoffmann in the scholarships section; MSc ACS deadline 12:00 UK time 6 Jan 2027. Official pages blocked fetching (403/522); confirmed via ox.ac.uk search snippets.",
+   "deadline_note": "Apply via the Oxford graduate application by the course deadline and select Weidenfeld-Hoffmann in the scholarships section, uploading the WH statement; MSc ACS (an eligible course) deadline 12:00 midday UK time Wed 6 Jan 2027 (final deadline for 2027-28). Interviews online April 2027, decisions by end May 2027.",
    "eligibility": "Ordinarily resident in an eligible developing/emerging country (Pakistan listed); applying for a new full-time course on the eligible list (MSc Advanced Computer Science and MSc Social Data Science appear on it; DPhil excluded); intend to return to home region. Deferred 2027-28 offer holders and current Oxford students excluded.",
    "documents": [
     "Oxford graduate application",
@@ -11704,7 +12453,7 @@
     "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/weidenfeld-hoffmann-scholarships-and-leadership-programme",
     "https://www.ox.ac.uk/admissions/graduate/courses/msc-advanced-computer-science"
    ],
-   "verified": false,
+   "verified": true,
    "fit": "high",
    "fit_note": "Pakistan is eligible and MSc Advanced Computer Science is on the eligible-course list; confirm the 2027-28 list before applying.",
    "pakistan_eligible": true,
@@ -11719,7 +12468,7 @@
    "application_fee": {
     "required": true,
     "amount": "GBP 75",
-    "waiver": "Applied via the Oxford graduate application (taught-course fee GBP 75). Waivers for applicants from listed low-income countries (e.g. Bangladesh, Nepal); Pakistan not seen on the list but page could not be read directly",
+    "waiver": "Taught-course fee GBP 75, non-refundable; low-income-country waiver list (Bangladesh, Nepal, etc.) does not include Pakistan; refugee/displaced waiver only.",
     "source": "https://www.ox.ac.uk/admissions/graduate/application-guide/declaration-and-payment/application-fee"
    },
    "language": {
@@ -11738,7 +12487,8 @@
     "note": "Oxford 'higher level'. Take IELTS, not TOEFL: TOEFL tests from 21 Jan 2026 are not accepted until Oxford reviews the new format. Duolingo not accepted; waivers only at department discretion. Whether the score can follow the offer was not confirmed (application guide blocked).",
     "source": "https://www.ox.ac.uk/admissions/graduate/courses/msc-advanced-computer-science"
    },
-   "same_application_as": "clarendon-oxford"
+   "same_application_as": "clarendon-oxford",
+   "last_checked": "2026-12-24"
   },
   {
    "id": "gates-cambridge",
@@ -12809,7 +13559,8 @@
     "moi_accepted": null,
     "note": "English/TOPIK score reports are optional and only add evaluation points; host universities may set their own language requirements. Based on 2026 guidelines (2027 guidelines not yet published).",
     "source": "https://www.esteri.it/wp-content/uploads/2026/02/2026-GKS-G-Application-Guidelines-English.pdf"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "yenching-academy",
@@ -13005,7 +13756,8 @@
     "moi_accepted": null,
     "note": "Language test results uploaded only if required by the chosen university or programme (TOEFL named as example for English-taught programmes); awardees without Turkish C1 take a one-year Turkish course.",
     "source": "https://www.turkiyeburslari.gov.tr/applysteps"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "knb-indonesia",
@@ -13193,7 +13945,8 @@
     "moi_accepted": null,
     "note": "Alternatives: GCE O Level English Credit 6 or IGCSE English C; applicants may have to sit an interview and written English exam.",
     "source": "https://www.mfa.gov.bn/Pages/online-bdgs.aspx"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "singa-singapore",
@@ -13377,7 +14130,8 @@
     "moi_accepted": false,
     "note": "General rule accepted by all partners; English-medium exemption only for degrees from US, CA, UK, IE, AU, NZ; some partners (Polimi, RTU, ELTE, UPM) accept MOI or other tests under university-specific rules; no late submission of English proof; Duolingo not mentioned.",
     "source": "https://masterschool.28digital.eu/admissions"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "amber-scholarship",
@@ -13435,7 +14189,8 @@
     "moi_accepted": null,
     "note": "Amber requires only acceptance letter, SOP and portfolio; the university's own English rules apply for the offer.",
     "source": "https://amberstudent.com/scholarship"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "eth-ssrf",
@@ -13549,7 +14304,8 @@
     "waiver": null,
     "source": "https://www.comp.nus.edu.sg/programmes/pg/events/res-internship/"
    },
-   "source_file": "intern_asia2"
+   "source_file": "intern_asia2",
+   "last_checked": "2026-12-24"
   },
   {
    "id": "kaist-kai-x-summer-research-internship",
@@ -13857,7 +14613,8 @@
     "waiver": null,
     "source": "https://www.polyu.edu.hk/gs/irss"
    },
-   "source_file": "intern_asia2"
+   "source_file": "intern_asia2",
+   "last_checked": "2026-12-24"
   },
   {
    "id": "kfupm-inbound-summer-research-program",
@@ -13975,7 +14732,8 @@
     "amount": null,
     "waiver": null,
     "source": "https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "cern-openlab-summer-student",
@@ -14036,7 +14794,8 @@
     "amount": null,
     "waiver": "No fee mentioned on programme page or FAQ; students receive 94 CHF/day allowance",
     "source": "https://openlab.cern/faqs-summer-student-programme/"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "summer-at-epfl",
@@ -14336,7 +15095,8 @@
     "amount": null,
     "waiver": "No fee mentioned; participants are paid (2000+ EUR/month salary plus travel bonus)",
     "source": "https://www.aalto.fi/en/aalto-university-science-institute-asci/aalto-university-science-institute-international-summer-research-programme"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "juelich-jsc-guest-student-programme",
@@ -15232,7 +15992,8 @@
     "amount": null,
     "waiver": "No application fee mentioned on the official application page; funded internship",
     "source": "https://cbs.riken.jp/en/summer/apply.html"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "academia-sinica-tiip",
@@ -15292,7 +16053,8 @@
     "amount": null,
     "waiver": null,
     "source": "https://tigpsip.apps.sinica.edu.tw/pageProgram.php"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "ntu-global-connect-fellowship",
@@ -15355,7 +16117,8 @@
     "amount": null,
     "waiver": null,
     "source": "https://www.ntu.edu.sg/about-us/global/global-connect-fellowship/faqs"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "westlake-summer-research-internship",
@@ -15480,7 +16243,8 @@
     "amount": null,
     "waiver": "No application fee mentioned on the official application page; funded internship",
     "source": "https://www.gist.ac.kr/ipa/html/sub03/030101.html"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "utokyo-utsip-kashiwa",
@@ -15651,6 +16415,64 @@
     "waiver": "No application-fee waiver stated; HKD 21,600 tuition waived only for nominated exchange students (programme fee HKD 17,700 also payable on acceptance)",
     "source": "https://summercampus.hkust.edu.hk/hkust-summer-ug-research-program"
    }
+  },
+  {
+   "id": "koc-kusrp-2027",
+   "name": "Koç University Summer Research Program (KUSRP) 2027",
+   "provider": "Koç University, Istanbul",
+   "category": "internship",
+   "country": "Turkey",
+   "levels": [
+    "Research"
+   ],
+   "funding": "Partial",
+   "funding_details": "No stipend. Accommodation may be provided subject to availability (Turkish page); free to apply.",
+   "deadline": null,
+   "deadline_precision": "unknown",
+   "opens": null,
+   "deadline_note": "2027 page is live but the deadline and project list are not published yet; programme runs July-August, at least 7 weeks.",
+   "eligibility": "Open to international undergraduate and graduate students; check whether recent graduates (June 2027) may participate.",
+   "documents": [
+    "Application form",
+    "CV",
+    "Transcript",
+    "2 professor recommendation letters",
+    "Statement of purpose",
+    "Photo",
+    "Passport"
+   ],
+   "english_test": "No test named on the programme page",
+   "official_url": "https://research.ku.edu.tr/research-outreach/summer-research/kusrp/",
+   "source_urls": [
+    "https://research.ku.edu.tr/research-outreach/summer-research/kusrp/"
+   ],
+   "verified": false,
+   "fit": "low",
+   "fit_note": "Research in Turkey at a top university, but unfunded (no stipend; housing only if available) - only worth it if you can cover travel and living costs.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Turkey",
+    "Summer research",
+    "AI"
+   ],
+   "language": {
+    "required": "unknown",
+    "when": "unknown",
+    "tests": [],
+    "ielts": null,
+    "toefl": null,
+    "duolingo": null,
+    "moi_accepted": null,
+    "note": "No English test named on the programme page.",
+    "source": "https://research.ku.edu.tr/research-outreach/summer-research/kusrp/"
+   },
+   "application_fee": {
+    "required": false,
+    "amount": null,
+    "waiver": "Free to apply",
+    "source": "https://research.ku.edu.tr/research-outreach/summer-research/kusrp/"
+   },
+   "source_file": "master_adds"
   },
   {
    "id": "tampere-tuition-fee-scholarship",
@@ -15974,6 +16796,123 @@
     "source": "https://www.sdu.dk/en/uddannelse/kandidat/saadan-soeger-du"
    },
    "source_file": "nordic_swiss"
+  },
+  {
+   "id": "wfp-internship-programme-hq-rome",
+   "name": "WFP Internship Programme (HQ Rome and other duty stations)",
+   "provider": "United Nations World Food Programme (WFP)",
+   "category": "internship",
+   "country": "Italy",
+   "levels": [
+    "Bachelor",
+    "Non-degree"
+   ],
+   "funding": "Partial",
+   "funding_details": "Monthly stipend up to USD 1,000 (amount depends on duty station), medical/accident insurance, and round-trip appointment and repatriation travel for nationals of developing economies studying in their home country; visa support.",
+   "deadline": null,
+   "deadline_precision": "rolling",
+   "opens": null,
+   "deadline_note": "No annual call: individual internship vacancies (2-8 months) are posted year-round on the WFP careers site with their own deadlines; HQ Rome posts include IT/data/technology divisions.",
+   "eligibility": "Currently enrolled in an undergraduate or graduate programme, or graduated within the last 6 months, and attended classes in the past 12 months; at least two years of undergraduate studies completed; fluent English. No nationality restriction stated; no immediate relatives working for WFP.",
+   "documents": [
+    "Online profile/CV on WFP careers portal",
+    "Proof of enrolment or degree (as requested in vacancy)",
+    "Motivation (per vacancy)"
+   ],
+   "english_test": "Not required (fluency in English required; no test named)",
+   "official_url": "https://www.wfp.org/careers/internships",
+   "source_urls": [
+    "https://www.wfp.org/careers/internships"
+   ],
+   "verified": false,
+   "fit": "medium",
+   "fit_note": "Funded and open to Pakistani final-year students or grads within 6 months of graduation (so usable summer-autumn 2027), but it is an operational UN internship, not CS research; pick Technology/data vacancies.",
+   "pakistan_eligible": true,
+   "tags": [
+    "UN",
+    "Internship",
+    "Data",
+    "IT",
+    "Humanitarian",
+    "Rolling"
+   ],
+   "language": {
+    "required": "no",
+    "when": "not_required",
+    "tests": [],
+    "ielts": null,
+    "toefl": null,
+    "duolingo": null,
+    "moi_accepted": null,
+    "note": "Fluent English required; working knowledge of another UN language is an asset; no test score requested on the programme page.",
+    "source": "https://www.wfp.org/careers/internships"
+   },
+   "application_fee": {
+    "required": false,
+    "amount": null,
+    "waiver": "UN recruitment does not charge applicants; no fee mentioned on the internship page.",
+    "source": "https://www.wfp.org/careers/internships"
+   },
+   "source_file": "tr_it_intern"
+  },
+  {
+   "id": "fao-internship-programme-rome",
+   "name": "FAO Internship Programme (HQ Rome and decentralized offices)",
+   "provider": "Food and Agriculture Organization of the United Nations (FAO)",
+   "category": "internship",
+   "country": "Italy",
+   "levels": [
+    "Bachelor",
+    "Non-degree"
+   ],
+   "funding": "Partial",
+   "funding_details": "Stipend in local currency not exceeding USD 700/month and medical coverage for service-incurred illness/injury; no travel or accommodation support.",
+   "deadline": null,
+   "deadline_precision": "rolling",
+   "opens": null,
+   "deadline_note": "Applications go to periodic 'Calls for Expression of Interest' on the FAO career portal; no fixed annual deadline; candidates must re-apply to new calls if not selected.",
+   "eligibility": "National of an FAO Member country (Pakistan is a member); enrolled in an undergraduate or graduate degree at application or a recent graduate; aged 21-30 at internship start; working knowledge of at least one FAO language (English suffices). Internship lasts 3-11 months.",
+   "documents": [
+    "Online application on FAO career portal",
+    "Motivation letter",
+    "Evidence of attendance at a recognized university"
+   ],
+   "english_test": "Not required (working knowledge of English or another FAO language)",
+   "official_url": "https://www.fao.org/employment/young-talent-programme/internship-programme/en/",
+   "source_urls": [
+    "https://www.fao.org/employment/young-talent-programme/internship-programme/en/",
+    "https://www.fao.org/employment/young-talent-programme/internship-programme/faqs/en"
+   ],
+   "verified": false,
+   "fit": "medium",
+   "fit_note": "Open to a Pakistani final-year student or recent grad and partly funded, but the USD 700 stipend will not cover Rome costs, no travel is paid, and roles are operational (look for statistics/data/IT units), not CS research.",
+   "pakistan_eligible": true,
+   "tags": [
+    "UN",
+    "Internship",
+    "Data",
+    "Statistics",
+    "Agriculture",
+    "Rolling"
+   ],
+   "language": {
+    "required": "no",
+    "when": "not_required",
+    "tests": [],
+    "ielts": null,
+    "toefl": null,
+    "duolingo": null,
+    "moi_accepted": null,
+    "note": "Working knowledge of at least one FAO official language required; a second is an asset; no test named on the programme pages.",
+    "source": "https://www.fao.org/employment/young-talent-programme/internship-programme/en/"
+   },
+   "application_fee": {
+    "required": false,
+    "amount": null,
+    "waiver": "No fee mentioned on programme page or FAQ.",
+    "source": "https://www.fao.org/employment/young-talent-programme/internship-programme/faqs/en"
+   },
+   "source_file": "tr_it_intern"
   },
   {
    "id": "ozyegin-ms-thesis-cs-ai-scholarship",
@@ -16483,7 +17422,8 @@
     "amount": "SAR 0",
     "waiver": "FAQ: no cost to submit an application (one entry-requirements page lists SAR 200, likely outdated)",
     "source": "https://admissions.kaust.edu.sa/info-and-contact/faqs"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "mbzuai-msc-scholarship",
@@ -16616,7 +17556,8 @@
     "amount": "QAR 250",
     "waiver": "Non-refundable; no application-fee waiver stated (waivers mentioned apply to tuition)",
     "source": "https://www.hbku.edu.qa/en/cse/admission-requirements"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "tudelft-justus-louise-van-effen",
@@ -16862,7 +17803,8 @@
     "amount": "EUR 100",
     "waiver": "UvA master's application fee for international-diploma holders (AMS requires a UvA master's application); non-refundable; no waiver for Pakistan stated",
     "source": "https://www.uva.nl/shared-content/programmas/en/masters/artificial-intelligence/application-and-admission/international-prior-education/international-prior-education-foldout-menu.html"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "radboud-scholarship-programme",
@@ -16926,7 +17868,8 @@
     "amount": "EUR 100",
     "waiver": "Radboud's statutory application fee for applicants with non-Dutch prior education (paid for the master's application the scholarship requires); non-refundable",
     "source": "https://www.ru.nl/en/education/application-and-admission/application-fee-for-non-dutch-prior-education"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "tue-scholarship-for-excellence",
@@ -17048,7 +17991,8 @@
     "amount": "SEK 900",
     "waiver": "KTH Scholarship requires having paid the universityadmissions.se application fee; no fee waivers",
     "source": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "uppsala-global-scholarship",
@@ -17112,7 +18056,8 @@
     "amount": "SEK 900",
     "waiver": "Scholarship eligibility requires the universityadmissions.se application fee to be paid by the deadline; scholarship covers tuition only, not the application fee.",
     "source": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "lund-global-scholarship",
@@ -17174,7 +18119,8 @@
     "amount": "SEK 900",
     "waiver": "Fee is the universityadmissions.se application fee (one fee per semester covers all applications); scholarship requires it to be paid; exemptions only for EU/EEA/Swiss citizens and certain Swedish residence-permit holders",
     "source": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "chalmers-ipoet-adlerbert-scholarships",
@@ -17237,7 +18183,8 @@
     "amount": "SEK 900",
     "waiver": "Fee is for the universityadmissions.se programme application (required before the scholarship); paid by most non-EU/EEA/Swiss citizens incl. Pakistanis; non-refundable, no waiver.",
     "source": "https://universityadmissions.se/en/apply-to-masters/pay-your-application-fee-non-eueea-masters/"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "aalto-tuition-scholarship",
@@ -17303,7 +18250,8 @@
     "amount": "EUR 100 (non-EU/EEA applicants, Finnish national application fee)",
     "waiver": "EU/EEA/Swiss citizens and certain Finnish residence-permit holders exempt; otherwise no waivers",
     "source": "https://www.aalto.fi/en/admission-services/apply-to-masters-programmes"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "helsinki-masters-scholarship",
@@ -17489,7 +18437,8 @@
     "amount": "USD 80",
     "waiver": "Waiver needs both UN-LDC nationality and a top-5% ranking; Pakistan is not an LDC, so no waiver applies.",
     "source": "https://admission.kaist.ac.kr/wz/api/board/44/2237/download/0"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "hkust-mphil-cse-studentship",
@@ -17686,7 +18635,8 @@
     "amount": "EUR 150",
     "waiver": "Fee is for the DTU MSc application (non-EU/EEA); exempt only if holding Danish permanent residence or a Danish bachelor's - no waiver for applicants from Pakistan",
     "source": "https://www.dtu.dk/english/education/graduate/application-and-admission/fees-and-funding/application-fee"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "padova-international-excellence-scholarship",
@@ -17702,7 +18652,7 @@
    "deadline": "2027-03-01",
    "deadline_precision": "exact",
    "opens": "2026-12-01",
-   "deadline_note": "Mainly reserved for Call One applicants (15 Sep - 15 Nov 2026, closed); Call Two (1 Dec 2026 - 1 Mar 2027; some programme pages say 7 Mar) considered only exceptionally. Next Call One expected Sep-Nov 2027.",
+   "deadline_note": "2027/28 call: scholarships mainly reserved for 1st period (15 Sep - 15 Nov 2026, closed; results from 21 Dec 2026). 2nd period 1 Dec 2026 - 1 Mar 2027 is considered only for unlimited-access programmes where no scholarship was awarded in the 1st period (results from 7 Apr 2027). Limited-access programmes: 7 Jan - 7 Mar 2027. Master's CS / Data Science / Cybersecurity also have 2 extra department scholarships each. Next 1st period expected Sep-Nov 2027.",
    "eligibility": "Non-Italian citizens with a foreign degree, not resident in Italy, applying to an English-taught master's (e.g. Computer Engineering, Data Science, Computer Science); no other scholarships.",
    "documents": [
     "Online application (apply.unipd.it)",
@@ -17717,7 +18667,7 @@
    "source_urls": [
     "https://www.unipd.it/en/padua-international-excellence-scholarship-programme"
    ],
-   "verified": false,
+   "verified": true,
    "fit": "medium",
    "fit_note": "Good partial funding for CS/data programmes, but Call One already closed so 2027 odds are low.",
    "pakistan_eligible": true,
@@ -17745,7 +18695,8 @@
     "amount": "EUR 60",
     "waiver": "Fee is for the required apply.unipd.it degree application; non-refundable, no waiver stated",
     "source": "https://www.unipd.it/en/studiare-inglese-come-fare-domanda"
-   }
+   },
+   "last_checked": "2026-12-24"
   },
   {
    "id": "ucl-global-masters-scholarship",
@@ -17978,7 +18929,8 @@
     "waiver": null,
     "source": "https://phd.pages.ista.ac.at/phd-application-admission/"
    },
-   "source_file": "uni_europe2"
+   "source_file": "uni_europe2",
+   "last_checked": "2026-12-24"
   },
   {
    "id": "groningen-eric-bleumink-fellowship",
@@ -18165,9 +19117,9 @@
    "funding": "Partial",
    "funding_details": "CHF 10,000 to 15,000 per year, renewed for the regular programme duration on success; covers Faculty of Science Master's including computer science.",
    "deadline": "2027-02-28",
-   "deadline_precision": "estimated",
+   "deadline_precision": "exact",
    "opens": null,
-   "deadline_note": "UNIGE pages blocked automated reading; recent official snippets give 28 February each year (older cycles 15 March). Unverified for 2027.",
+   "deadline_note": "Faculty of Science 'Dates importantes 2026-2027' lists the last deadline for Excellence Master Fellowship applications as 28 Feb 2027 (read via unige.ch search snippet; pages behind a captcha, so not marked verified). Online application opens early January each year. Not open to students who already started a Science master's at UNIGE.",
    "eligibility": "Excellent students holding a Bachelor's (or equivalent) applying to a Faculty of Science Master's (incl. Computer Science). Details not read.",
    "documents": [
     "Online application form",
@@ -18205,7 +19157,8 @@
     "waiver": null,
     "source": "https://www.unige.ch/sciences/en/enseignements/formations/masters/excellencemasterfellowships/"
    },
-   "source_file": "uni_europe2"
+   "source_file": "uni_europe2",
+   "last_checked": "2026-12-24"
   },
   {
    "id": "ip-paris-phd-track-excellence-scholarship",
@@ -18272,7 +19225,8 @@
     "waiver": null,
     "source": "https://www.ip-paris.fr/en/education/useful-information/admissions"
    },
-   "source_file": "uni_europe2"
+   "source_file": "uni_europe2",
+   "last_checked": "2026-12-24"
   },
   {
    "id": "paris-saclay-international-masters-scholarship",
@@ -18444,7 +19398,8 @@
     "waiver": null,
     "source": "https://www.kuleuven.be/english/application"
    },
-   "source_file": "uni_europe2"
+   "source_file": "uni_europe2",
+   "last_checked": "2026-12-24"
   },
   {
    "id": "kuleuven-science-at-leuven-scholarship",
@@ -18491,11 +19446,11 @@
      "TOEFL",
      "IELTS"
     ],
-    "ielts": null,
-    "toefl": null,
+    "ielts": "7.0 overall (R6.5, L6, S6, W6)",
+    "toefl": "94 iBT (R19 L18 S19 W21); new scale 4.5 (R4 L4 S3.5 W4.5)",
     "duolingo": null,
     "moi_accepted": null,
-    "note": "Scholarship page sets TOEFL/IELTS minimums in its selection criteria; exact scores not read.",
+    "note": "Minimum scores set by the scholarship selection criteria; open to all nationalities except Belgian.",
     "source": "https://www.kuleuven.be/scholarships/year/2027-2028/science-leuven-scholarship"
    },
    "application_fee": {
@@ -18504,7 +19459,8 @@
     "waiver": null,
     "source": "https://www.kuleuven.be/english/application"
    },
-   "source_file": "uni_europe2"
+   "source_file": "uni_europe2",
+   "last_checked": "2026-12-24"
   },
   {
    "id": "bocconi-graduate-merit-award",
@@ -18563,7 +19519,8 @@
     "waiver": null,
     "source": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions"
    },
-   "source_file": "uni_europe2"
+   "source_file": "uni_europe2",
+   "last_checked": "2026-12-24"
   },
   {
    "id": "unibo-international-talents-scholarship",
@@ -18674,7 +19631,8 @@
     "waiver": null,
     "source": "https://corsi.unitn.it/en/computer-science-master/enrollment/admission-non-europeans"
    },
-   "source_file": "uni_europe2"
+   "source_file": "uni_europe2",
+   "last_checked": "2026-12-24"
   },
   {
    "id": "dsu-toscana-pisa-scholarship",
@@ -18789,11 +19747,12 @@
    },
    "application_fee": {
     "required": true,
-    "amount": "DKK 1,120 (covers up to 3 applications); older pages say DKK 750",
+    "amount": "DKK 1,120 (approx. EUR 150; once per round, covers up to 3 programmes)",
     "waiver": "Only holders of Danish qualifying degree or certain Danish residence permits",
     "source": "https://www.ku.dk/studies/admission/application-and-tuition-fees"
    },
-   "source_file": "uni_europe2"
+   "source_file": "uni_europe2",
+   "last_checked": "2026-12-24"
   },
   {
    "id": "aarhus-tuition-waiver-scholarship",
@@ -18808,7 +19767,7 @@
    "funding_details": "Full (or partial) tuition waiver for the programme; Natural and Technical Sciences (incl. Computer Science) give tuition waiver only, no monthly grant.",
    "deadline": "2027-01-15",
    "deadline_precision": "exact",
-   "opens": null,
+   "opens": "2026-11-05",
    "deadline_note": "Must apply for the Master's by 15 Jan (summer admission) to be considered; waivers may be offered until 1 April acceptance deadline. Automatic consideration.",
    "eligibility": "Non-EU/EEA applicants liable for tuition, with excellent academic qualifications; tied to the specific programme. Some scholarships reserved for certain nationalities.",
    "documents": [
@@ -18852,7 +19811,8 @@
     "waiver": null,
     "source": "https://masters.au.dk/tuitionfees"
    },
-   "source_file": "uni_europe2"
+   "source_file": "uni_europe2",
+   "last_checked": "2026-12-24"
   },
   {
    "id": "uca-idex-msc-scholarship",
@@ -18967,7 +19927,8 @@
     "waiver": null,
     "source": "https://vu.nl/en/education/more-about/apply-masters-programme"
    },
-   "source_file": "uni_europe2"
+   "source_file": "uni_europe2",
+   "last_checked": "2026-12-24"
   },
   {
    "id": "polytechnique-msct-foundation-scholarship",
@@ -19031,7 +19992,8 @@
     "waiver": null,
     "source": "https://programmes.polytechnique.edu/en/master/admissions-msct/application-deadlines-procedure"
    },
-   "source_file": "uni_europe2"
+   "source_file": "uni_europe2",
+   "last_checked": "2026-12-24"
   },
   {
    "id": "ens-psl-international-selection-sciences",
@@ -19575,7 +20537,8 @@
     "waiver": null,
     "source": "https://www.leeds.ac.uk/scholarship/12/masters-international-excellence-scholarships"
    },
-   "source_file": "uni_uk_ie"
+   "source_file": "uni_uk_ie",
+   "last_checked": "2026-12-24"
   },
   {
    "id": "st-andrews-st-leonards-masters-international",
@@ -19590,7 +20553,7 @@
    "funding_details": "Global Widening Participation tier: full tuition + GBP 18,000 stipend + room reservation; Leadership tier: 75% tuition + up to GBP 2,000; Excellence tier: 25% or 50% tuition. One year.",
    "deadline": "2027-02-03",
    "deadline_precision": "exact",
-   "opens": null,
+   "opens": "2026-08-17",
    "deadline_note": "Applications close Wed 3 Feb 2027 for Sept 2027 (or Aug 2027 MPP / Jan 2028) entry; apply for the master's first (allow 3 working days for My Application login). Notification week of 22 March 2027.",
    "eligibility": "Overseas fee status, no country restrictions; applying for full-time one-year taught/research master's (Computer School listed); must meet at least one criterion such as financial need, first-class GPA, academic excellence with leadership, socio-economic disadvantage, minority group.",
    "documents": [
@@ -19638,7 +20601,8 @@
     "waiver": null,
     "source": "https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/postgraduate-scholarships/st-leonards-masters-scholarship-international/"
    },
-   "source_file": "uni_uk_ie"
+   "source_file": "uni_uk_ie",
+   "last_checked": "2026-12-24"
   },
   {
    "id": "newcastle-vc-excellence-pgt",
@@ -19753,7 +20717,8 @@
     "waiver": null,
     "source": "https://www.durham.ac.uk/study/scholarships/international/durham-inspiring-excellence-scholarships/postgraduate/"
    },
-   "source_file": "uni_uk_ie"
+   "source_file": "uni_uk_ie",
+   "last_checked": "2026-12-24"
   },
   {
    "id": "southampton-feps-global-talent",
@@ -20310,7 +21275,7 @@
     "https://www.ucd.ie/global/t4media/UCD%20International%20Prospectus%202027%20-%20Web.pdf",
     "https://www.ucd.ie/global/study-at-ucd/faqs/"
    ],
-   "verified": false,
+   "verified": true,
    "fit": "medium",
    "fit_note": "Up to 100% tuition for Pakistani graduate-taught applicants incl. CS/AI MSc; no stipend; early Feb offer needed.",
    "pakistan_eligible": true,
@@ -20343,7 +21308,8 @@
     "waiver": null,
     "source": "https://www.ucd.ie/global/study-at-ucd/faqs/"
    },
-   "source_file": "uni_uk_ie"
+   "source_file": "uni_uk_ie",
+   "last_checked": "2026-12-24"
   },
   {
    "id": "ucc-sefs-international-merit",
@@ -20780,7 +21746,8 @@
     "waiver": null,
     "source": "https://apply.ku.edu.tr/courses/course/60-msc-computer-sciences-and-engineering---thesis"
    },
-   "source_file": "uni_world2"
+   "source_file": "uni_world2",
+   "last_checked": "2026-12-24"
   },
   {
    "id": "bilkent-ms-computer-engineering-funding",
@@ -20910,7 +21877,8 @@
     "waiver": null,
     "source": "https://scholarships.uq.edu.au/scholarship/graduate-school-scholarships-uqgss-%E2%80%93-includes-rtp"
    },
-   "source_file": "uni_world2"
+   "source_file": "uni_world2",
+   "last_checked": "2026-12-24"
   },
   {
    "id": "monash-graduate-scholarship-mphil",
@@ -20944,7 +21912,7 @@
     "https://www.monash.edu/graduate-research/study/apply",
     "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/monash-graduate-scholarship-mgs"
    ],
-   "verified": false,
+   "verified": true,
    "fit": "medium",
    "fit_note": "Full MPhil funding open to internationals, but very competitive and supervisor-driven; dates not readable directly.",
    "pakistan_eligible": true,
@@ -20971,7 +21939,8 @@
     "waiver": null,
     "source": "https://www.monash.edu/graduate-research/study/apply"
    },
-   "source_file": "uni_world2"
+   "source_file": "uni_world2",
+   "last_checked": "2026-12-24"
   },
   {
    "id": "naist-mext-ipgp-information-science",
