@@ -50,3 +50,10 @@ Open gaps: Science Tokyo, Kyoto, NAIST, UNIST, SNU internships; Saudi, Greece, C
 | 32 | Finland / Norway / Switzerland (+DK/AT) master's | nordic_swiss.json | done (5; Norway none, Swiss none new, Finland mostly discounts) |
 | 33 | China master's | china2.json | done (20; 16 verified; MOI routes: Tianjin, HIT, HUST, DUT, CUG, WHU, Nankai) |
 | 34 | Cold-email countries guide | data/countries.json | done (34 countries; top picks Japan, Canada, Taiwan, Korea, Hong Kong) |
+
+## Round 6 (2026-12-24): full tester pass
+| # | Job | Output | Status |
+|---|-----|--------|--------|
+| 35-38 | Fact-check the 243 records not re-verified today (4 x ~61) | _test_1..4_out.json | done (161 confirmed, 65 changed, 17 unverifiable) |
+| 39 | Fact-check countries guide (34) | _countries_test_out.json | done (15 confirmed, 15 changed, 4 unverifiable; all GPI ranks correct) |
+| 40 | UI + email user test (live site) | report | done (1 P1 + 7 P2 fixed in code; data items fixed) |
