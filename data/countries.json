@@ -1,0 +1,651 @@
+{
+ "generated": "2026-12-24",
+ "gpi_source": "https://www.visionofhumanity.org/wp-content/uploads/2025/06/Global-Peace-Index-2025-web.pdf",
+ "countries": [
+  {
+   "country": "Japan",
+   "region": "Asia-Pacific",
+   "cold_email": "strong",
+   "how_it_works": "MEXT (Japanese Government) scholarship: via the university-recommendation track a professor/university nominates you, or via the embassy track (Pakistan) a provisional acceptance letter from a professor 'greatly influences' selection. Contact the professor and the university international office ~6-12 months ahead (embassy track opens around April-May for the following April/October). Many students start as a 'research student' (kenkyusei) then enter the master's.",
+   "typical_funding": "MEXT 2027: JPY 144,000/month (master's), JPY 143,000 (research/non-regular students), tuition and entrance fees waived, return airfare.",
+   "best_programme_types": "MEXT research student -> Master's (2 yrs); English-taught master's at Tokyo, Kyoto, Tohoku, Osaka, Titech/Science Tokyo",
+   "peace_rank_gpi_2025": 12,
+   "post_study_work": "Designated Activities (job hunting): 6 months + one 6-month extension (~1 year) with university recommendation; research students are excluded",
+   "settlement_path": "Highly Skilled Professional points system: permanent residence after 3 years with 70 points or after 1 year with 80 points (normal rule 10 years); a Japanese master's earns points.",
+   "worth_it": "Excellent safety and fully funded; Japanese degrees are respected, and AI/software firms increasingly hire in English. Salaries are moderate and many employers expect Japanese.",
+   "language_for_life": "Japanese strongly needed for most jobs and daily life; English-only jobs exist in tech but are a minority.",
+   "verdict": "top pick",
+   "sources": [
+    "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/",
+    "https://www.studyinjapan.go.jp/en/_mt/2026/04/0102-2027_Research_Guidelines_E.pdf",
+    "https://www.moj.go.jp/isa/applications/resources/nyukan_nyukan84.html",
+    "https://www.studyinjapan.go.jp/en/work-in-japan/employment/",
+    "https://www.moj.go.jp/isa/applications/status/designatedactivities02_00004.html",
+    "https://www.moj.go.jp/isa/content/930001653.pdf"
+   ]
+  },
+  {
+   "country": "Canada",
+   "region": "North America",
+   "cold_email": "strong",
+   "how_it_works": "Thesis-based (research) MSc students are funded by the department/supervisor through a mix of TA, RA and fellowships. Email 2-3 professors whose recent papers match your ML experience 3-6 months before the Dec-Jan deadlines (for September entry), attach CV + transcript, and ask whether they are taking MSc students; at many schools (e.g. UBC) you can also be admitted and choose a supervisor within two semesters.",
+   "typical_funding": "UBC CS thesis MSc 2026-27: guaranteed minimum CAD 33,168/yr for 2 years (TA/RA/fellowship), plus first-year tuition awards; international tuition (~CAD 10,082/yr) is not fully covered after year 1.",
+   "best_programme_types": "Thesis-based MSc (2 yrs) in CS/ECE; avoid course-based MEng/MSc (self-funded)",
+   "peace_rank_gpi_2025": 14,
+   "post_study_work": "Post-Graduation Work Permit (PGWP) up to 3 years for master's graduates (even if programme < 2 yrs, min. 8 months); language test now required",
+   "settlement_path": "Canadian Experience Class (Express Entry): 1 year (1,560 h) of skilled Canadian work in the last 3 years plus an English/French test; work done while studying full-time does not count. Realistic PR ~1.5-3 years after graduating.",
+   "worth_it": "Well-recognised degrees and a large tech sector (Toronto, Vancouver, Montreal); cost of living high in big cities and the tech job market has been tight. Funding usually covers living costs but not every dollar of international tuition.",
+   "language_for_life": "English is enough (French helps in Quebec and adds Express Entry points).",
+   "verdict": "top pick",
+   "sources": [
+    "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/about.html",
+    "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/canadian-experience-class.html",
+    "https://www.cs.ubc.ca/grads/awards-support-current-grad-students/financial-assistantship/stipends-support-details-2026-2027",
+    "https://www.cs.ubc.ca/students/grad/prospective/programs/msc"
+   ]
+  },
+  {
+   "country": "Taiwan",
+   "region": "Asia-Pacific",
+   "cold_email": "strong",
+   "how_it_works": "Taiwanese labs (NTU, NTHU, NYCU, NCKU, Academia Sinica-linked programmes) often hire master's students as RAs from the professor's grant on top of university scholarships/tuition waivers. Email professors 3-6 months before the international-student deadlines (usually Feb-Mar for September); a professor's support letter helps the university scholarship.",
+   "typical_funding": "MOE Taiwan Scholarship: NTD 20,000/month + tuition up to NTD 40,000/semester; MOFA Taiwan Scholarship NTD 30,000/month (only for nationals of specific eligible countries - check if Pakistan is eligible). Lab RA amounts vary by professor (not verified).",
+   "best_programme_types": "Research-based MS (2 yrs) in CS/EE with a lab RA position",
+   "peace_rank_gpi_2025": 40,
+   "post_study_work": "Job-seeking residence extension: 1 year, renewable once (max 2 years); work-permit-exempt during this period",
+   "settlement_path": "APRC (permanent residence) after 5 continuous years as a foreign professional (183+ days/yr); from 2026 a Taiwanese master's deducts 2 years (doctorate 3).",
+   "worth_it": "Strong semiconductor/hardware/AI-systems industry (TSMC, MediaTek), low cost of living, very safe. Geopolitical risk with China is the main caveat; salaries lower than the West.",
+   "language_for_life": "Mandarin needed for many jobs and daily life; English OK in labs and some tech firms.",
+   "verdict": "top pick",
+   "sources": [
+    "https://taiwanscholarship.moe.gov.tw/web/data/moe/MOETaiwanScholarshipProgramGuidelines.pdf",
+    "https://taiwanscholarship.moe.gov.tw/web/data/mofa/MOFATaiwanScholarshipProgramGuidelines.pdf",
+    "https://news.immigration.gov.tw/Column/Detail/4223015e-e46e-4e0c-b42b-545e99bbd527?category=2&lang=EN",
+    "https://ezworktaiwan.wda.gov.tw/en/cp.aspx?n=8CE17C2739F9AB35&s=FB0D2CF1485F6E9E",
+    "https://foreigntalentact.ndc.gov.tw/en/cp.aspx?n=7019E089927D89AE&s=D85007640123AECD",
+    "https://talent.nat.gov.tw/en/visa/professional-aprc"
+   ]
+  },
+  {
+   "country": "South Korea",
+   "region": "Asia-Pacific",
+   "cold_email": "strong",
+   "how_it_works": "Labs at KAIST, POSTECH, SNU, UNIST, GIST, DGIST etc. routinely fund master's students: the university waives tuition and the professor (lab) pays a monthly stipend from research grants. Email professors (lab website + your ML internship/paper) 3-5 months before the spring (deadline ~Sept-Oct) or fall (deadline ~Mar-Apr) round; a professor's 'I will accept you' greatly improves admission. Alternative: Global Korea Scholarship (GKS) university track.",
+   "typical_funding": "KAIST master's: full tuition + KRW 1,000,000/month for 4 semesters (amount varies by department/advisor/research involvement). GKS: full tuition + monthly allowance + airfare (current graduate allowance not verified - official pages conflict).",
+   "best_programme_types": "Research MS (2 yrs) in a funded lab; integrated MS-PhD if open to it",
+   "peace_rank_gpi_2025": 41,
+   "post_study_work": "D-10 Job Seeker visa: 1 year, extendable (StudyinKorea says up to 3 years total; older guide says 2 years)",
+   "settlement_path": "F-2-7 points-based long-term residence (Korean master's or higher + job, pass mark 80/120, Korean language and income score) and later F-5 permanent residence; no fixed short timeline verified.",
+   "worth_it": "KAIST/POSTECH/SNU are strong in AI and the stipend makes it near zero cost; very safe. But most non-research jobs need Korean, and foreign-graduate employment outside big tech/academia is limited.",
+   "language_for_life": "Lab work is in English; for jobs and settlement points Korean (TOPIK) matters a lot.",
+   "verdict": "top pick",
+   "sources": [
+    "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship",
+    "https://mo.kaist.ac.kr/wp-content/uploads/2026/03/G-MAX-Application-Guide-International-Graduate-2026-Fall.pdf",
+    "https://www.studyinkorea.go.kr/in/plan/scholarship.do",
+    "https://www.studyinkorea.go.kr/ko/life/residenceAndStayInfo.do?tab=job-seeker-visa",
+    "https://www.immigration.go.kr/bbs/immigration_eng/230/454085/download.do"
+   ]
+  },
+  {
+   "country": "Hong Kong",
+   "region": "Asia-Pacific",
+   "cold_email": "strong",
+   "how_it_works": "Research Postgraduate MPhil (2 yrs) at HKU, HKUST, CUHK, PolyU, CityU comes with a Postgraduate Studentship (PGS) that covers living costs; admission is effectively supervisor-driven. Email professors 6-9 months before the main round (Dec-Jan deadlines for September); strong applicants for PhD can also target the Hong Kong PhD Fellowship.",
+   "typical_funding": "HKUST PGS for MPhil: up to HKD 229,620/yr for up to 2 years; HKU PGS ~HKD 19,135/month (2025-26 figure from an HKU school page). HK PhD Fellowship (PhD only): HKD 340,800/yr.",
+   "best_programme_types": "MPhil (2 yrs, research) - can lead into PhD",
+   "peace_rank_gpi_2025": null,
+   "post_study_work": "Immigration Arrangements for Non-local Graduates (IANG): 24 months, no job offer needed if applied within 6 months of graduating",
+   "settlement_path": "Permanent residence after 7 continuous years of ordinary residence. Caution: time spent as a full-time student is generally not counted as 'ordinary residence' (Immigration Ordinance) - verify with ImmD.",
+   "worth_it": "World-class universities (HKU/HKUST/CUHK) and a fully funded MPhil; high rents and a finance-heavy job market. Political climate has changed since 2020.",
+   "language_for_life": "English works at university and many jobs; Cantonese/Mandarin helps a lot locally.",
+   "verdict": "top pick",
+   "sources": [
+    "https://www.immd.gov.hk/eng/services/visas/IANG.html",
+    "https://www.immd.gov.hk/pdf/IAS_pam_en.pdf",
+    "https://fytgs2025.ust.hk/",
+    "https://www.web.smlc.hku.hk/postgraduate",
+    "https://web.edu.hku.hk/programme/mphil-phd/scholarships"
+   ]
+  },
+  {
+   "country": "Singapore",
+   "region": "Asia-Pacific",
+   "cold_email": "possible",
+   "how_it_works": "NUS/NTU research master's (MSc/MEng by research) can be funded by the NUS Research Scholarship, which requires a supervisor/department to back you and a graduate assistantship (TA/RA) duty. Email professors 4-6 months before the Jan/Aug intakes. Coursework MComp/MSc are self-funded.",
+   "typical_funding": "NUS Research Scholarship: SGD 2,900/month (from 1 Jan 2026) + full tuition waiver, up to 2 years for master's.",
+   "best_programme_types": "Master's by research (NUS/NTU); quantum CS master's via NQSS (faculty nomination)",
+   "peace_rank_gpi_2025": 6,
+   "post_study_work": "Long-Term Visit Pass for IHL graduates seeking employment: 1 year, non-renewable (a work pass is still needed to work)",
+   "settlement_path": "Employment Pass then permanent residence application; PR is discretionary with no published fixed timeline (not verified).",
+   "worth_it": "NUS/NTU are top global universities and Singapore is very safe with a strong tech market; research-master's scholarships are scarce and the Employment Pass bar is high.",
+   "language_for_life": "English is enough.",
+   "verdict": "good",
+   "sources": [
+    "https://nusgs.nus.edu.sg/scholarships/nus-research-scholarship",
+    "https://nusgs.nus.edu.sg/wp-content/uploads/2026/07/NUS-Research-Scholarship-Terms-Conditions.pdf",
+    "https://nusgs.nus.edu.sg/scholarships/national-quantum-scholarships-scheme-for-masters-nqss",
+    "https://www.ica.gov.sg/reside/LTVP/apply/graduate-from-an-institute-of-higher-learning-seeking-employment-in-singapore"
+   ]
+  },
+  {
+   "country": "Australia",
+   "region": "Asia-Pacific",
+   "cold_email": "possible",
+   "how_it_works": "Master by Research / MPhil is a Higher Degree by Research: you secure a supervisor first (ANU 'strongly encourages' contacting one before applying) and compete for a Research Training Program (RTP) stipend + tuition offset. Email supervisors 4-6 months before the international round (e.g. ANU closes 31 Aug for next-year start). Coursework master's are self-funded.",
+   "typical_funding": "RTP stipend: University of Melbourne AUD 41,100/yr (2027 rate) for up to 2 years for masters by research; UNSW Canberra AUD 38,438/yr + tuition fee scholarship. International RTP places are few and competitive.",
+   "best_programme_types": "MPhil / Master by Research (2 yrs)",
+   "peace_rank_gpi_2025": 18,
+   "post_study_work": "Temporary Graduate visa (subclass 485) Post-Higher Education Work stream: Masters (research) 3 years; Masters (coursework) 2 years (official page shows conflicting tables - check); age <=35",
+   "settlement_path": "Skilled Independent visa (subclass 189, permanent) via points test (65+ points, skills assessment, invitation) or employer-sponsored Skills in Demand (482) -> permanent; new points test from 1 July 2027.",
+   "worth_it": "Well-ranked universities and good salaries; very high cost of living and competitive skilled-migration invitations.",
+   "language_for_life": "English only.",
+   "verdict": "good",
+   "sources": [
+    "https://www.education.gov.au/research-block-grants/research-training-program/research-training-program-frequently-asked-questions-students",
+    "https://scholarships.unimelb.edu.au/awards/research-training-program-scholarship",
+    "https://study.anu.edu.au/scholarships/find-scholarship/australian-government-research-training-program-rtp-stipend",
+    "https://www.unsw.edu.au/canberra/study-with-us/scholarships/postgraduate-research-scholarships",
+    "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/post-higher-education-work",
+    "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-tested"
+   ]
+  },
+  {
+   "country": "United Arab Emirates",
+   "region": "Middle East",
+   "cold_email": "possible",
+   "how_it_works": "No cold email required for MBZUAI: every admitted MSc (except the fee-paying applied AI master's) gets a full scholarship; emailing faculty helps only to show fit. Khalifa University also offers research/teaching assistantship scholarships. Apply ~Nov-Jan for August entry.",
+   "typical_funding": "MBZUAI MSc: full tuition, AED 15,500/month stipend (international), health insurance, annual airfare, visa; housing terms vary - confirm.",
+   "best_programme_types": "MSc in Machine Learning / Computer Vision / NLP at MBZUAI (2 yrs)",
+   "peace_rank_gpi_2025": 52,
+   "post_study_work": "No standard post-study work permit verified; outstanding graduates can apply for the 10-year Golden Residency (GPA >= 3.5 from a Category A UAE university, 3.8 for Category B)",
+   "settlement_path": "No permanent residence/citizenship route for most expats; long-term stay is via employer visas or the renewable 10-year Golden Visa.",
+   "worth_it": "MBZUAI is a well-funded AI-only university with strong faculty; Gulf salaries are tax-free, but the AI job market is smaller and there is no PR.",
+   "language_for_life": "English is enough for work; Arabic not required.",
+   "verdict": "good",
+   "sources": [
+    "https://mbzuai.ac.ae/admissions/graduate-masters-admissions",
+    "https://staticcdn.mbzuai.ac.ae/mbzuaiwpprd01/2024/12/Registrars-Office-Policy-Manual-1.pdf",
+    "https://icp.gov.ae/en/services/uae-golden-residency/",
+    "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa"
+   ]
+  },
+  {
+   "country": "Saudi Arabia",
+   "region": "Middle East",
+   "cold_email": "possible",
+   "how_it_works": "KAUST gives every admitted MS student the KAUST Fellowship (tuition, housing, stipend). Contacting a faculty member whose lab fits you strengthens the application; apply by the Dec-Jan rounds for August.",
+   "typical_funding": "KAUST Fellowship: full tuition, on-campus housing, health insurance, relocation, living allowance USD 20,000-30,000/yr.",
+   "best_programme_types": "MS (1.5 yrs; 2 yrs with thesis) at KAUST, often continuing to PhD",
+   "peace_rank_gpi_2025": 90,
+   "post_study_work": "No post-study work visa verified",
+   "settlement_path": "Premium Residency (Special Talent) for researchers earning >= SAR 14,000/month with 3+ years' experience: 5-year residency, renewable; route to permanent premium residency exists but is narrow.",
+   "worth_it": "KAUST is a strong, very well-resourced research university; campus is isolated and social freedoms for women have improved but differ from the West; few local AI jobs outside KAUST/Aramco/NEOM.",
+   "language_for_life": "English on campus; Arabic helps outside.",
+   "verdict": "good",
+   "sources": [
+    "https://admissions.kaust.edu.sa/study/master's-degree",
+    "https://admissions.kaust.edu.sa/about-kaust/cost-of-living",
+    "https://pr.gov.sa/pr?id=pr_product_details_apply_special_talent"
+   ]
+  },
+  {
+   "country": "Hungary",
+   "region": "Europe",
+   "cold_email": "rare",
+   "how_it_works": "Funding comes from the Stipendium Hungaricum government scholarship (Pakistan is a sending partner - confirm on the call), not from professors. Apply via the Pakistani nominating authority (HEC) and the SH portal, usually Nov-Jan for September.",
+   "typical_funding": "Stipendium Hungaricum master's: tuition-free, HUF 43,700/month stipend, free dorm or HUF 40,000/month housing contribution, medical insurance. Stipend is low.",
+   "best_programme_types": "MSc Computer Science (2 yrs) at ELTE, BME, Debrecen, Szeged",
+   "peace_rank_gpi_2025": 17,
+   "post_study_work": "Not verified (job-seeking residence after graduation not confirmed on an official page)",
+   "settlement_path": "Not verified.",
+   "worth_it": "Fully paid, safe, EU degree and cheap living; local tech salaries are low and Hungarian is needed for many jobs.",
+   "language_for_life": "Hungarian needed for most jobs outside multinationals.",
+   "verdict": "good",
+   "sources": [
+    "https://stipendiumhungaricum.hu/about/",
+    "https://stipendiumhungaricum.hu/wp-content/uploads/2025/10/BA_MA_OTM_Call_for_Applications_2026_27.pdf"
+   ]
+  },
+  {
+   "country": "China",
+   "region": "Asia-Pacific",
+   "cold_email": "strong",
+   "how_it_works": "Chinese Government Scholarship - Chinese University Program (Type B): the university nominates you; a pre-admission letter (issued via the university admissions office, usually after a professor agrees to supervise you) gets your file sent straight to the university. Email professors Oct-Jan; CSC deadlines are mostly Jan-Mar for September.",
+   "typical_funding": "CSC master's: tuition waived, CNY 3,000/month, free dormitory or accommodation subsidy, medical insurance; age <= 35.",
+   "best_programme_types": "Academic master's (2-3 yrs) in CS at Tsinghua, Peking, Zhejiang, SJTU, USTC etc. (many English-taught)",
+   "peace_rank_gpi_2025": 98,
+   "post_study_work": "No general post-study work visa verified",
+   "settlement_path": "Permanent residence for foreigners is very restricted; no realistic route verified.",
+   "worth_it": "Top Chinese universities are strong in AI and the scholarship is generous for cost of living; settlement and non-Chinese-speaking jobs are very limited.",
+   "language_for_life": "Mandarin essential for jobs and daily life.",
+   "verdict": "consider",
+   "sources": [
+    "https://campuschina.org/content/details3_74779.html",
+    "https://campuschina.org/content/details3_74776.html",
+    "https://www.campuschina.org/content/details27_100758.html"
+   ]
+  },
+  {
+   "country": "Malaysia",
+   "region": "Asia-Pacific",
+   "cold_email": "possible",
+   "how_it_works": "Master's by research students can be hired as Graduate Research Assistants (GRA) funded by the supervisor's research grant (UPM, UTM, UKM, UM). Email professors with active grants, or watch GRA vacancy boards; intakes are rolling.",
+   "typical_funding": "UPM GRA master's RM 1,800/month (no fee exemption); UTM GRA listings RM 2,000-2,300/month; USM Graduate Assistant RM 900/month.",
+   "best_programme_types": "Master of Science by Research (1.5-2 yrs)",
+   "peace_rank_gpi_2025": 13,
+   "post_study_work": "No post-study work visa verified",
+   "settlement_path": "No realistic PR route for graduates verified.",
+   "worth_it": "Cheap, peaceful, Muslim-friendly; GRA usually does not cover tuition, local salaries are low and the degree carries less weight abroad.",
+   "language_for_life": "English widely used; Malay helps.",
+   "verdict": "consider",
+   "sources": [
+    "https://sgs.upm.edu.my/financial_assistance_scholarships/scholarship_financial_assistance_upm/graduate_research_assistant_gra_new-94300",
+    "https://rmc.utm.my/gra-vacancy/",
+    "https://medic.usm.my/postgraduate/financial-assistance/usm-graduate-assistant-scheme.html"
+   ]
+  },
+  {
+   "country": "Qatar",
+   "region": "Middle East",
+   "cold_email": "possible",
+   "how_it_works": "HBKU master's stipends go to students serving as RA (10 h/week with their supervisor) and/or TA, so supervisor contact matters; Qatar University now offers a Full Scholarship Package to international master's/PhD students. Apply Dec-Mar for fall.",
+   "typical_funding": "HBKU: QAR 7,000/month for international master's students (21 months), tuition waiver merit-based and not guaranteed. QU Full Scholarship: full tuition + monthly stipend (QAR 6,000 or 10,000 tier) + QAR 4,000 housing, airfare, healthcare.",
+   "best_programme_types": "MS Data Science & Engineering / Computer Science (HBKU, QU)",
+   "peace_rank_gpi_2025": 27,
+   "post_study_work": "No post-study work visa verified",
+   "settlement_path": "No permanent residence route for most expats; employer-sponsored residency only.",
+   "worth_it": "Safe, tax-free, decent stipends; small research and tech job market, no settlement.",
+   "language_for_life": "English is enough at work.",
+   "verdict": "consider",
+   "sources": [
+    "https://www.hbku.edu.qa/en/scholarship",
+    "https://www.hbku.edu.qa/en/cse/ms-data-science-engineering",
+    "https://www.qu.edu.qa/en-us/newsroom/newsdetails/33938"
+   ]
+  },
+  {
+   "country": "USA",
+   "region": "North America",
+   "cold_email": "possible",
+   "how_it_works": "MS funding is usually not guaranteed (Georgia Tech, Purdue, UT Austin say so); some MS students get RA/TA after building a relationship with a faculty member once on campus. Funded routes are mainly PhD. Cold-email professors only if you would consider a PhD or a research MS that explicitly offers assistantships.",
+   "typical_funding": "Not guaranteed for MS; an RA/TA typically waives tuition plus a stipend, amounts vary by university (not verified).",
+   "best_programme_types": "Research/thesis MS at state universities, or direct PhD (funded)",
+   "peace_rank_gpi_2025": 128,
+   "post_study_work": "Optional Practical Training: 12 months + 24-month STEM OPT extension (up to 3 years total for CS)",
+   "settlement_path": "H-1B (annual cap with a 20,000 US-master's quota; weighted selection by wage level from FY2027) then employer-sponsored green card; no fixed timeline.",
+   "worth_it": "Top universities and highest tech salaries; expensive, H-1B is uncertain, and the country ranks 128/163 for peace.",
+   "language_for_life": "English only.",
+   "verdict": "consider",
+   "sources": [
+    "https://www.cc.gatech.edu/ms-computer-science-admissions-faq",
+    "https://www.cs.purdue.edu/graduate/financial_support/index.html",
+    "https://www.cs.utexas.edu/graduate-program/financial-information",
+    "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students",
+    "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/h-1b-electronic-registration-process",
+    "https://www.uscis.gov/newsroom/news-releases/dhs-changes-process-for-awarding-h-1b-work-visas-to-better-protect-american-workers"
+   ]
+  },
+  {
+   "country": "New Zealand",
+   "region": "Asia-Pacific",
+   "cold_email": "rare",
+   "how_it_works": "Master's are mainly fee-paying; some universities offer research-master's scholarships but funding via professors is uncommon (no official page verified). Cold emails matter mostly for PhD.",
+   "typical_funding": "Not verified.",
+   "best_programme_types": "Master's by research / thesis",
+   "peace_rank_gpi_2025": 3,
+   "post_study_work": "Post-study work visa up to 3 years for a master's (min. 30 weeks full-time study in NZ)",
+   "settlement_path": "Skilled Migrant Category resident visa: a NZ master's (30 weeks full-time study) gives 6 points; qualification points changed 24 Aug 2026 - check INZ.",
+   "worth_it": "Extremely peaceful (rank 3) with a generous work visa and a points route; small tech job market and the master's is usually self-funded.",
+   "language_for_life": "English only.",
+   "verdict": "consider",
+   "sources": [
+    "https://www.immigration.govt.nz/new-zealand-visas/visas/visa/post-study-work-visa",
+    "https://www.immigration.govt.nz/visas/skilled-migrant-category-resident-visa/",
+    "https://www.immigration.govt.nz/about-us/news-centre/further-changes-to-the-skilled-migrant-category-to-come-into-effect-in-august-2026/"
+   ]
+  },
+  {
+   "country": "Germany",
+   "region": "Europe",
+   "cold_email": "rare",
+   "how_it_works": "Master's are not funded by professors; admission is by application (uni-assist/university). But public universities charge no tuition (except Baden-Wuerttemberg EUR 1,500/semester and some Bavarian programmes), and cold emails to labs can land a paid student-assistant (HiWi) job once enrolled. External: DAAD scholarships.",
+   "typical_funding": "Tuition-free at most public universities; semester contribution EUR 150-400; HiWi part-time pay (amount not verified). You must show blocked-account living funds for the visa.",
+   "best_programme_types": "MSc Informatik / Data Science / AI (2 yrs) at TUM, RWTH, KIT, Saarland, TU Berlin",
+   "peace_rank_gpi_2025": 20,
+   "post_study_work": "Residence permit to seek employment after graduation: up to 18 months, any work allowed",
+   "settlement_path": "Settlement permit after about 2 years of qualified employment/EU Blue Card (B1 German generally required); Blue Card holders can be faster.",
+   "worth_it": "Very good value (near-free tuition), strong engineering industry and fast settlement; tech job market cooler recently and German strongly preferred outside big tech.",
+   "language_for_life": "German needed for most jobs outside international tech companies and for settlement (B1).",
+   "verdict": "consider",
+   "sources": [
+    "https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Arbeit/Hochschulabsolvent/hochschulabsolvent-node.html",
+    "https://www.make-it-in-germany.com/en/staying-in-germany-after-studies",
+    "https://mwk.baden-wuerttemberg.de/de/hochschulen-studium/studieren-in-bw/studienfinanzierung/gebuehren-fuer-internationale-studierende-und-zweitstudium/tuition-fees-for-international-students",
+    "https://www.daad.de/en/study-and-research-in-germany/plan-your-studies/costs-of-education-and-living/"
+   ]
+  },
+  {
+   "country": "Ireland",
+   "region": "Europe",
+   "cold_email": "rare",
+   "how_it_works": "Master's are admitted centrally and funded only by scholarships; professors do not pay master's students. Cold emails are useful for PhD positions (salaried in this country) or student-assistant jobs. Occasional funded research master's on professors' grants exist but are uncommon.",
+   "typical_funding": "Government of Ireland International Education Scholarship (amount not verified here).",
+   "best_programme_types": "Taught MSc (1 yr) or MSc by research",
+   "peace_rank_gpi_2025": 2,
+   "post_study_work": "Third Level Graduate Programme (Stamp 1G): master's (NFQ level 9) 12 months + 12-month renewal = up to 2 years",
+   "settlement_path": "Critical Skills Employment Permit -> Stamp 4 after ~21 months-2 years -> long-term residency after 5 years.",
+   "worth_it": "Very peaceful (rank 2), English-speaking EU tech hub (Dublin); expensive housing and fees.",
+   "language_for_life": "English only.",
+   "verdict": "not recommended for funded master's",
+   "sources": [
+    "https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/third-level-graduate-programme/",
+    "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit/",
+    "https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/long-term-residency/"
+   ]
+  },
+  {
+   "country": "Austria",
+   "region": "Europe",
+   "cold_email": "rare",
+   "how_it_works": "Master's are admitted centrally and funded only by scholarships; professors do not pay master's students. Cold emails are useful for PhD positions (salaried in this country) or student-assistant jobs.",
+   "typical_funding": "Low non-EU tuition at public universities (amount not verified).",
+   "best_programme_types": "MSc (2 yrs) at TU Wien, TU Graz, JKU Linz",
+   "peace_rank_gpi_2025": 4,
+   "post_study_work": "One-time 12-month renewal of the student permit to look for work",
+   "settlement_path": "Red-White-Red Card (no labour-market test for Austrian graduates) -> RWR Card plus after 21 of 24 months -> long-term residence later.",
+   "worth_it": "Very peaceful (rank 4), cheap tuition; German needed for most jobs.",
+   "language_for_life": "German needed.",
+   "verdict": "not recommended for funded master's",
+   "sources": [
+    "https://www.migration.gv.at/en/types-of-immigration/permanent-immigration/graduates/",
+    "https://www.migration.gv.at/en/types-of-immigration/permanent-immigration/redwhiteredcardplus/"
+   ]
+  },
+  {
+   "country": "Switzerland",
+   "region": "Europe",
+   "cold_email": "rare",
+   "how_it_works": "Master's are admitted centrally and funded only by scholarships; professors do not pay master's students. Cold emails are useful for PhD positions (salaried in this country) or student-assistant jobs. ETH/EPFL have merit master's scholarships (not professor-funded).",
+   "typical_funding": "ETH Excellence / EPFL Excellence Fellowships exist (amounts not verified here).",
+   "best_programme_types": "MSc CS (1.5-2 yrs) at ETH Zurich, EPFL",
+   "peace_rank_gpi_2025": 5,
+   "post_study_work": "6 months after graduation to look for a job matching your qualification",
+   "settlement_path": "C settlement permit after 10 years for Pakistani nationals (5 only for treaty countries).",
+   "worth_it": "World-class (ETH/EPFL) and top salaries; very expensive, quota-limited work permits, slow settlement.",
+   "language_for_life": "German/French needed outside international firms.",
+   "verdict": "not recommended for funded master's",
+   "sources": [
+    "https://www.sem.admin.ch/sem/en/home/themen/arbeit/faq.html",
+    "https://www.sem.admin.ch/sem/en/home/themen/fza_schweiz-eu-efta/eu-efta_buerger_schweiz/faq.html"
+   ]
+  },
+  {
+   "country": "Portugal",
+   "region": "Europe",
+   "cold_email": "rare",
+   "how_it_works": "Master's are admitted centrally and funded only by scholarships; professors do not pay master's students. Cold emails are useful for PhD positions (salaried in this country) or student-assistant jobs.",
+   "typical_funding": "No professor-funded master's; only national/EU scholarships (not verified here).",
+   "best_programme_types": "Taught MSc (2 yrs) - Lisbon, Porto",
+   "peace_rank_gpi_2025": 7,
+   "post_study_work": "Not verified (general job-seeker visa only; skilled job-seeker visa suspended)",
+   "settlement_path": "Not verified.",
+   "worth_it": "Lower-cost EU degree; local tech salaries are modest and the local language matters for jobs.",
+   "language_for_life": "Local language needed for most jobs and settlement.",
+   "verdict": "not recommended for funded master's",
+   "sources": [
+    "https://vistos.mne.gov.pt/en/national-visas/general-information/type-of-visa"
+   ]
+  },
+  {
+   "country": "Denmark",
+   "region": "Europe",
+   "cold_email": "rare",
+   "how_it_works": "Master's are admitted centrally and funded only by scholarships; professors do not pay master's students. Cold emails are useful for PhD positions (salaried in this country) or student-assistant jobs.",
+   "typical_funding": "Non-EU tuition; limited government/university scholarships (not verified).",
+   "best_programme_types": "MSc (2 yrs) at DTU, Copenhagen, Aarhus",
+   "peace_rank_gpi_2025": 8,
+   "post_study_work": "Job-seeking residence permit: 1 year for master's students whose study permit was applied for on/after 1 Oct 2026 (3 years if applied before)",
+   "settlement_path": "Permanent residence normally after 8 years; 4 years if supplementary requirements (Danish test, full-time work, income) are met.",
+   "worth_it": "Excellent quality of life; tuition high and settlement slow.",
+   "language_for_life": "Danish needed for PR and many jobs.",
+   "verdict": "not recommended for funded master's",
+   "sources": [
+    "https://www.nyidanmark.dk/de-DE/You-want-to-apply/Study/Study---job-seeking/Study---3-years-job-seeking",
+    "https://www.nyidanmark.dk/de-DE/You-want-to-apply/Permanent-residence-permit/Permanent-residence"
+   ]
+  },
+  {
+   "country": "Finland",
+   "region": "Europe",
+   "cold_email": "rare",
+   "how_it_works": "Master's are admitted centrally and funded only by scholarships; professors do not pay master's students. Cold emails are useful for PhD positions (salaried in this country) or student-assistant jobs.",
+   "typical_funding": "Non-EU tuition with university scholarships/tuition waivers (amounts not verified here).",
+   "best_programme_types": "MSc (2 yrs) at Aalto, Helsinki, Tampere",
+   "peace_rank_gpi_2025": 10,
+   "post_study_work": "Extended permit to look for work or start a business: up to 2 years (can be split), unrestricted work",
+   "settlement_path": "Permanent residence after 4-6 years on an A permit (from 8 Jan 2026; 4-year paths include EUR 40,000 income or C1 language); the residence-period rule does not apply to applicants with a Finnish higher-education degree under the new rules - check Migri.",
+   "worth_it": "Very safe, good education; small job market and Finnish preferred by many employers.",
+   "language_for_life": "Finnish/Swedish important for most jobs outside tech.",
+   "verdict": "not recommended for funded master's",
+   "sources": [
+    "https://migri.fi/en/extended-permit-to-look-for-work-or-to-start-a-business-after-studies",
+    "https://migri.fi/en/period-of-residence-requirement",
+    "https://migri.fi/en/information-on-permanent-residence-permits"
+   ]
+  },
+  {
+   "country": "Czech Republic",
+   "region": "Europe",
+   "cold_email": "rare",
+   "how_it_works": "Master's are admitted centrally and funded only by scholarships; professors do not pay master's students. Cold emails are useful for PhD positions (salaried in this country) or student-assistant jobs.",
+   "typical_funding": "No professor-funded master's; only national/EU scholarships (not verified here).",
+   "best_programme_types": "Taught MSc (2 yrs) - CTU Prague, Charles University (Czech-taught programmes are tuition-free)",
+   "peace_rank_gpi_2025": 11,
+   "post_study_work": "Long-term residence permit to seek employment/start a business: up to 9 months, not extendable, free labour-market access",
+   "settlement_path": "Not verified.",
+   "worth_it": "Lower-cost EU degree; local tech salaries are modest and the local language matters for jobs.",
+   "language_for_life": "Local language needed for most jobs and settlement.",
+   "verdict": "not recommended for funded master's",
+   "sources": [
+    "https://ipc.gov.cz/en/visa-and-residence-permit-types/third-country-nationals/long-term-residence-permits/long-term-residence-permit-for-the-purpose-of-seeking-employment-or-starting-a-business/"
+   ]
+  },
+  {
+   "country": "Netherlands",
+   "region": "Europe",
+   "cold_email": "rare",
+   "how_it_works": "Master's are admitted centrally and funded only by scholarships; professors do not pay master's students. Cold emails are useful for PhD positions (salaried in this country) or student-assistant jobs.",
+   "typical_funding": "Non-EU tuition is high; partial scholarships (e.g. Holland Scholarship, university excellence awards) - amounts not verified here.",
+   "best_programme_types": "MSc CS/AI (2 yrs) at TU Delft, UvA, Eindhoven",
+   "peace_rank_gpi_2025": 14,
+   "post_study_work": "Orientation year (zoekjaar hoogopgeleiden): 1 year, work freely, not extendable",
+   "settlement_path": "Highly skilled migrant permit at a reduced salary criterion (EUR 3,122/month gross, H2 2026) after the orientation year; permanent residence after 5 years (EU long-term after 2 years possible for some Blue Card holders).",
+   "worth_it": "Strong universities and English-friendly tech market; expensive tuition and housing shortage.",
+   "language_for_life": "English works in tech; Dutch helps and is needed for integration.",
+   "verdict": "not recommended for funded master's",
+   "sources": [
+    "https://ind.nl/en/residence-permits/work/residence-permit-for-orientation-year",
+    "https://ind.nl/en/required-amounts-income-requirements",
+    "https://ind.nl/en/residence-permits/work/highly-skilled-migrant"
+   ]
+  },
+  {
+   "country": "Belgium",
+   "region": "Europe",
+   "cold_email": "rare",
+   "how_it_works": "Master's are admitted centrally and funded only by scholarships; professors do not pay master's students. Cold emails are useful for PhD positions (salaried in this country) or student-assistant jobs.",
+   "typical_funding": "No professor-funded master's; only national/EU scholarships (not verified here).",
+   "best_programme_types": "Taught MSc (2 yrs) - KU Leuven, Ghent",
+   "peace_rank_gpi_2025": 16,
+   "post_study_work": "Search year after higher studies: up to 12 months (job-seeker A card)",
+   "settlement_path": "Not verified.",
+   "worth_it": "Lower-cost EU degree; local tech salaries are modest and the local language matters for jobs.",
+   "language_for_life": "Local language needed for most jobs and settlement.",
+   "verdict": "not recommended for funded master's",
+   "sources": [
+    "https://dofi.ibz.be/en/themes/third-country-nationals/study/search-year-after-higher-studies"
+   ]
+  },
+  {
+   "country": "Estonia",
+   "region": "Europe",
+   "cold_email": "rare",
+   "how_it_works": "Master's are admitted centrally and funded only by scholarships; professors do not pay master's students. Cold emails are useful for PhD positions (salaried in this country) or student-assistant jobs.",
+   "typical_funding": "No professor-funded master's; only national/EU scholarships (not verified here).",
+   "best_programme_types": "Taught MSc (2 yrs) - TalTech, Tartu",
+   "peace_rank_gpi_2025": 24,
+   "post_study_work": "Stay up to 270 days (~9 months) after study permit ends to find a job",
+   "settlement_path": "Not verified.",
+   "worth_it": "Lower-cost EU degree; local tech salaries are modest and the local language matters for jobs.",
+   "language_for_life": "Local language needed for most jobs and settlement.",
+   "verdict": "not recommended for funded master's",
+   "sources": [
+    "https://www.politsei.ee/en/instructions/applying-for-a-residence-permit/expiry-and-revocation-of-a-residence-permit",
+    "https://www.studyinestonia.ee/working"
+   ]
+  },
+  {
+   "country": "Spain",
+   "region": "Europe",
+   "cold_email": "rare",
+   "how_it_works": "Master's are admitted centrally and funded only by scholarships; professors do not pay master's students. Cold emails are useful for PhD positions (salaried in this country) or student-assistant jobs.",
+   "typical_funding": "No professor-funded master's; only national/EU scholarships (not verified here).",
+   "best_programme_types": "Taught MSc (2 yrs) - UPM, UPC, UC3M",
+   "peace_rank_gpi_2025": 25,
+   "post_study_work": "Job-search residence after studies: official sheet says 24 months, 2025 reform says 12 months - not verified which applies",
+   "settlement_path": "Not verified.",
+   "worth_it": "Lower-cost EU degree; local tech salaries are modest and the local language matters for jobs.",
+   "language_for_life": "Local language needed for most jobs and settlement.",
+   "verdict": "not recommended for funded master's",
+   "sources": [
+    "https://www.inclusion.gob.es/en/web/migraciones/w/20.-autorizacion-de-residencia-para-busqueda-de-empleo-o-inicio-de-proyecto-empresarial"
+   ]
+  },
+  {
+   "country": "UK",
+   "region": "Europe",
+   "cold_email": "rare",
+   "how_it_works": "Master's are admitted centrally and funded only by scholarships; professors do not pay master's students. Cold emails are useful for PhD positions (salaried in this country) or student-assistant jobs. For Pakistanis the realistic funded routes are Chevening and Commonwealth scholarships.",
+   "typical_funding": "Chevening / Commonwealth Shared Scholarships (full; amounts not verified here).",
+   "best_programme_types": "1-year taught MSc",
+   "peace_rank_gpi_2025": 30,
+   "post_study_work": "Graduate visa: 2 years if applied by 31 Dec 2026, 18 months from 1 Jan 2027; not extendable",
+   "settlement_path": "Skilled Worker -> settlement moving from 5 to 10 years (HC 791, Dec 2026); 5 years still possible if paid >= GBP 50,271.",
+   "worth_it": "Strong universities and short degrees; settlement getting much harder.",
+   "language_for_life": "English only.",
+   "verdict": "not recommended for funded master's",
+   "sources": [
+    "https://www.gov.uk/graduate-visa",
+    "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible"
+   ]
+  },
+  {
+   "country": "Norway",
+   "region": "Europe",
+   "cold_email": "rare",
+   "how_it_works": "Master's are admitted centrally and funded only by scholarships; professors do not pay master's students. Cold emails are useful for PhD positions (salaried in this country) or student-assistant jobs. Norway introduced tuition fees for non-EU students.",
+   "typical_funding": "Not verified.",
+   "best_programme_types": "MSc (2 yrs) at NTNU, Oslo",
+   "peace_rank_gpi_2025": 32,
+   "post_study_work": "Job seeker permit after Norwegian degree: max 1 year (does not count towards PR)",
+   "settlement_path": "Permanent residence after 3 years as a skilled worker, with A2 oral Norwegian and a social-studies test.",
+   "worth_it": "High salaries and safety; very expensive and Norwegian needed for most jobs.",
+   "language_for_life": "Norwegian required for settlement (A2) and most jobs.",
+   "verdict": "not recommended for funded master's",
+   "sources": [
+    "https://www.udi.no/en/want-to-apply/work-immigration/job-seekers/",
+    "https://www.udi.no/en/important-messages/changes-to-the-requirements-for-a-permanent-residence-permit/"
+   ]
+  },
+  {
+   "country": "Italy",
+   "region": "Europe",
+   "cold_email": "rare",
+   "how_it_works": "Master's are admitted centrally and funded only by scholarships; professors do not pay master's students. Cold emails are useful for PhD positions (salaried in this country) or student-assistant jobs.",
+   "typical_funding": "No professor-funded master's; only national/EU scholarships (not verified here).",
+   "best_programme_types": "Taught MSc (2 yrs) - Politecnico di Milano/Torino, Sapienza (regional need-based DSU grants exist)",
+   "peace_rank_gpi_2025": 33,
+   "post_study_work": "'Attesa occupazione' job-seeking permit: up to 12 months after graduating",
+   "settlement_path": "Not verified.",
+   "worth_it": "Lower-cost EU degree; local tech salaries are modest and the local language matters for jobs.",
+   "language_for_life": "Local language needed for most jobs and settlement.",
+   "verdict": "not recommended for funded master's",
+   "sources": [
+    "https://questure.poliziadistato.it/statics/50/attesa-occupazione.pdf?lang=it",
+    "https://integrazionemigranti.gov.it/it-it/Ricerca-news/Dettaglio-news/id/3301/Conversione-del-permesso-di-soggiorno-da-studio-a-lavoro-Cosa-e-cambiato-con-il-decreto-Cutro"
+   ]
+  },
+  {
+   "country": "Sweden",
+   "region": "Europe",
+   "cold_email": "rare",
+   "how_it_works": "Master's are admitted centrally and funded only by scholarships; professors do not pay master's students. Cold emails are useful for PhD positions (salaried in this country) or student-assistant jobs.",
+   "typical_funding": "Non-EU tuition; Swedish Institute and university scholarships (amounts not verified here).",
+   "best_programme_types": "MSc (2 yrs) at KTH, Chalmers, Lund, Uppsala",
+   "peace_rank_gpi_2025": 35,
+   "post_study_work": "Residence permit to look for work after studies: up to 1 year",
+   "settlement_path": "Permanent residence after 4 years on a work permit within the last 7 (salary >= 90% of median for permits from June 2026); some rules shortened in 2026 - check.",
+   "worth_it": "Good universities and work-life balance; tuition expensive and tech jobs often prefer Swedish.",
+   "language_for_life": "English workable in tech; Swedish important long-term.",
+   "verdict": "not recommended for funded master's",
+   "sources": [
+    "https://www.migrationsverket.se/en/you-want-to-extend/study/look-for-work-after-completing-your-studies-in-sweden.html",
+    "https://www.migrationsverket.se/en/you-want-to-extend/work/employee-or-self-employed/employees.html"
+   ]
+  },
+  {
+   "country": "Poland",
+   "region": "Europe",
+   "cold_email": "rare",
+   "how_it_works": "Master's are admitted centrally and funded only by scholarships; professors do not pay master's students. Cold emails are useful for PhD positions (salaried in this country) or student-assistant jobs.",
+   "typical_funding": "No professor-funded master's; only national/EU scholarships (not verified here).",
+   "best_programme_types": "Taught MSc (2 yrs) - Warsaw University of Technology, AGH",
+   "peace_rank_gpi_2025": 36,
+   "post_study_work": "Temporary residence permit for graduates seeking work: 9 months, once",
+   "settlement_path": "Not verified.",
+   "worth_it": "Lower-cost EU degree; local tech salaries are modest and the local language matters for jobs.",
+   "language_for_life": "Local language needed for most jobs and settlement.",
+   "verdict": "not recommended for funded master's",
+   "sources": [
+    "https://www.gov.pl/web/udsc-en/permit-for-temporary-residence--graduate",
+    "https://mos.cudzoziemcy.gov.pl/en/informacje/absolwent_EN/wprowadzenie_EN"
+   ]
+  },
+  {
+   "country": "France",
+   "region": "Europe",
+   "cold_email": "rare",
+   "how_it_works": "Master's are admitted centrally and funded only by scholarships; professors do not pay master's students. Cold emails are useful for PhD positions (salaried in this country) or student-assistant jobs.",
+   "typical_funding": "No professor-funded master's; only national/EU scholarships (not verified here).",
+   "best_programme_types": "Taught MSc (2 yrs) - Paris-Saclay, Sorbonne, Grenoble (Eiffel scholarship)",
+   "peace_rank_gpi_2025": 74,
+   "post_study_work": "APS / job-seeker residence permit: 12 months, non-renewable",
+   "settlement_path": "Not verified.",
+   "worth_it": "Lower-cost EU degree; local tech salaries are modest and the local language matters for jobs.",
+   "language_for_life": "Local language needed for most jobs and settlement.",
+   "verdict": "not recommended for funded master's",
+   "sources": [
+    "https://www.campusfrance.org/en/temporary-resident-permit-aps",
+    "https://www.campusfrance.org/en/job-seeker-business-creator-residence-permit"
+   ]
+  },
+  {
+   "country": "Turkey",
+   "region": "Europe",
+   "cold_email": "rare",
+   "how_it_works": "Funding comes from Turkiye Burslari (government scholarship), not professors. Applications usually Jan-Feb.",
+   "typical_funding": "Turkiye Burslari master's: tuition, TRY 9,500/month (official page; other official pages show lower older figures), first-year dorm, Turkish course, flight, health insurance.",
+   "best_programme_types": "MSc (2 yrs) at METU, Bogazici, Bilkent, ITU",
+   "peace_rank_gpi_2025": 146,
+   "post_study_work": "Not verified",
+   "settlement_path": "Not verified.",
+   "worth_it": "Good universities and Muslim-majority culture, but high inflation, low peace ranking (146) and weak settlement value.",
+   "language_for_life": "Turkish needed.",
+   "verdict": "not recommended for funded master's",
+   "sources": [
+    "https://www.turkiyeburslari.gov.tr/whyturkiyescholarships"
+   ]
+  }
+ ]
+}

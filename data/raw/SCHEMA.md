@@ -1,6 +1,6 @@
 # Record schema (research agents MUST follow exactly)
 
-Today is 2026-12-23. Output = a JSON array written with the Write tool (UTF-8) to the path given in your task.
+Today is 2026-12-24. Output = a JSON array written with the Write tool (UTF-8) to the path given in your task.
 
 ```json
 {

@@ -41,3 +41,12 @@ Open gaps: Science Tokyo, Kyoto, NAIST, UNIST, SNU internships; Saudi, Greece, C
 | 26 | Turkey deep sweep (TUBITAK 2215, METU, ITU...) | turkey2.json | done (7; ITU-DeepMind + Ozyegin best; TUBITAK 2215 discontinued) |
 | 27 | Europe internships pass 2 | intern_europe2.json | done (3: IMDEA Software, EPFL E3, BSC; most others partner/home-only) |
 | 28 | Conference travel grants + fellowships | conf_fellow.json | done (13; GSoC, Outreachy, SIGCHI Marsden, EACL, WiML...) |
+
+## Round 5 (2026-12-24): re-verify + Turkey/Italy internships + Nordic/Swiss + China + cold-email countries page
+| # | Job | Output | Status |
+|---|-----|--------|--------|
+| 29-30 | Re-verify 115 records closing within 70 days | _verify_1/2_out.json | running |
+| 31 | Turkey + Italy internships & fellowships | tr_it_intern.json | running |
+| 32 | Finland / Norway / Switzerland (+DK/AT) master's | nordic_swiss.json | done (5; Norway none, Swiss none new, Finland mostly discounts) |
+| 33 | China master's | china2.json | running |
+| 34 | Cold-email countries guide | data/countries.json | done (34 countries; top picks Japan, Canada, Taiwan, Korea, Hong Kong) |

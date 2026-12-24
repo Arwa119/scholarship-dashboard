@@ -54,6 +54,33 @@ h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1; letter-spacing: -.01
 .stats dt { font-size: .75rem; color: var(--muted); line-height: 1.3; min-height: 2.6em; }
 .stats dd { margin: 4px 0 0; font: 600 2rem/1 'Source Serif 4', Georgia, serif; font-variant-numeric: tabular-nums; }
 
+/* page nav */
+.topnav { display: flex; gap: 4px; margin: -16px 0 24px; }
+.topnav a { padding: 6px 12px; border-radius: 4px; text-decoration: none; color: var(--ink-2); font-size: .9rem; }
+.topnav a[aria-current='page'] { background: var(--ink); color: var(--paper); font-weight: 600; }
+.topnav a:not([aria-current]):hover { background: var(--card); }
+
+/* countries page */
+.masthead-single { grid-template-columns: 1fr; }
+.legend { margin: 20px 0 4px; display: grid; gap: 6px; font-size: .9rem; color: var(--ink-2); }
+.legend p { margin: 0; }
+.str-strong { --c: var(--masters); }
+.str-possible { --c: var(--soon); }
+.str-rare { --c: var(--muted); }
+.countries { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 8px; }
+.country { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 16px 18px; }
+.country header { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.country h3 { margin: 0; font: 600 1.25rem 'Source Serif 4', Georgia, serif; }
+.country .meta { display: flex; gap: 14px; flex-wrap: wrap; font-size: .85rem; margin: 6px 0 4px; }
+.verdict { font-weight: 600; text-transform: capitalize; }
+.v-top { color: var(--accent); }
+.v-good { color: var(--erasmus); }
+.v-consider { color: var(--soon); }
+.v-not { color: var(--urgent); }
+.country dl { margin: 8px 0 0; display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 6px 12px; font-size: .9rem; }
+.country dt { color: var(--muted); font-size: .75rem; text-transform: uppercase; letter-spacing: .05em; padding-top: 2px; }
+.country dd { margin: 0; color: var(--ink-2); }
+
 /* next up */
 .next { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
 .next-card {
@@ -180,6 +207,9 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line);
   .detail-side { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); padding-top: 8px; }
 }
 @media (max-width: 600px) {
+  .countries { grid-template-columns: 1fr; }
+  .country dl { grid-template-columns: 1fr; }
+  .country dt { padding-top: 6px; }
   .wrap { padding: 24px 16px 48px; }
   .stats { grid-template-columns: repeat(2, 1fr); row-gap: 16px; }
   .list-head { flex-direction: column; align-items: stretch; }

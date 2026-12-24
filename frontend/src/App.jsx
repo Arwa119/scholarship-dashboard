@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
+import Countries from './Countries.jsx'
 import { daysLeft, status, nextUp, sortItems, parseDate, matches, LANG_FILTERS, langMatch, langHint, FEE_FILTERS, feeMatch } from './logic.js'
 
 const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d } catch { return d } }
@@ -144,7 +145,22 @@ function Detail({ s, done, toggle }) {
   )
 }
 
+function Nav({ page }) {
+  return (
+    <nav className="topnav" aria-label="Pages">
+      <a href="#" aria-current={page !== '#countries' ? 'page' : undefined}>Opportunities</a>
+      <a href="#countries" aria-current={page === '#countries' ? 'page' : undefined}>Cold-email countries</a>
+    </nav>
+  )
+}
+
 export default function App() {
+  const [page, setPage] = useState(() => window.location.hash)
+  useEffect(() => {
+    const on = () => { setPage(window.location.hash); window.scrollTo(0, 0) }
+    window.addEventListener('hashchange', on)
+    return () => window.removeEventListener('hashchange', on)
+  }, [])
   const [data, setData] = useState(null)
   const [error, setError] = useState(null)
   const [q, setQ] = useState('')
@@ -223,11 +239,13 @@ export default function App() {
     setQ(''); setCat('all'); setSt('all'); setFit('all'); setHideLow(true); setFunding('all'); setCountry('all'); setLang('all'); setFee('all'); setMonth(null)
   }
 
+  if (page === '#countries') return <main className="wrap"><Nav page={page} /><Countries /></main>
   if (error) return <main className="wrap"><p className="empty">Couldn't load scholarships.json ({error}).</p></main>
   if (!data) return <main className="wrap"><p className="empty">Loading…</p></main>
 
   return (
     <main className="wrap">
+      <Nav page={page} />
       <header className="masthead">
         <div>
           <p className="eyebrow">Fall 2027 intake · {data.count} opportunities · checked {fmt(data.generated)}</p>

@@ -116,6 +116,9 @@ def main():
     text = json.dumps(doc, ensure_ascii=False, indent=1)
     (ROOT / "data" / "scholarships.json").write_text(text, encoding="utf-8")
     (ROOT / "frontend" / "public" / "scholarships.json").write_text(text, encoding="utf-8")
+    countries = ROOT / "data" / "countries.json"  # the cold-email guide page reads this
+    if countries.exists():
+        (ROOT / "frontend" / "public" / "countries.json").write_text(countries.read_text(encoding="utf-8"), encoding="utf-8")
     print(f"total {len(out)}")
 
 

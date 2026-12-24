@@ -1,6 +1,7 @@
 node_modules/
 frontend/dist/
 frontend/public/scholarships.json
+frontend/public/countries.json
 __pycache__/
 .env
 data/raw/_*

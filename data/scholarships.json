@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23",
- "count": 330,
+ "generated": "2026-12-24",
+ "count": 339,
  "scholarships": [
   {
    "id": "guelph-msc-computer-science-thesis",
@@ -4118,6 +4118,283 @@
     "waiver": "Only an ACM web account needed; no fee mentioned",
     "source": "https://women.acm.org/scholarships/"
    }
+  },
+  {
+   "id": "csc-type-b-tianjin-university-high-level-postgraduate",
+   "name": "Chinese Government Scholarship - High-Level Postgraduate Program (Type B), Tianjin University",
+   "provider": "China Scholarship Council / Tianjin University (agency 10056)",
+   "category": "masters",
+   "country": "China",
+   "levels": [
+    "Masters",
+    "PhD"
+   ],
+   "funding": "Full",
+   "funding_details": "Tuition and on-campus housing waived, stipend CNY 3,000/month for master's, CSC comprehensive medical insurance; 2-3 years for master's.",
+   "deadline": "2027-01-15",
+   "deadline_precision": "exact",
+   "opens": "2026-10-20",
+   "deadline_note": "Apply in CSC system (agency 10056, category B) then upload CSC form to TJU platform tju.at0086.cn by 15 Jan 2027.",
+   "eligibility": "Non-Chinese citizens with a bachelor's degree, age 35 or under for master's, good health. Final-year students may submit a pre-graduation certificate and give the final degree after admission.",
+   "documents": [
+    "CSC application form",
+    "Notarized degree/pre-graduation certificate",
+    "Notarized transcripts",
+    "Passport (valid beyond Sep 2027)",
+    "IELTS/TOEFL or English-medium certificate",
+    "CV from high school onward (template)",
+    "Study plan 1000+ words (signed by professor if contacted)",
+    "2 recommendation letters (associate prof+)",
+    "Foreigner Physical Examination Form (after 30 Sep 2026)",
+    "Non-criminal record (within 6 months)",
+    "Optional TJU professor intent-to-accept form"
+   ],
+   "english_test": "IELTS 6.0 / TOEFL 80; English-taught degree certificate accepted instead",
+   "official_url": "https://sie.tju.edu.cn/jxj/zgzfjxj/202610/t20261020_324757.html",
+   "source_urls": [
+    "https://sie.tju.edu.cn/jxj/zgzfjxj/202610/t20261020_324757.html"
+   ],
+   "verified": true,
+   "fit": "high",
+   "fit_note": "Full CSC award, MOI accepted, professor letter optional; confirm English-taught CS/software programme in TJU's 2027 catalog (Excel).",
+   "pakistan_eligible": true,
+   "tags": [
+    "CSC",
+    "Type B",
+    "China",
+    "Computer Science",
+    "Software Engineering",
+    "MOI accepted"
+   ],
+   "language": {
+    "required": "waivable",
+    "when": "at_application",
+    "tests": [
+     "IELTS",
+     "TOEFL",
+     "MOI"
+    ],
+    "ielts": "6.0",
+    "toefl": "80 iBT",
+    "duolingo": null,
+    "moi_accepted": true,
+    "note": "If highest degree was taught fully in English, a school-issued English-taught certificate replaces IELTS/TOEFL.",
+    "source": "https://sie.tju.edu.cn/jxj/zgzfjxj/202610/t20261020_324757.html"
+   },
+   "application_fee": {
+    "required": null,
+    "amount": null,
+    "waiver": "Fee not mentioned in the 2027 CSC notice.",
+    "source": "https://sie.tju.edu.cn/jxj/zgzfjxj/202610/t20261020_324757.html"
+   },
+   "source_file": "china2"
+  },
+  {
+   "id": "csc-type-b-hit-harbin-institute-of-technology",
+   "name": "Chinese Government Scholarship (Type B), Harbin Institute of Technology",
+   "provider": "China Scholarship Council / Harbin Institute of Technology (code 10213)",
+   "category": "masters",
+   "country": "China",
+   "levels": [
+    "Masters",
+    "PhD"
+   ],
+   "funding": "Full",
+   "funding_details": "Tuition, on-campus dormitory, medical insurance (CNY 800/yr) and stipend CNY 3,000/month for master's; Faculty of Computing master's lasts 2.5 years.",
+   "deadline": "2027-02-20",
+   "deadline_precision": "exact",
+   "opens": "2026-11-01",
+   "deadline_note": "2027 application opened 1 Nov 2026, deadline 20 Feb 2027; Type B, HIT code 10213. A separate HIT International Students Scholarship may run later.",
+   "eligibility": "Non-Chinese citizens in good health, bachelor's degree, under 35 for master's; cannot hold multiple scholarships. Prospective graduates may submit expected-degree certificates.",
+   "documents": [
+    "CSC application form",
+    "Notarized degree/expected-degree certificate and transcripts",
+    "Study plan 1500+ words (template)",
+    "2 recommendation letters",
+    "Passport (expiry after Sep 2027)",
+    "Physical Examination Record for Foreigners",
+    "Non-criminal record (within 6 months)",
+    "IELTS/TOEFL or English MOI certificate",
+    "Optional supervisor acceptance letter (encouraged)"
+   ],
+   "english_test": "IELTS 6.0 (no band below 5.5) / TOEFL iBT 80, or official English medium-of-instruction certificate",
+   "official_url": "https://studyathit.hit.edu.cn/18366/list.htm",
+   "source_urls": [
+    "https://studyathit.hit.edu.cn/18366/list.htm"
+   ],
+   "verified": true,
+   "fit": "high",
+   "fit_note": "Top-ranked CS (Faculty of Computing), full CSC, MOI accepted, supervisor letter optional but encouraged - worth cold-emailing.",
+   "pakistan_eligible": true,
+   "tags": [
+    "CSC",
+    "Type B",
+    "China",
+    "Computer Science",
+    "AI",
+    "MOI accepted"
+   ],
+   "language": {
+    "required": "waivable",
+    "when": "at_application",
+    "tests": [
+     "IELTS",
+     "TOEFL",
+     "MOI"
+    ],
+    "ielts": "6.0 overall (5.5 each)",
+    "toefl": "80 iBT",
+    "duolingo": null,
+    "moi_accepted": true,
+    "note": "Official English medium-of-instruction certificate accepted for English-taught programmes.",
+    "source": "https://studyathit.hit.edu.cn/18366/list.htm"
+   },
+   "application_fee": {
+    "required": true,
+    "amount": null,
+    "waiver": "Page says fee must be paid online before processing; amount not stated.",
+    "source": "https://studyathit.hit.edu.cn/18366/list.htm"
+   },
+   "source_file": "china2"
+  },
+  {
+   "id": "csc-cup-hust-huazhong",
+   "name": "Chinese Government Scholarship - Chinese University Program (CUP), Huazhong University of Science and Technology",
+   "provider": "China Scholarship Council / HUST",
+   "category": "masters",
+   "country": "China",
+   "levels": [
+    "Masters",
+    "PhD"
+   ],
+   "funding": "Full",
+   "funding_details": "Full scholarship: tuition waiver, accommodation, monthly stipend (CSC master's rate CNY 3,000) and medical insurance.",
+   "deadline": "2027-02-25",
+   "deadline_precision": "exact",
+   "opens": "2026-11-01",
+   "deadline_note": "Online application, academic documents and CNY 800 fee all due by 25 Feb 2027.",
+   "eligibility": "Under 35 for master's; page says master's applicants need a conferred bachelor's degree - final-year status should be confirmed with HUST ISO.",
+   "documents": [
+    "CSC application form",
+    "Degree and transcripts",
+    "Study plan 1000+ words",
+    "Physical examination form",
+    "Non-criminal record certificate",
+    "Language certificate or MOI",
+    "Supervisor acceptance letter (required by certain schools - check Program List)",
+    "Recommendation letters"
+   ],
+   "english_test": "IELTS 6.0 / TOEFL 80 / Duolingo 120; exempt if previous education was in English",
+   "official_url": "https://iso.hust.edu.cn/Scholarships/Chinese_University_Program_CUP_.htm",
+   "source_urls": [
+    "https://iso.hust.edu.cn/Scholarships/Chinese_University_Program_CUP_.htm"
+   ],
+   "verified": true,
+   "fit": "high",
+   "fit_note": "Strong CS school, full CSC, MOI and Duolingo accepted; catch: 'conferred bachelor's' wording vs mid-2027 graduation - confirm.",
+   "pakistan_eligible": true,
+   "tags": [
+    "CSC",
+    "Type B",
+    "China",
+    "Computer Science",
+    "AI",
+    "MOI accepted",
+    "Duolingo"
+   ],
+   "language": {
+    "required": "waivable",
+    "when": "at_application",
+    "tests": [
+     "IELTS",
+     "TOEFL",
+     "Duolingo",
+     "MOI"
+    ],
+    "ielts": "6.0",
+    "toefl": "80",
+    "duolingo": "120",
+    "moi_accepted": true,
+    "note": "Applicants whose previous education was conducted in English are exempt from a language certificate.",
+    "source": "https://iso.hust.edu.cn/Scholarships/Chinese_University_Program_CUP_.htm"
+   },
+   "application_fee": {
+    "required": true,
+    "amount": "CNY 800",
+    "waiver": "Non-refundable; unpaid applications treated as incomplete.",
+    "source": "https://iso.hust.edu.cn/Scholarships/Chinese_University_Program_CUP_.htm"
+   },
+   "source_file": "china2"
+  },
+  {
+   "id": "csc-type-b-nankai-university",
+   "name": "Chinese Government Scholarship (Type B), Nankai University",
+   "provider": "China Scholarship Council / Nankai University (agency 10055)",
+   "category": "masters",
+   "country": "China",
+   "levels": [
+    "Masters",
+    "PhD"
+   ],
+   "funding": "Full",
+   "funding_details": "Tuition waiver, free on-campus accommodation or subsidy, CSC stipend (standard master's rate CNY 3,000/month), comprehensive medical insurance.",
+   "deadline": "2027-03-20",
+   "deadline_precision": "exact",
+   "opens": "2026-10-20",
+   "deadline_note": "CSC window 20 Oct 2026 - 20 Mar 2027 (agency 10055, Type B); needs pre-admission letter from Nankai SIE, so apply to the university (open to 31 May 2027) early.",
+   "eligibility": "Bachelor's holders for master's per 2027 programme catalogue; cannot hold another Chinese government or Nankai scholarship.",
+   "documents": [
+    "CSC application form",
+    "Pre-admission letter from Nankai School of International Education",
+    "Diploma/pre-graduation certificate",
+    "Notarized transcripts",
+    "Study plan 1000+ words",
+    "2 recommendation letters",
+    "Foreigner Physical Examination Form",
+    "Non-criminal record",
+    "IELTS/TOEFL/Duolingo or English-study certificate",
+    "Passport"
+   ],
+   "english_test": "IELTS 6.0 / TOEFL 80 / Duolingo 105, or Certificate of Undergraduate Study in English",
+   "official_url": "https://ensie.nankai.edu.cn/info/1046/1360.htm",
+   "source_urls": [
+    "https://ensie.nankai.edu.cn/info/1046/1360.htm",
+    "https://ensie.nankai.edu.cn/info/1085/1358.htm"
+   ],
+   "verified": true,
+   "fit": "medium",
+   "fit_note": "Late deadline and MOI accepted, but only 8 English-taught master's programmes and none confirmed as CS - check 2027 catalogue.",
+   "pakistan_eligible": true,
+   "tags": [
+    "CSC",
+    "Type B",
+    "China",
+    "MOI accepted",
+    "Duolingo"
+   ],
+   "language": {
+    "required": "waivable",
+    "when": "at_application",
+    "tests": [
+     "IELTS",
+     "TOEFL",
+     "Duolingo",
+     "MOI"
+    ],
+    "ielts": "6.0",
+    "toefl": "80",
+    "duolingo": "105",
+    "moi_accepted": true,
+    "note": "Applicants who completed undergraduate study in English may submit a Certificate of Undergraduate Study in English instead of a test.",
+    "source": "https://ensie.nankai.edu.cn/info/1085/1358.htm"
+   },
+   "application_fee": {
+    "required": false,
+    "amount": "CNY 600 (charged after admission/registration stage)",
+    "waiver": "Waived for Chinese Government Scholarship winners.",
+    "source": "https://ensie.nankai.edu.cn/info/1046/1360.htm"
+   },
+   "source_file": "china2"
   },
   {
    "id": "google-summer-of-code-2027",
@@ -15374,6 +15651,329 @@
     "waiver": "No application-fee waiver stated; HKD 21,600 tuition waived only for nominated exchange students (programme fee HKD 17,700 also payable on acceptance)",
     "source": "https://summercampus.hkust.edu.hk/hkust-summer-ug-research-program"
    }
+  },
+  {
+   "id": "tampere-tuition-fee-scholarship",
+   "name": "Tampere University Tuition Fee Scholarship (50%) - Master's in Computing Sciences / ICT",
+   "provider": "Tampere University",
+   "category": "masters",
+   "country": "Finland",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Partial",
+   "funding_details": "Merit scholarship covering 50% of the EUR 12,000/yr master's tuition for the programme duration; no 100% waivers and no living allowance. Non-recipients get a EUR 2,000 first-year early-bird discount.",
+   "deadline": "2027-01-07",
+   "deadline_precision": "exact",
+   "opens": "2026-12-14",
+   "deadline_note": "Applied for on the Studyinfo admission form: 14 Dec 2026 08:00 - 7 Jan 2027 23:59 (UTC+2); attachments by 14 Jan 2027; language test must be TAKEN by 7 Jan 2027; results by 23 Mar 2027.",
+   "eligibility": "Non-EU/EEA fee-paying applicants to an English-taught Tampere master's; awarded on overall academic assessment plus scholarship letter. Highly selective: only 9 awarded across all bachelor's and master's programmes in 2026.",
+   "documents": [
+    "Studyinfo application",
+    "Transcript of records",
+    "Degree certificate (or current transcript if final-year)",
+    "Scholarship application letter",
+    "English test result",
+    "Passport copy",
+    "Programme-specific attachments"
+   ],
+   "english_test": "IELTS Academic 6.5 (min 6.0 each) / TOEFL iBT 92 (min 20 each) or 4.5 new scale / PTE 68 (min 61); Cambridge C1/C2",
+   "official_url": "https://www.tuni.fi/en/study-with-us/apply-to-tampere-university/financial-matters/scholarships",
+   "source_urls": [
+    "https://www.tuni.fi/en/study-with-us/apply-to-tampere-university/financial-matters/scholarships",
+    "https://www.tuni.fi/en/tau/masters-programmes/applying",
+    "https://www.tuni.fi/en/tau/masters-programmes/language-requirements"
+   ],
+   "verified": true,
+   "fit": "low",
+   "fit_note": "Tuition-only 50% with ~9 awards university-wide, and the IELTS must be taken by 7 Jan 2027, which she has not done; realistically a Fall 2028 option.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Computer Science",
+    "Data Science",
+    "Fee waiver",
+    "Finland",
+    "Europe"
+   ],
+   "language": {
+    "required": "yes",
+    "when": "at_application",
+    "tests": [
+     "IELTS",
+     "TOEFL",
+     "PTE",
+     "Cambridge"
+    ],
+    "ielts": "6.5 overall (6.0 each)",
+    "toefl": "92 iBT (20 each) or 4.5 (4 each) new scale",
+    "duolingo": null,
+    "moi_accepted": null,
+    "note": "Test must be taken by 7 Jan 2027; English-taught degree exemption applies only to a listed set of countries (list not readable; Pakistan not seen in visible text); Duolingo not listed.",
+    "source": "https://www.tuni.fi/en/tau/masters-programmes/language-requirements"
+   },
+   "application_fee": {
+    "required": true,
+    "amount": "EUR 100",
+    "waiver": "Finnish statutory fee for non-EU/EEA applicants; no waiver for scholarship applicants stated",
+    "source": "https://www.tuni.fi/en/tau/masters-programmes/applying"
+   },
+   "source_file": "nordic_swiss"
+  },
+  {
+   "id": "jyu-nylund-foundation-scholarship",
+   "name": "Ali & Tuija Nylund Foundation Scholarship for women - University of Jyväskylä international master's",
+   "provider": "University of Jyväskylä / Ali and Tuija Nylund Foundation",
+   "category": "masters",
+   "country": "Finland",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Partial",
+   "funding_details": "EUR 800/month living allowance for up to two years (3-4 awards in the 2027 round); cannot be used for tuition (EUR 10,000-14,000/yr; EUR 1,500 early-bird off year 1 and a EUR 3,000-6,000 second-year scholarship for 55 ECTS).",
+   "deadline": "2027-01-21",
+   "deadline_precision": "exact",
+   "opens": "2027-01-07",
+   "deadline_note": "Deadline shown is JYU master's admission (7 Jan 08:00 - 21 Jan 2027 15:00 UTC+2; attachments incl. test report by 28 Jan 2027). Eligible admitted women are emailed scholarship instructions after results in spring 2027.",
+   "eligibility": "Female applicants admitted to a JYU international master's who are citizens of and resident in a Least Developed, Low Income or Lower Middle Income country on the OECD DAC list (Pakistan is LMIC). JYU CS-type options include High Performance Computing and other IT master's.",
+   "documents": [
+    "Studyinfo application",
+    "Transcript of records",
+    "Degree certificate (or transcript if final-year)",
+    "English test report",
+    "Passport copy",
+    "Programme-specific items (e.g. HPC: 2-4 min motivation video)"
+   ],
+   "english_test": "IELTS Academic 6.5 (min 6.0 each) / TOEFL iBT 92 or 4.5 (min 4) / PTE Academic 68 (Writing 61) / Cambridge C1 Advanced grade C",
+   "official_url": "https://www.jyu.fi/en/study-with-us/tuition-fees-and-other-financial-matters",
+   "source_urls": [
+    "https://www.jyu.fi/en/study-with-us/tuition-fees-and-other-financial-matters",
+    "https://www.jyu.fi/en/study-with-us/masters-degree-programmes/how-to-apply-for-masters-programmes",
+    "https://www.jyu.fi/en/study-with-us/high-performance-computing-master-of-science-2-yrs-autumn-2027",
+    "https://www.jyu.fi/en/node/162049"
+   ],
+   "verified": true,
+   "fit": "medium",
+   "fit_note": "Targets Pakistani women specifically and gives living money, but tuition (~EUR 8,500-12,500 in year 1) is self-paid and the English test must reach JYU by 28 Jan 2027.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Women",
+    "Living allowance",
+    "High Performance Computing",
+    "Computer Science",
+    "Finland"
+   ],
+   "language": {
+    "required": "yes",
+    "when": "at_application",
+    "tests": [
+     "IELTS",
+     "TOEFL",
+     "PTE",
+     "Cambridge"
+    ],
+    "ielts": "6.5 overall (6.0 each)",
+    "toefl": "92 iBT (before 21 Jan 2026) or 4.5 (min 4 each)",
+    "duolingo": null,
+    "moi_accepted": false,
+    "note": "English-taught degree exemption lists EU/EEA, UK, US, Canada, Australia, India, Singapore, South Africa etc. but not Pakistan; no waivers; test report due 28 Jan 2027.",
+    "source": "https://www.jyu.fi/en/node/162049"
+   },
+   "application_fee": {
+    "required": true,
+    "amount": "EUR 100",
+    "waiver": "Only for holders of certain Finnish residence permits",
+    "source": "https://www.jyu.fi/en/study-with-us/masters-degree-programmes/how-to-apply-for-masters-programmes"
+   },
+   "source_file": "nordic_swiss"
+  },
+  {
+   "id": "aau-danish-government-scholarship",
+   "name": "Aalborg University - Danish Government Scholarship (e.g. MSc Computer Science (IT))",
+   "provider": "Aalborg University (funded by the Danish Government)",
+   "category": "masters",
+   "country": "Denmark",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "Full tuition waiver (tuition 2027: DKK 118,100 / EUR 15,803 per year for technical programmes) plus monthly stipend of DKK 11,500 (EUR 1,538) for four semesters; about 15 awards per year university-wide.",
+   "deadline": "2027-01-15",
+   "deadline_precision": "exact",
+   "opens": null,
+   "deadline_note": "Non-EU (fee-paying) admission deadline 15 Jan 2027 23:59 CET (portal opens early Dec); no separate scholarship application. Conditionally admitted applicants may upload test score and diploma before 20 Apr; admission by 10 Apr; scholarship decision by early July.",
+   "eligibility": "Non-EU/EEA applicants admitted to an AAU master's (CS (IT), Computer Engineering, Information Studies, etc.); chosen on academic qualifications and strategic considerations.",
+   "documents": [
+    "Online application",
+    "Bachelor transcript (signed/stamped, in English)",
+    "Diploma (or by 20 Apr if conditional)",
+    "English test result",
+    "Application fee receipt",
+    "Programme-specific items"
+   ],
+   "english_test": "IELTS Academic 6.5 (min 6.0 each) / TOEFL iBT 85 / Cambridge CAE or CPE 180",
+   "official_url": "https://www.en.aau.dk/education/apply/master/non-eu-applicants",
+   "source_urls": [
+    "https://www.en.aau.dk/education/apply/master/non-eu-applicants",
+    "https://www.en.aau.dk/education/apply/master/frequently-asked-questions",
+    "https://www.en.aau.dk/education/master/computer-science-it"
+   ],
+   "verified": true,
+   "fit": "high",
+   "fit_note": "Full tuition plus a living stipend and open to Pakistanis with CS options, but only ~15 awards and the 15 Jan 2027 deadline is three weeks away (test can follow by 20 Apr if conditionally admitted).",
+   "pakistan_eligible": true,
+   "tags": [
+    "Computer Science",
+    "Full funding",
+    "Stipend",
+    "Denmark",
+    "Europe"
+   ],
+   "language": {
+    "required": "yes",
+    "when": "after_selection",
+    "tests": [
+     "IELTS",
+     "TOEFL",
+     "Cambridge"
+    ],
+    "ielts": "6.5 overall (6.0 each)",
+    "toefl": "85 iBT",
+    "duolingo": null,
+    "moi_accepted": null,
+    "note": "Conditionally admitted non-EU applicants upload the test before 20 Apr 2027; Duolingo and PTE not accepted (bachelor page); whether an English-taught bachelor exempts master's applicants was not stated on master's pages; MyBest not accepted.",
+    "source": "https://www.en.aau.dk/education/apply/master/frequently-asked-questions"
+   },
+   "application_fee": {
+    "required": true,
+    "amount": "EUR 200",
+    "waiver": "Covers up to three AAU applications; exempt only for certain residence permits or Danish degrees",
+    "source": "https://www.en.aau.dk/education/apply/master/non-eu-applicants"
+   },
+   "source_file": "nordic_swiss"
+  },
+  {
+   "id": "itu-copenhagen-state-scholarship",
+   "name": "IT University of Copenhagen State Scholarship (MSc Computer Science / Data Science / Software Design)",
+   "provider": "IT University of Copenhagen",
+   "category": "masters",
+   "country": "Denmark",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Full",
+   "funding_details": "Free tuition (EUR 8,250 per semester for 2026 admits) plus partial coverage of living expenses (amount not stated); 3-4 awards per year.",
+   "deadline": "2027-03-01",
+   "deadline_precision": "exact",
+   "opens": null,
+   "deadline_note": "MSc application deadline 1 Mar 23:59 CET via the Application Portal; no separate scholarship application, recipients told in the admission letter. Non-EU applicants may submit the English test up to three weeks after the deadline. ITU site refused direct fetch; read from official-domain search snippets.",
+   "eligibility": "Exceptionally strong non-EU/EEA applicants admitted to an ITU MSc; best overall-evaluation scores win.",
+   "documents": [
+    "Online application",
+    "Bachelor transcript and diploma",
+    "English test (B-level)",
+    "Application fee payment",
+    "Programme-specific documentation"
+   ],
+   "english_test": "IELTS Academic 6.5 / TOEFL iBT 88 / Cambridge CAE or CPE",
+   "official_url": "https://en.itu.dk/Programmes/MSc-Programmes/Applying-to-a-MSc-programme/Non-EU-EOES",
+   "source_urls": [
+    "https://en.itu.dk/Programmes/MSc-Programmes/Applying-to-a-MSc-programme/Non-EU-EOES",
+    "https://en.itu.dk/Programmes/MSc-Programmes/Applying-to-an-MSc-programme",
+    "https://en.itu.dk/Programmes/MSc-Programmes/Applying-to-an-MSc-programme/English-B-level"
+   ],
+   "verified": false,
+   "fit": "high",
+   "fit_note": "Pure CS/data/software university with tuition plus living support and a deadline she can still meet with a March IELTS, but only 3-4 awards; verified=false because the site blocked fetching.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Computer Science",
+    "Data Science",
+    "Software",
+    "Full funding",
+    "Denmark"
+   ],
+   "language": {
+    "required": "yes",
+    "when": "at_application",
+    "tests": [
+     "IELTS",
+     "TOEFL",
+     "Cambridge"
+    ],
+    "ielts": "6.5",
+    "toefl": "88 iBT",
+    "duolingo": null,
+    "moi_accepted": false,
+    "note": "English-taught bachelor accepted only from EU/Nordic countries, UK, US, Canada, South Africa, Australia, NZ; result due no later than three weeks after the 1 Mar deadline.",
+    "source": "https://en.itu.dk/Programmes/MSc-Programmes/Applying-to-an-MSc-programme/English-B-level"
+   },
+   "application_fee": {
+    "required": true,
+    "amount": "EUR 150",
+    "waiver": null,
+    "source": "https://en.itu.dk/Programmes/MSc-Programmes/Applying-to-a-MSc-programme/Non-EU-EOES"
+   },
+   "source_file": "nordic_swiss"
+  },
+  {
+   "id": "sdu-sonderborg-tuition-scholarship",
+   "name": "SDU Tuition Fee Scholarship - MSc in Engineering (Software Engineering), Sønderborg",
+   "provider": "University of Southern Denmark (SDU)",
+   "category": "masters",
+   "country": "Denmark",
+   "levels": [
+    "Masters"
+   ],
+   "funding": "Fee waiver",
+   "funding_details": "100% tuition waiver for the standard two years (30 ECTS/semester) for non-EU students in selected Sønderborg MSc programmes incl. Software Engineering; no living stipend mentioned.",
+   "deadline": "2027-02-01",
+   "deadline_precision": "exact",
+   "opens": "2027-01-01",
+   "deadline_note": "Fee-paying applicants apply 1 Jan - 1 Feb via SDU portal (official page does not name the year; pattern applies to Sept 2027); online interviews 19-27 Feb, invitations after 15 Feb. No separate scholarship application.",
+   "eligibility": "Non-EU/EEA citizens applying to an eligible Sønderborg MSc as first priority; selection on bachelor GPA and an online technical interview. Bachelor must include 20 ECTS programming plus OS, distributed systems/networks, databases, algorithms, statistics.",
+   "documents": [
+    "Application deposit receipt",
+    "Official bachelor transcripts and diploma",
+    "Verified course descriptions",
+    "Self-assessment form (if required)",
+    "Proof of English proficiency"
+   ],
+   "english_test": "Proof of English required; programme-specific minimum for this programme not read (other SDU engineering MSc: IELTS 6.5 / TOEFL 88)",
+   "official_url": "https://www.sdu.dk/en/uddannelse/fees_and_funding/scholarships",
+   "source_urls": [
+    "https://www.sdu.dk/en/uddannelse/fees_and_funding/scholarships",
+    "https://www.sdu.dk/en/uddannelse/kandidat/kandidat-erhvervskandidat"
+   ],
+   "verified": true,
+   "fit": "medium",
+   "fit_note": "Full tuition waiver in a software MSc she qualifies for, but no living allowance (needs ~DKK 6,000+/month) and Sønderborg is a small campus.",
+   "pakistan_eligible": true,
+   "tags": [
+    "Software Engineering",
+    "Fee waiver",
+    "Denmark"
+   ],
+   "language": {
+    "required": "yes",
+    "when": "at_application",
+    "tests": [
+     "IELTS",
+     "TOEFL"
+    ],
+    "ielts": null,
+    "toefl": null,
+    "duolingo": null,
+    "moi_accepted": null,
+    "note": "SDU requires English proof uploaded with a complete application; current score and English-taught-degree exemption for this programme not confirmed (an archived SoftEng curriculum exempted degrees taught exclusively in English).",
+    "source": "https://www.sdu.dk/en/uddannelse/fees_and_funding/scholarships"
+   },
+   "application_fee": {
+    "required": true,
+    "amount": "EUR 200",
+    "waiver": "Application deposit; waived only for Danish bachelor holders or permanent residence permit (amount from official-domain search snippet, not on fetched page)",
+    "source": "https://www.sdu.dk/en/uddannelse/kandidat/saadan-soeger-du"
+   },
+   "source_file": "nordic_swiss"
   },
   {
    "id": "ozyegin-ms-thesis-cs-ai-scholarship",
