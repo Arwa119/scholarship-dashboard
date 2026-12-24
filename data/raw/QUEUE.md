@@ -45,8 +45,8 @@ Open gaps: Science Tokyo, Kyoto, NAIST, UNIST, SNU internships; Saudi, Greece, C
 ## Round 5 (2026-12-24): re-verify + Turkey/Italy internships + Nordic/Swiss + China + cold-email countries page
 | # | Job | Output | Status |
 |---|-----|--------|--------|
-| 29-30 | Re-verify 115 records closing within 70 days | _verify_1/2_out.json | running |
+| 29-30 | Re-verify 115 records closing within 70 days | _verify_1/2_out.json | done (82 confirmed, 16 changed, 17 unverifiable) |
 | 31 | Turkey + Italy internships & fellowships | tr_it_intern.json | done (2 UN Rome internships; + Koç KUSRP added by master as low fit) |
 | 32 | Finland / Norway / Switzerland (+DK/AT) master's | nordic_swiss.json | done (5; Norway none, Swiss none new, Finland mostly discounts) |
-| 33 | China master's | china2.json | running |
+| 33 | China master's | china2.json | done (20; 16 verified; MOI routes: Tianjin, HIT, HUST, DUT, CUG, WHU, Nankai) |
 | 34 | Cold-email countries guide | data/countries.json | done (34 countries; top picks Japan, Canada, Taiwan, Korea, Hong Kong) |

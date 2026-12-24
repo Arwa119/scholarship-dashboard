@@ -1,0 +1,1321 @@
+[
+ {
+  "id": "csc-type-b-tianjin-university-high-level-postgraduate",
+  "name": "Chinese Government Scholarship - High-Level Postgraduate Program (Type B), Tianjin University",
+  "provider": "China Scholarship Council / Tianjin University (agency 10056)",
+  "category": "masters",
+  "country": "China",
+  "levels": [
+   "Masters",
+   "PhD"
+  ],
+  "funding": "Full",
+  "funding_details": "Tuition and on-campus housing waived, stipend CNY 3,000/month for master's, CSC comprehensive medical insurance; 2-3 years for master's.",
+  "deadline": "2027-01-15",
+  "deadline_precision": "exact",
+  "opens": "2026-10-20",
+  "deadline_note": "Apply in CSC system (agency 10056, category B) then upload CSC form to TJU platform tju.at0086.cn by 15 Jan 2027.",
+  "eligibility": "Non-Chinese citizens with a bachelor's degree, age 35 or under for master's, good health. Final-year students may submit a pre-graduation certificate and give the final degree after admission.",
+  "documents": [
+   "CSC application form",
+   "Notarized degree/pre-graduation certificate",
+   "Notarized transcripts",
+   "Passport (valid beyond Sep 2027)",
+   "IELTS/TOEFL or English-medium certificate",
+   "CV from high school onward (template)",
+   "Study plan 1000+ words (signed by professor if contacted)",
+   "2 recommendation letters (associate prof+)",
+   "Foreigner Physical Examination Form (after 30 Sep 2026)",
+   "Non-criminal record (within 6 months)",
+   "Optional TJU professor intent-to-accept form"
+  ],
+  "english_test": "IELTS 6.0 / TOEFL 80; English-taught degree certificate accepted instead",
+  "official_url": "https://sie.tju.edu.cn/jxj/zgzfjxj/202610/t20261020_324757.html",
+  "source_urls": [
+   "https://sie.tju.edu.cn/jxj/zgzfjxj/202610/t20261020_324757.html"
+  ],
+  "verified": true,
+  "fit": "high",
+  "fit_note": "Full CSC award, MOI accepted, professor letter optional; confirm English-taught CS/software programme in TJU's 2027 catalog (Excel).",
+  "pakistan_eligible": true,
+  "tags": [
+   "CSC",
+   "Type B",
+   "China",
+   "Computer Science",
+   "Software Engineering",
+   "MOI accepted"
+  ],
+  "language": {
+   "required": "waivable",
+   "when": "at_application",
+   "tests": [
+    "IELTS",
+    "TOEFL",
+    "MOI"
+   ],
+   "ielts": "6.0",
+   "toefl": "80 iBT",
+   "duolingo": null,
+   "moi_accepted": true,
+   "note": "If highest degree was taught fully in English, a school-issued English-taught certificate replaces IELTS/TOEFL.",
+   "source": "https://sie.tju.edu.cn/jxj/zgzfjxj/202610/t20261020_324757.html"
+  },
+  "application_fee": {
+   "required": null,
+   "amount": null,
+   "waiver": "Fee not mentioned in the 2027 CSC notice.",
+   "source": "https://sie.tju.edu.cn/jxj/zgzfjxj/202610/t20261020_324757.html"
+  }
+ },
+ {
+  "id": "csc-type-b-hit-harbin-institute-of-technology",
+  "name": "Chinese Government Scholarship (Type B), Harbin Institute of Technology",
+  "provider": "China Scholarship Council / Harbin Institute of Technology (code 10213)",
+  "category": "masters",
+  "country": "China",
+  "levels": [
+   "Masters",
+   "PhD"
+  ],
+  "funding": "Full",
+  "funding_details": "Tuition, on-campus dormitory, medical insurance (CNY 800/yr) and stipend CNY 3,000/month for master's; Faculty of Computing master's lasts 2.5 years.",
+  "deadline": "2027-02-20",
+  "deadline_precision": "exact",
+  "opens": "2026-11-01",
+  "deadline_note": "2027 application opened 1 Nov 2026, deadline 20 Feb 2027; Type B, HIT code 10213. A separate HIT International Students Scholarship may run later.",
+  "eligibility": "Non-Chinese citizens in good health, bachelor's degree, under 35 for master's; cannot hold multiple scholarships. Prospective graduates may submit expected-degree certificates.",
+  "documents": [
+   "CSC application form",
+   "Notarized degree/expected-degree certificate and transcripts",
+   "Study plan 1500+ words (template)",
+   "2 recommendation letters",
+   "Passport (expiry after Sep 2027)",
+   "Physical Examination Record for Foreigners",
+   "Non-criminal record (within 6 months)",
+   "IELTS/TOEFL or English MOI certificate",
+   "Optional supervisor acceptance letter (encouraged)"
+  ],
+  "english_test": "IELTS 6.0 (no band below 5.5) / TOEFL iBT 80, or official English medium-of-instruction certificate",
+  "official_url": "https://studyathit.hit.edu.cn/18366/list.htm",
+  "source_urls": [
+   "https://studyathit.hit.edu.cn/18366/list.htm"
+  ],
+  "verified": true,
+  "fit": "high",
+  "fit_note": "Top-ranked CS (Faculty of Computing), full CSC, MOI accepted, supervisor letter optional but encouraged - worth cold-emailing.",
+  "pakistan_eligible": true,
+  "tags": [
+   "CSC",
+   "Type B",
+   "China",
+   "Computer Science",
+   "AI",
+   "MOI accepted"
+  ],
+  "language": {
+   "required": "waivable",
+   "when": "at_application",
+   "tests": [
+    "IELTS",
+    "TOEFL",
+    "MOI"
+   ],
+   "ielts": "6.0 overall (5.5 each)",
+   "toefl": "80 iBT",
+   "duolingo": null,
+   "moi_accepted": true,
+   "note": "Official English medium-of-instruction certificate accepted for English-taught programmes.",
+   "source": "https://studyathit.hit.edu.cn/18366/list.htm"
+  },
+  "application_fee": {
+   "required": true,
+   "amount": null,
+   "waiver": "Page says fee must be paid online before processing; amount not stated.",
+   "source": "https://studyathit.hit.edu.cn/18366/list.htm"
+  }
+ },
+ {
+  "id": "csc-cup-hust-huazhong",
+  "name": "Chinese Government Scholarship - Chinese University Program (CUP), Huazhong University of Science and Technology",
+  "provider": "China Scholarship Council / HUST",
+  "category": "masters",
+  "country": "China",
+  "levels": [
+   "Masters",
+   "PhD"
+  ],
+  "funding": "Full",
+  "funding_details": "Full scholarship: tuition waiver, accommodation, monthly stipend (CSC master's rate CNY 3,000) and medical insurance.",
+  "deadline": "2027-02-25",
+  "deadline_precision": "exact",
+  "opens": "2026-11-01",
+  "deadline_note": "Online application, academic documents and CNY 800 fee all due by 25 Feb 2027.",
+  "eligibility": "Under 35 for master's; page says master's applicants need a conferred bachelor's degree - final-year status should be confirmed with HUST ISO.",
+  "documents": [
+   "CSC application form",
+   "Degree and transcripts",
+   "Study plan 1000+ words",
+   "Physical examination form",
+   "Non-criminal record certificate",
+   "Language certificate or MOI",
+   "Supervisor acceptance letter (required by certain schools - check Program List)",
+   "Recommendation letters"
+  ],
+  "english_test": "IELTS 6.0 / TOEFL 80 / Duolingo 120; exempt if previous education was in English",
+  "official_url": "https://iso.hust.edu.cn/Scholarships/Chinese_University_Program_CUP_.htm",
+  "source_urls": [
+   "https://iso.hust.edu.cn/Scholarships/Chinese_University_Program_CUP_.htm"
+  ],
+  "verified": true,
+  "fit": "high",
+  "fit_note": "Strong CS school, full CSC, MOI and Duolingo accepted; catch: 'conferred bachelor's' wording vs mid-2027 graduation - confirm.",
+  "pakistan_eligible": true,
+  "tags": [
+   "CSC",
+   "Type B",
+   "China",
+   "Computer Science",
+   "AI",
+   "MOI accepted",
+   "Duolingo"
+  ],
+  "language": {
+   "required": "waivable",
+   "when": "at_application",
+   "tests": [
+    "IELTS",
+    "TOEFL",
+    "Duolingo",
+    "MOI"
+   ],
+   "ielts": "6.0",
+   "toefl": "80",
+   "duolingo": "120",
+   "moi_accepted": true,
+   "note": "Applicants whose previous education was conducted in English are exempt from a language certificate.",
+   "source": "https://iso.hust.edu.cn/Scholarships/Chinese_University_Program_CUP_.htm"
+  },
+  "application_fee": {
+   "required": true,
+   "amount": "CNY 800",
+   "waiver": "Non-refundable; unpaid applications treated as incomplete.",
+   "source": "https://iso.hust.edu.cn/Scholarships/Chinese_University_Program_CUP_.htm"
+  }
+ },
+ {
+  "id": "csc-type-b-nankai-university",
+  "name": "Chinese Government Scholarship (Type B), Nankai University",
+  "provider": "China Scholarship Council / Nankai University (agency 10055)",
+  "category": "masters",
+  "country": "China",
+  "levels": [
+   "Masters",
+   "PhD"
+  ],
+  "funding": "Full",
+  "funding_details": "Tuition waiver, free on-campus accommodation or subsidy, CSC stipend (standard master's rate CNY 3,000/month), comprehensive medical insurance.",
+  "deadline": "2027-03-20",
+  "deadline_precision": "exact",
+  "opens": "2026-10-20",
+  "deadline_note": "CSC window 20 Oct 2026 - 20 Mar 2027 (agency 10055, Type B); needs pre-admission letter from Nankai SIE, so apply to the university (open to 31 May 2027) early.",
+  "eligibility": "Bachelor's holders for master's per 2027 programme catalogue; cannot hold another Chinese government or Nankai scholarship.",
+  "documents": [
+   "CSC application form",
+   "Pre-admission letter from Nankai School of International Education",
+   "Diploma/pre-graduation certificate",
+   "Notarized transcripts",
+   "Study plan 1000+ words",
+   "2 recommendation letters",
+   "Foreigner Physical Examination Form",
+   "Non-criminal record",
+   "IELTS/TOEFL/Duolingo or English-study certificate",
+   "Passport"
+  ],
+  "english_test": "IELTS 6.0 / TOEFL 80 / Duolingo 105, or Certificate of Undergraduate Study in English",
+  "official_url": "https://ensie.nankai.edu.cn/info/1046/1360.htm",
+  "source_urls": [
+   "https://ensie.nankai.edu.cn/info/1046/1360.htm",
+   "https://ensie.nankai.edu.cn/info/1085/1358.htm"
+  ],
+  "verified": true,
+  "fit": "medium",
+  "fit_note": "Late deadline and MOI accepted, but only 8 English-taught master's programmes and none confirmed as CS - check 2027 catalogue.",
+  "pakistan_eligible": true,
+  "tags": [
+   "CSC",
+   "Type B",
+   "China",
+   "MOI accepted",
+   "Duolingo"
+  ],
+  "language": {
+   "required": "waivable",
+   "when": "at_application",
+   "tests": [
+    "IELTS",
+    "TOEFL",
+    "Duolingo",
+    "MOI"
+   ],
+   "ielts": "6.0",
+   "toefl": "80",
+   "duolingo": "105",
+   "moi_accepted": true,
+   "note": "Applicants who completed undergraduate study in English may submit a Certificate of Undergraduate Study in English instead of a test.",
+   "source": "https://ensie.nankai.edu.cn/info/1085/1358.htm"
+  },
+  "application_fee": {
+   "required": false,
+   "amount": "CNY 600 (charged after admission/registration stage)",
+   "waiver": "Waived for Chinese Government Scholarship winners.",
+   "source": "https://ensie.nankai.edu.cn/info/1046/1360.htm"
+  }
+ },
+ {
+  "id": "csc-type-b-npu-northwestern-polytechnical",
+  "name": "Chinese Government Scholarship - University Program (Type B), Northwestern Polytechnical University",
+  "provider": "China Scholarship Council / Northwestern Polytechnical University (agency 10699)",
+  "category": "masters",
+  "country": "China",
+  "levels": [
+   "Masters",
+   "PhD"
+  ],
+  "funding": "Full",
+  "funding_details": "Full award covers tuition, dormitory, stipend CNY 3,000/month (master's) and medical insurance CNY 800/yr; partial awards also possible.",
+  "deadline": "2027-02-28",
+  "deadline_precision": "exact",
+  "opens": "2026-11-01",
+  "deadline_note": "Batch 1 closed 31 Dec 2026 17:00 GMT+8; batch 2 (final CSC) 1 Jan - 28 Feb 2027 17:00 GMT+8. Self-funded admission continues to 30 Apr 2027.",
+  "eligibility": "Master's applicants under 30 on 1 Sep 2027, bachelor's by 1 Sep 2027 (pre-graduation certificate accepted), average 80%+ for CSC applicants.",
+  "documents": [
+   "CSC application form (send CSC serial number to NPU)",
+   "Pre-graduation certificate and transcripts",
+   "Study plan (NPU template)",
+   "2 recommendation letters (assoc. prof+)",
+   "Physical Examination Form for Foreigners",
+   "Non-criminal record",
+   "IELTS/TOEFL/Duolingo/PTE score",
+   "Passport",
+   "Bank statement 5,000 USD",
+   "Supervisor acceptance letter (mandatory for Electronics & Information, Automation and some other schools; bonus point elsewhere)"
+  ],
+  "english_test": "IELTS 6.5 (no band below 5.5) / TOEFL 85 / Duolingo 120 / PTE 58; only native speakers exempt",
+  "official_url": "https://studyat.nwpu.edu.cn/info/1009/10571.htm",
+  "source_urls": [
+   "https://studyat.nwpu.edu.cn/info/1009/10571.htm",
+   "https://studyat.nwpu.edu.cn/info/1303/8791.htm"
+  ],
+  "verified": true,
+  "fit": "high",
+  "fit_note": "Full CSC with late Feb deadline and Duolingo accepted; under-30 rule fine; needs a test score (no MOI rule stated) - check 2027 major list for English-taught CS.",
+  "pakistan_eligible": true,
+  "tags": [
+   "CSC",
+   "Type B",
+   "China",
+   "Computer Science",
+   "Duolingo"
+  ],
+  "language": {
+   "required": "yes",
+   "when": "at_application",
+   "tests": [
+    "IELTS",
+    "TOEFL",
+    "Duolingo",
+    "PTE"
+   ],
+   "ielts": "6.5 overall (5.5 each)",
+   "toefl": "85",
+   "duolingo": "120",
+   "moi_accepted": null,
+   "note": "Only native English speakers are exempt; no MOI rule stated on the master's admission page.",
+   "source": "https://studyat.nwpu.edu.cn/info/1303/8791.htm"
+  },
+  "application_fee": {
+   "required": true,
+   "amount": "CNY 600",
+   "waiver": "Non-refundable, paid via online portal.",
+   "source": "https://studyat.nwpu.edu.cn/info/1303/8791.htm"
+  }
+ },
+ {
+  "id": "csc-cup-dalian-university-of-technology",
+  "name": "Chinese Government Scholarship - Chinese University Program, Dalian University of Technology",
+  "provider": "China Scholarship Council / Dalian University of Technology (agency 10141)",
+  "category": "masters",
+  "country": "China",
+  "levels": [
+   "Masters",
+   "PhD"
+  ],
+  "funding": "Full",
+  "funding_details": "Tuition exempt, free on-campus accommodation, CNY 3,000/month for master's, CSC comprehensive medical insurance; travel self-funded.",
+  "deadline": "2027-02-15",
+  "deadline_precision": "exact",
+  "opens": "2026-11-01",
+  "deadline_note": "Window 1 Nov 2026 - 15 Feb 2027 (20:00 Beijing per DUT site); CSC system agency 10141 plus DUT online system.",
+  "eligibility": "Non-Chinese citizens in good health; bachelor's degree and under 35 for master's.",
+  "documents": [
+   "CSC application form",
+   "Degree and transcripts",
+   "Study plan 1000+ words signed by DUT supervisor",
+   "Foreigner Physical Examination Form (English)",
+   "Non-criminal certificate (or signed No Criminal Record Commitment temporarily)",
+   "Language certificate or English-instruction certificate",
+   "Optional supervisor acceptance letter (template provided)",
+   "Recommendation letters"
+  ],
+  "english_test": "TOEFL 80 / IELTS 5.5 / Duolingo 100, or certificate that previous study was in English",
+  "official_url": "https://sie.dlut.edu.cn/English/Scholarship1/CSC_Scholarship/Chinese_University_Program.htm",
+  "source_urls": [
+   "https://sie.dlut.edu.cn/English/Scholarship1/CSC_Scholarship/Chinese_University_Program.htm"
+  ],
+  "verified": true,
+  "fit": "high",
+  "fit_note": "Full CSC, low language bar with MOI accepted; study plan must be signed by a DUT supervisor so contact one early; confirm CS is in Attachment 7 English-taught list.",
+  "pakistan_eligible": true,
+  "tags": [
+   "CSC",
+   "Type B",
+   "China",
+   "Computer Science",
+   "Software",
+   "MOI accepted",
+   "Duolingo"
+  ],
+  "language": {
+   "required": "waivable",
+   "when": "at_application",
+   "tests": [
+    "TOEFL",
+    "IELTS",
+    "Duolingo",
+    "MOI"
+   ],
+   "ielts": "5.5",
+   "toefl": "80",
+   "duolingo": "100",
+   "moi_accepted": true,
+   "note": "Certificate that previous study was in English accepted; otherwise department may test by interview.",
+   "source": "https://sie.dlut.edu.cn/English/Scholarship1/CSC_Scholarship/Chinese_University_Program.htm"
+  },
+  "application_fee": {
+   "required": null,
+   "amount": null,
+   "waiver": "Not stated on the CSC programme page.",
+   "source": "https://sie.dlut.edu.cn/English/Scholarship1/CSC_Scholarship/Chinese_University_Program.htm"
+  }
+ },
+ {
+  "id": "csc-high-level-postgraduate-beihang",
+  "name": "Chinese Government Scholarship - High-level Postgraduate Program (Type B), Beihang University",
+  "provider": "China Scholarship Council / Beihang University (agency 10006)",
+  "category": "masters",
+  "country": "China",
+  "levels": [
+   "Masters",
+   "PhD"
+  ],
+  "funding": "Full",
+  "funding_details": "Tuition, free dormitory or accommodation subsidy, stipend (CSC master's rate CNY 3,000/month) and comprehensive medical insurance; travel not covered.",
+  "deadline": "2027-01-22",
+  "deadline_precision": "exact",
+  "opens": "2026-11-01",
+  "deadline_note": "Three batches: 25 Nov 2026, 28 Dec 2026, 22 Jan 2027 (final). Apply in both Beihang online system and CSC system. Self-funded admission open to 30 May 2027.",
+  "eligibility": "Non-Chinese citizens in good health, bachelor's holders under 35 for master's; final-year students submit proof of student status with expected graduation date.",
+  "documents": [
+   "CSC application form",
+   "Supervisor acceptance (pre-admission) letter on Beihang form",
+   "Study plan 1000+ words signed by supervisor",
+   "Notarized diploma/student-status proof and sealed transcripts",
+   "2 recommendation letters",
+   "Foreigner Physical Examination Form",
+   "Non-criminal record",
+   "IELTS/TOEFL/Duolingo",
+   "Resume",
+   "Integrity commitment letter",
+   "Application fee receipt"
+  ],
+  "english_test": "IELTS 6.0 Academic / TOEFL 90 / Duolingo 105 (GRE recommended)",
+  "official_url": "https://is.buaa.edu.cn/en/info/1416/3091.htm",
+  "source_urls": [
+   "https://is.buaa.edu.cn/en/info/1416/3091.htm",
+   "https://is.buaa.edu.cn/en/lxsq/yjs/ssyjs.htm"
+  ],
+  "verified": true,
+  "fit": "high",
+  "fit_note": "English-taught Computer Science and Technology and Software Engineering master's; needs supervisor letter and a test score by 22 Jan 2027 - tight.",
+  "pakistan_eligible": true,
+  "tags": [
+   "CSC",
+   "Type B",
+   "China",
+   "Computer Science",
+   "Software Engineering",
+   "AI",
+   "Professor letter required",
+   "Duolingo"
+  ],
+  "language": {
+   "required": "yes",
+   "when": "at_application",
+   "tests": [
+    "IELTS",
+    "TOEFL",
+    "Duolingo"
+   ],
+   "ielts": "6.0 Academic",
+   "toefl": "90",
+   "duolingo": "105",
+   "moi_accepted": null,
+   "note": "No MOI waiver stated for English-taught programmes; scores must be within 2 years.",
+   "source": "https://is.buaa.edu.cn/en/info/1416/3091.htm"
+  },
+  "application_fee": {
+   "required": true,
+   "amount": "CNY 400",
+   "waiver": "Bank remittance only, non-refundable; Beihang fresh graduates exempt.",
+   "source": "https://is.buaa.edu.cn/en/info/1416/3091.htm"
+  }
+ },
+ {
+  "id": "csc-type-b-bit-beijing-institute-of-technology",
+  "name": "Chinese Government Scholarship - University Program (Type B), Beijing Institute of Technology",
+  "provider": "China Scholarship Council / Beijing Institute of Technology",
+  "category": "masters",
+  "country": "China",
+  "levels": [
+   "Masters",
+   "PhD"
+  ],
+  "funding": "Full",
+  "funding_details": "Tuition, free dormitory or subsidy, stipend CNY 3,000/month (master's), insurance CNY 800/yr. BIT International Student Scholarship (first prize = tuition+accommodation+stipend+insurance) is a fallback with 1 May 2027 deadline.",
+  "deadline": "2027-02-15",
+  "deadline_precision": "exact",
+  "opens": "2026-10-15",
+  "deadline_note": "Round 1: 15 Oct 2026 - 15 Feb 2027; round 2: 16 Feb - 15 Apr 2027. Beijing Govt Scholarship and BIT International Student Scholarship deadline 1 May 2027.",
+  "eligibility": "Bachelor's holders applying to BIT master's programmes (general CSC rules: non-Chinese, under 35 for master's).",
+  "documents": [
+   "CSC application form",
+   "BIT online application (apply.isc.bit.edu.cn)",
+   "Degree/transcripts",
+   "Study plan",
+   "Recommendation letters",
+   "Physical examination form",
+   "Non-criminal record",
+   "Language certificate"
+  ],
+  "english_test": "Unknown - not found on BIT's English pages during this check",
+  "official_url": "https://isc.bit.edu.cn/aboutbit/faq/b163461.htm",
+  "source_urls": [
+   "https://isc.bit.edu.cn/aboutbit/faq/b163461.htm",
+   "https://isc.bit.edu.cn/admissionsaid/Postgraduate/index.htm"
+  ],
+  "verified": true,
+  "fit": "medium",
+  "fit_note": "Full CSC with two rounds to April, Computer Science and Technology listed; English-taught status, language and document rules not confirmed.",
+  "pakistan_eligible": true,
+  "tags": [
+   "CSC",
+   "Type B",
+   "China",
+   "Computer Science",
+   "Cyberspace Security"
+  ],
+  "language": {
+   "required": "unknown",
+   "when": "unknown",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "BIT's 2027 master's language rule was not found on its English site; ask master_phd@bit.edu.cn.",
+   "source": "https://isc.bit.edu.cn/admissionsaid/Postgraduate/index.htm"
+  },
+  "application_fee": {
+   "required": null,
+   "amount": null,
+   "waiver": "Master's fee not confirmed (CNY 600 seen only for undergraduates).",
+   "source": "https://isc.bit.edu.cn/aboutbit/faq/b163461.htm"
+  }
+ },
+ {
+  "id": "csc-type-b-ustc-masters",
+  "name": "Chinese Government Scholarship (Type B) - USTC International Master's Programs",
+  "provider": "China Scholarship Council / University of Science and Technology of China",
+  "category": "masters",
+  "country": "China",
+  "levels": [
+   "Masters"
+  ],
+  "funding": "Full",
+  "funding_details": "Tuition waiver, comprehensive medical insurance, monthly living stipend (CSC master's rate CNY 3,000) and on-campus dorm or housing subsidy.",
+  "deadline": "2027-01-20",
+  "deadline_precision": "exact",
+  "opens": "2026-10-25",
+  "deadline_note": "Type B window 25 Oct 2026 - 20 Jan 2027: apply on CSC Study in China site, print form, upload to USTC portal and select Type B. USTC Scholarship (Type C) and CAS-ANSO (Type A) run to 28 Feb 2027; you may apply to several types but hold only one.",
+  "eligibility": "Non-Chinese ordinary passport holders under 35 on 1 Sep 2027 with a bachelor's degree; expected graduates may submit a pre-graduation certificate confirming degree by July 2027.",
+  "documents": [
+   "CSC application form",
+   "Passport (valid to Sep 2028)",
+   "Study/research proposal 1000+ words",
+   "CV",
+   "Foreigner Physical Examination Form (within 6 months)",
+   "2 recommendation letters (with referee contacts)",
+   "IELTS/TOEFL",
+   "Notarized degree/pre-graduation certificate and transcripts",
+   "Certificate of No Criminal Record",
+   "Student-status proof"
+  ],
+  "english_test": "Valid IELTS or TOEFL report (no minimum stated on guide); native speakers exempt",
+  "official_url": "https://ic.ustc.edu.cn/?abroad=ustc-fellowship-for-masters-programs",
+  "source_urls": [
+   "https://ic.ustc.edu.cn/?abroad=ustc-fellowship-for-masters-programs",
+   "https://ic.ustc.edu.cn/?abroad=75"
+  ],
+  "verified": true,
+  "fit": "high",
+  "fit_note": "Top CS school (Computer Science and Technology open to internationals), no supervisor needed, full award; requires an IELTS/TOEFL score by 20 Jan 2027.",
+  "pakistan_eligible": true,
+  "tags": [
+   "CSC",
+   "Type B",
+   "China",
+   "Computer Science",
+   "AI",
+   "No professor letter needed"
+  ],
+  "language": {
+   "required": "yes",
+   "when": "at_application",
+   "tests": [
+    "IELTS",
+    "TOEFL"
+   ],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "Guide asks for valid IELTS/TOEFL for English-taught programmes; only native English speakers exempt; no MOI or Duolingo mention.",
+   "source": "https://ic.ustc.edu.cn/?abroad=75"
+  },
+  "application_fee": {
+   "required": null,
+   "amount": null,
+   "waiver": "No fee mentioned on the admission guide or fellowship page.",
+   "source": "https://ic.ustc.edu.cn/?abroad=75"
+  }
+ },
+ {
+  "id": "ustc-scholarship-type-c-masters",
+  "name": "USTC Scholarship (Type C, Level A) for International Master's Programs",
+  "provider": "University of Science and Technology of China",
+  "category": "masters",
+  "country": "China",
+  "levels": [
+   "Masters"
+  ],
+  "funding": "Varies",
+  "funding_details": "Level A: tuition waiver, medical insurance, monthly stipend and dorm/housing subsidy (same as CSC); Level B: tuition waiver only.",
+  "deadline": "2027-02-28",
+  "deadline_precision": "exact",
+  "opens": "2026-11-17",
+  "deadline_note": "Type C window 17 Nov 2026 - 28 Feb 2027 via USTC online system only (no CSC form). Overall admission window to 31 Mar 2027.",
+  "eligibility": "Under 35 on 1 Sep 2027, bachelor's (or pre-graduation certificate for July 2027 graduates), meets USTC master's admission rules; one scholarship only.",
+  "documents": [
+   "Passport",
+   "Study/research proposal 1000+ words",
+   "CV",
+   "Foreigner Physical Examination Form",
+   "2 recommendation letters",
+   "IELTS/TOEFL",
+   "Notarized degree/pre-graduation certificate and transcripts",
+   "Certificate of No Criminal Record"
+  ],
+  "english_test": "Valid IELTS or TOEFL report; native speakers exempt",
+  "official_url": "https://ic.ustc.edu.cn/?abroad=ustc-fellowship-for-masters-programs",
+  "source_urls": [
+   "https://ic.ustc.edu.cn/?abroad=ustc-fellowship-for-masters-programs",
+   "https://ic.ustc.edu.cn/?abroad=75"
+  ],
+  "verified": true,
+  "fit": "high",
+  "fit_note": "Later fallback to USTC CSC with no supervisor needed; only Level A is fully funded.",
+  "pakistan_eligible": true,
+  "tags": [
+   "University scholarship",
+   "China",
+   "Computer Science",
+   "AI",
+   "No professor letter needed"
+  ],
+  "language": {
+   "required": "yes",
+   "when": "at_application",
+   "tests": [
+    "IELTS",
+    "TOEFL"
+   ],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "IELTS/TOEFL evidence required for English-taught programmes; no MOI waiver stated.",
+   "source": "https://ic.ustc.edu.cn/?abroad=75"
+  },
+  "application_fee": {
+   "required": null,
+   "amount": null,
+   "waiver": "Not stated.",
+   "source": "https://ic.ustc.edu.cn/?abroad=75"
+  }
+ },
+ {
+  "id": "csc-type-b-sjtu-university-route",
+  "name": "Chinese Government Scholarship via SJTU (University route, Type B) - International Master's 2027",
+  "provider": "China Scholarship Council / Shanghai Jiao Tong University",
+  "category": "masters",
+  "country": "China",
+  "levels": [
+   "Masters",
+   "PhD"
+  ],
+  "funding": "Full",
+  "funding_details": "CSC full scholarship: tuition, accommodation, stipend (master's CNY 3,000/month) and medical insurance. Non-nominated applicants are auto-considered for Shanghai Govt / SJTU scholarships (31 Mar 2027).",
+  "deadline": "2027-02-15",
+  "deadline_precision": "exact",
+  "opens": "2026-11-05",
+  "deadline_note": "First CSC round closed 15 Dec 2026; final CSC deadline through the university 15 Feb 2027 (Beijing time). Shanghai Govt/SJTU scholarships 31 Mar 2027; self-funded 31 May 2027.",
+  "eligibility": "Non-Chinese ordinary passport holders, master's applicants no older than 35, bachelor's-equivalent degree; final-year students may apply with expected-graduation certificate.",
+  "documents": [
+   "Bachelor's certificate or expected-graduation certificate",
+   "CSCSE degree verification report (after graduation)",
+   "Transcripts and GPA statement",
+   "Language proof",
+   "Passport (valid 12 months from enrolment)",
+   "ID photo",
+   "2 recommendation letters",
+   "Letter of Intent for Supervision (required for School of Computer Science master's)"
+  ],
+  "english_test": "Per SJTU language requirements document; SJTU graduate pages cite IELTS 6.0 (5.5 each) / TOEFL 85-90",
+  "official_url": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/268",
+  "source_urls": [
+   "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/268",
+   "https://gc.sjtu.edu.cn/?p=69963"
+  ],
+  "verified": true,
+  "fit": "high",
+  "fit_note": "Elite CS school; School of Computer Science requires a supervisor Letter of Intent - cold-email early; language document not fully read.",
+  "pakistan_eligible": true,
+  "tags": [
+   "CSC",
+   "Type B",
+   "China",
+   "Computer Science",
+   "AI",
+   "Professor letter required"
+  ],
+  "language": {
+   "required": "yes",
+   "when": "at_application",
+   "tests": [
+    "IELTS",
+    "TOEFL"
+   ],
+   "ielts": "6.0 overall (5.5 each) - per SJTU graduate page, confirm in 2027 language PDF",
+   "toefl": "85-90 iBT (pre-2026 scale) - confirm",
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "Exemption listed only for recognized English-speaking countries; MOI acceptance not confirmed.",
+   "source": "https://gc.sjtu.edu.cn/?p=69963"
+  },
+  "application_fee": {
+   "required": true,
+   "amount": "CNY 800",
+   "waiver": "Non-refundable.",
+   "source": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/268"
+  }
+ },
+ {
+  "id": "csc-high-level-postgraduate-cug-wuhan",
+  "name": "Chinese Government Scholarship - High Level Postgraduate Program, China University of Geosciences (Wuhan)",
+  "provider": "China Scholarship Council / China University of Geosciences, Wuhan (code 10491)",
+  "category": "masters",
+  "country": "China",
+  "levels": [
+   "Masters",
+   "PhD"
+  ],
+  "funding": "Full",
+  "funding_details": "Full tuition waiver, on-campus accommodation waived, stipend CNY 3,000/month (master's), insurance subsidy CNY 800/yr.",
+  "deadline": "2027-02-28",
+  "deadline_precision": "exact",
+  "opens": "2026-10-16",
+  "deadline_note": "Apply only via the CSC portal (Type B, code 10491), 16 Oct 2026 - 28 Feb 2027; no separate CUG portal.",
+  "eligibility": "Non-Chinese passport holders, GPA above 3.5/4.0 (~85%), bachelor's degree and under 35 for master's.",
+  "documents": [
+   "CSC application form",
+   "CUG Supervisor's Recommendation Form signed by intended supervisor",
+   "Degree and transcripts",
+   "Physical examination form (within 6 months)",
+   "Non-criminal record (within 6 months)",
+   "IELTS/TOEFL/Duolingo or English MOI proof",
+   "Study plan",
+   "Recommendation letters"
+  ],
+  "english_test": "IELTS 6.0 / TOEFL iBT 80 / Duolingo or English medium-of-instruction proof",
+  "official_url": "https://eniec.cug.edu.cn/Scholarships/Chinese_Government_Scholarships/High_Level_Postgraduate_Program.htm",
+  "source_urls": [
+   "https://eniec.cug.edu.cn/Scholarships/Chinese_Government_Scholarships/High_Level_Postgraduate_Program.htm"
+  ],
+  "verified": true,
+  "fit": "high",
+  "fit_note": "English-taught Computer Science and Technology master's, MOI accepted, no fee, GPA bar met; needs a supervisor's signed recommendation form.",
+  "pakistan_eligible": true,
+  "tags": [
+   "CSC",
+   "Type B",
+   "China",
+   "Computer Science",
+   "MOI accepted",
+   "No application fee"
+  ],
+  "language": {
+   "required": "waivable",
+   "when": "at_application",
+   "tests": [
+    "IELTS",
+    "TOEFL",
+    "Duolingo",
+    "MOI"
+   ],
+   "ielts": "6.0",
+   "toefl": "80 iBT",
+   "duolingo": null,
+   "moi_accepted": true,
+   "note": "Proof that the previous degree was taught in English accepted; Duolingo accepted but no minimum stated.",
+   "source": "https://eniec.cug.edu.cn/Scholarships/Chinese_Government_Scholarships/High_Level_Postgraduate_Program.htm"
+  },
+  "application_fee": {
+   "required": false,
+   "amount": null,
+   "waiver": "Page states there is no application fee.",
+   "source": "https://eniec.cug.edu.cn/Scholarships/Chinese_Government_Scholarships/High_Level_Postgraduate_Program.htm"
+  }
+ },
+ {
+  "id": "csc-high-level-postgraduate-ustb",
+  "name": "Chinese Government Scholarship - High-Level Postgraduate Program (Type B), University of Science and Technology Beijing",
+  "provider": "China Scholarship Council / USTB (code 10008)",
+  "category": "masters",
+  "country": "China",
+  "levels": [
+   "Masters",
+   "PhD"
+  ],
+  "funding": "Full",
+  "funding_details": "Tuition, accommodation, medical insurance and CNY 3,000/month living allowance for master's (2-3 years).",
+  "deadline": "2027-03-10",
+  "deadline_precision": "exact",
+  "opens": "2026-11-01",
+  "deadline_note": "High-Level Postgraduate window 1 Nov 2026 - 10 Mar 2027; Silk Road programme expected Mar-Apr 2027.",
+  "eligibility": "Non-Chinese citizens in good health, bachelor's degree and under 35 for master's.",
+  "documents": [
+   "CSC application form",
+   "Passport",
+   "Transcripts and degree",
+   "2 recommendation letters",
+   "Personal statement 1000+ words",
+   "Health certificate",
+   "Non-criminal record",
+   "Financial guarantee commitment",
+   "Optional supervisor acceptance letter"
+  ],
+  "english_test": "IELTS 6.0 / TOEFL 80 or other official certificate",
+  "official_url": "https://iscen.ustb.edu.cn/Scholarships/5ed63217f45546b486b0d5a422e8dae9.htm",
+  "source_urls": [
+   "https://iscen.ustb.edu.cn/Scholarships/5ed63217f45546b486b0d5a422e8dae9.htm"
+  ],
+  "verified": true,
+  "fit": "medium",
+  "fit_note": "Late March deadline and supervisor letter optional, but English-taught CS/AI master's not confirmed on the page.",
+  "pakistan_eligible": true,
+  "tags": [
+   "CSC",
+   "Type B",
+   "China"
+  ],
+  "language": {
+   "required": "yes",
+   "when": "at_application",
+   "tests": [
+    "IELTS",
+    "TOEFL"
+   ],
+   "ielts": "6.0",
+   "toefl": "80",
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "Required if English is not the official language of home country; MOI not mentioned.",
+   "source": "https://iscen.ustb.edu.cn/Scholarships/5ed63217f45546b486b0d5a422e8dae9.htm"
+  },
+  "application_fee": {
+   "required": true,
+   "amount": null,
+   "waiver": "Type B fee is non-refundable; amount not stated.",
+   "source": "https://iscen.ustb.edu.cn/Scholarships/5ed63217f45546b486b0d5a422e8dae9.htm"
+  }
+ },
+ {
+  "id": "tsinghua-advanced-computing-masters-cgs",
+  "name": "Tsinghua University Master in Advanced Computing (English-taught) - Chinese Government Scholarship / Beijing Govt Scholarship",
+  "provider": "Tsinghua University, Department of Computer Science and Technology",
+  "category": "masters",
+  "country": "China",
+  "levels": [
+   "Masters",
+   "PhD"
+  ],
+  "funding": "Varies",
+  "funding_details": "Full CGS covers tuition (RMB 39,000/yr), dorm or subsidy, stipend and medical insurance; Beijing Govt Scholarship covers tuition + insurance for one year. Only pre-admitted students considered for CGS.",
+  "deadline": "2027-02-27",
+  "deadline_precision": "exact",
+  "opens": "2027-01-01",
+  "deadline_note": "Round 1 (recommended for CGS) closed 15 Dec 2026 17:00; round 2 runs 1 Jan - 27 Feb 2027 17:00 Beijing, CGS chances lower in round 2. Winter break 21 Jan - 17 Feb may delay verification.",
+  "eligibility": "Foreign nationals with a bachelor's obtained before Tsinghua's 2027 registration date; good health and character.",
+  "documents": [
+   "Personal statement (online)",
+   "Degree certificate + CSCSE authentication",
+   "Transcripts (GPA certificate if needed)",
+   "IELTS/TOEFL",
+   "2 recommendation letters (associate prof+)",
+   "Passport",
+   "Nationality status documents"
+  ],
+  "english_test": "IELTS 6.5 / TOEFL iBT 85 (pre-21 Jan 2026 scale)",
+  "official_url": "https://ac.cs.tsinghua.edu.cn/application.html",
+  "source_urls": [
+   "https://ac.cs.tsinghua.edu.cn/application.html",
+   "https://yz.tsinghua.edu.cn/en/info/1035/1581.htm"
+  ],
+  "verified": true,
+  "fit": "medium",
+  "fit_note": "Flagship English-taught CS master's, but the best CGS round has closed; round 2 gives admission with uncertain funding and needs IELTS 6.5.",
+  "pakistan_eligible": true,
+  "tags": [
+   "Tsinghua",
+   "China",
+   "Computer Science",
+   "Advanced Computing",
+   "AI",
+   "CGS"
+  ],
+  "language": {
+   "required": "yes",
+   "when": "at_application",
+   "tests": [
+    "IELTS",
+    "TOEFL"
+   ],
+   "ielts": "6.5",
+   "toefl": "85 iBT",
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "Programme page lists no waiver (some other Tsinghua departments accept an English-taught degree certificate).",
+   "source": "https://ac.cs.tsinghua.edu.cn/application.html"
+  },
+  "application_fee": {
+   "required": true,
+   "amount": "RMB 800",
+   "waiver": "Non-refundable, cannot be covered by CGS.",
+   "source": "https://yz.tsinghua.edu.cn/en/info/1035/1581.htm"
+  }
+ },
+ {
+  "id": "csc-high-level-graduate-wuhan-university",
+  "name": "Chinese Government Scholarship - High Level Graduate Program (Type B), Wuhan University 2027",
+  "provider": "China Scholarship Council / Wuhan University (code 10486)",
+  "category": "masters",
+  "country": "China",
+  "levels": [
+   "Masters",
+   "PhD"
+  ],
+  "funding": "Full",
+  "funding_details": "Tuition and application fee waived, free accommodation, living allowance (CSC master's rate CNY 3,000/month), comprehensive medical insurance; travel self-funded.",
+  "deadline": "2027-02-25",
+  "deadline_precision": "exact",
+  "opens": "2026-11-15",
+  "deadline_note": "Apply 15 Nov 2026 - 25 Feb 2027 in CSC system (code 10486, Type B) and WHU online system; recommended candidates later upload WHU pre-admission notice to CSC system by an emailed date.",
+  "eligibility": "Non-Chinese citizens, bachelor's holder under 35 for master's, GPA 3.0/4.0 or 75%+, not holding another scholarship; prospective graduates submit pre-graduation certificate.",
+  "documents": [
+   "CSC application form",
+   "Passport (valid beyond 1 Mar 2028)",
+   "Notarized degree or pre-graduation certificate",
+   "Sealed transcripts",
+   "IELTS/TOEFL or English-medium proof",
+   "Study plan 1000+ words",
+   "2 recommendation letters",
+   "Foreigner Physical Examination Form",
+   "Non-criminal record (within 6 months)",
+   "WHU professor acceptance letter (if available)"
+  ],
+  "english_test": "TOEFL 80+ / IELTS 6.0+; or proof of previous English-medium study plus a WHU oral/written English test",
+  "official_url": "https://admission.whu.edu.cn/info/1251/6032.htm",
+  "source_urls": [
+   "https://admission.whu.edu.cn/info/1251/6032.htm",
+   "https://admission.whu.edu.cn/ADMISSION/SCHOLARSHIPS.htm"
+  ],
+  "verified": true,
+  "fit": "high",
+  "fit_note": "Full CSC, no application fee, MOI route available, professor letter optional; confirm English-taught CS major in attachment list.",
+  "pakistan_eligible": true,
+  "tags": [
+   "CSC",
+   "Type B",
+   "China",
+   "Computer Science",
+   "MOI accepted",
+   "No application fee"
+  ],
+  "language": {
+   "required": "waivable",
+   "when": "at_application",
+   "tests": [
+    "TOEFL",
+    "IELTS",
+    "MOI"
+   ],
+   "ielts": "6.0",
+   "toefl": "80",
+   "duolingo": null,
+   "moi_accepted": true,
+   "note": "Without a test, proof of English-medium previous study is accepted but WHU adds its own oral or written English test.",
+   "source": "https://admission.whu.edu.cn/info/1251/6032.htm"
+  },
+  "application_fee": {
+   "required": false,
+   "amount": null,
+   "waiver": "No application fee for the CSC High Level Graduate Program at WHU.",
+   "source": "https://admission.whu.edu.cn/info/1251/6032.htm"
+  }
+ },
+ {
+  "id": "csc-high-level-graduate-xjtu",
+  "name": "Chinese Government Scholarship - High-level Graduate Program (Type B), Xi'an Jiaotong University 2027-2028",
+  "provider": "China Scholarship Council / Xi'an Jiaotong University (agency 10698)",
+  "category": "masters",
+  "country": "China",
+  "levels": [
+   "Masters",
+   "PhD"
+  ],
+  "funding": "Full",
+  "funding_details": "CSC full scholarship: tuition, accommodation, monthly stipend (master's CNY 3,000) and comprehensive medical insurance. XJTU Postgraduate Freshman Scholarship (10-100% first-year tuition) is a separate fallback.",
+  "deadline": "2027-02-28",
+  "deadline_precision": "exact",
+  "opens": "2026-11-01",
+  "deadline_note": "Deadline 28 Feb 2027 (GMT+8); limited places, apply early via CSC (Type B, 10698) and isso.xjtu.edu.cn.",
+  "eligibility": "Non-Chinese ordinary passport holders in good health, bachelor's degree and under 35 for master's; no other scholarship. Prospective graduates submit a certificate from current university.",
+  "documents": [
+   "CSC application form (signed)",
+   "Foreigner Physical Examination Form",
+   "Non-criminal record",
+   "Notarized highest diploma or pre-graduation certificate",
+   "Transcripts",
+   "Study plan",
+   "2 recommendation letters (one may be XJTU potential-supervisor letter; some schools require it)",
+   "IELTS/TOEFL/Duolingo",
+   "Passport"
+  ],
+  "english_test": "IELTS 6.0 / TOEFL 80 / Duolingo 110; other certificates on XJTU approval",
+  "official_url": "https://sie.xjtu.edu.cn/en/info/1020/3291.htm",
+  "source_urls": [
+   "https://sie.xjtu.edu.cn/en/info/1020/3291.htm",
+   "https://sie.xjtu.edu.cn/en/info/1224/3281.htm"
+  ],
+  "verified": true,
+  "fit": "high",
+  "fit_note": "Strong CS/AI school with full CSC to 28 Feb and Duolingo accepted; some schools require a potential-supervisor letter - check the master's list.",
+  "pakistan_eligible": true,
+  "tags": [
+   "CSC",
+   "Type B",
+   "China",
+   "Computer Science",
+   "AI",
+   "Duolingo"
+  ],
+  "language": {
+   "required": "yes",
+   "when": "at_application",
+   "tests": [
+    "IELTS",
+    "TOEFL",
+    "Duolingo"
+   ],
+   "ielts": "6.0",
+   "toefl": "80",
+   "duolingo": "110",
+   "moi_accepted": null,
+   "note": "Other language certificates acceptable upon XJTU approval; MOI not explicitly listed.",
+   "source": "https://sie.xjtu.edu.cn/en/info/1224/3281.htm"
+  },
+  "application_fee": {
+   "required": true,
+   "amount": null,
+   "waiver": "Payment notice sent only after passing initial review; non-refundable; amount not stated.",
+   "source": "https://sie.xjtu.edu.cn/en/info/1224/3281.htm"
+  }
+ },
+ {
+  "id": "csc-type-b-uestc",
+  "name": "Chinese Government Scholarship (Type B), University of Electronic Science and Technology of China (UESTC)",
+  "provider": "China Scholarship Council / UESTC, Chengdu",
+  "category": "masters",
+  "country": "China",
+  "levels": [
+   "Masters",
+   "PhD"
+  ],
+  "funding": "Full",
+  "funding_details": "Standard CSC Type B: tuition, accommodation, stipend CNY 3,000/month for master's, medical insurance (amounts per CSC standard, not read on UESTC page).",
+  "deadline": "2027-03-01",
+  "deadline_precision": "estimated",
+  "opens": "2026-12-01",
+  "deadline_note": "UESTC site says 2027 application started 1 Dec 2026, but its pages/brochure are JS- or image-only and could not be read; 1 Mar 2027 comes from aggregators (CSC agency reportedly 10614) - verify.",
+  "eligibility": "Typical CSC Type B: non-Chinese, bachelor's, under 35 for master's (unverified for UESTC).",
+  "documents": [
+   "CSC application form",
+   "Degree/pre-graduation certificate and transcripts",
+   "Study plan",
+   "2 recommendation letters",
+   "Physical examination form",
+   "Non-criminal record",
+   "Language certificate"
+  ],
+  "english_test": "Unknown - not verified",
+  "official_url": "https://en.uestc.edu.cn/info/1072/5541.htm",
+  "source_urls": [
+   "https://en.uestc.edu.cn/"
+  ],
+  "verified": false,
+  "fit": "high",
+  "fit_note": "Very strong in CS/EE and popular with Pakistanis, but deadline and rules not verified on an official page.",
+  "pakistan_eligible": true,
+  "tags": [
+   "CSC",
+   "Type B",
+   "China",
+   "Computer Science",
+   "AI",
+   "Unverified"
+  ],
+  "language": {
+   "required": "unknown",
+   "when": "unknown",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "Could not read UESTC 2027 brochure (image PDF).",
+   "source": "https://en.uestc.edu.cn/UESTC_Admission_Brochure-EN.pdf"
+  },
+  "application_fee": {
+   "required": null,
+   "amount": null,
+   "waiver": null,
+   "source": "https://en.uestc.edu.cn/UESTC_Admission_Brochure-EN.pdf"
+  }
+ },
+ {
+  "id": "csc-type-b-nanjing-university",
+  "name": "Chinese Government Scholarship (Type B), Nanjing University",
+  "provider": "China Scholarship Council / Nanjing University",
+  "category": "masters",
+  "country": "China",
+  "levels": [
+   "Masters",
+   "PhD"
+  ],
+  "funding": "Full",
+  "funding_details": "Standard CSC Type B: tuition, free dorm, stipend CNY 3,000/month (master's), medical insurance (per aggregators; not read on NJU page).",
+  "deadline": "2027-01-20",
+  "deadline_precision": "estimated",
+  "opens": "2026-11-01",
+  "deadline_note": "Aggregators: NJU system (nju.17gz.org) 1 Nov 2026 - 20 Jan 2027, then CSC upload with pre-admission letter by ~17 Mar 2027 (agency 10284). NJU English pages load lists via JS - not verified.",
+  "eligibility": "Non-Chinese citizens, bachelor's for master's (CSC age limit 35); no other Chinese scholarship.",
+  "documents": [
+   "CSC application form",
+   "Degree/pre-graduation certificate and transcripts",
+   "Study plan",
+   "2 recommendation letters",
+   "Physical examination form",
+   "Non-criminal record",
+   "Language certificate"
+  ],
+  "english_test": "Unknown - not verified",
+  "official_url": "https://hwxy.nju.edu.cn/English/StudyatNJU/Scholarships/ChineseGovernmentScholarship/index.html",
+  "source_urls": [
+   "https://hwxy.nju.edu.cn/English/StudyatNJU/Scholarships/ChineseGovernmentScholarship/index.html"
+  ],
+  "verified": false,
+  "fit": "medium",
+  "fit_note": "Top university but only ~27 master's programmes in this route and English-taught CS not confirmed; deadline unverified.",
+  "pakistan_eligible": true,
+  "tags": [
+   "CSC",
+   "Type B",
+   "China",
+   "Unverified"
+  ],
+  "language": {
+   "required": "unknown",
+   "when": "unknown",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "Not verified on official page.",
+   "source": "https://hwxy.nju.edu.cn/English/StudyatNJU/Scholarships/ChineseGovernmentScholarship/index.html"
+  },
+  "application_fee": {
+   "required": null,
+   "amount": null,
+   "waiver": "Aggregator mentions RMB 600 general graduate fee; unverified for CSC route.",
+   "source": "https://hwxy.nju.edu.cn/English/StudyatNJU/Scholarships/ChineseGovernmentScholarship/index.html"
+  }
+ },
+ {
+  "id": "csc-high-level-postgraduate-southeast-university",
+  "name": "Chinese Government Scholarship - High Level Postgraduate Program 2027, Southeast University",
+  "provider": "China Scholarship Council / Southeast University (Nanjing)",
+  "category": "masters",
+  "country": "China",
+  "levels": [
+   "Masters",
+   "PhD"
+  ],
+  "funding": "Full",
+  "funding_details": "Standard CSC Type B coverage (tuition, accommodation, CNY 3,000/month master's stipend, insurance) - not read on SEU page.",
+  "deadline": "2027-02-28",
+  "deadline_precision": "estimated",
+  "opens": "2026-10-21",
+  "deadline_note": "Official 2027 brochure posted 21 Oct 2026 but is an image-only PDF; aggregator gives 1 Nov 2026 - 28 Feb 2027 via fs.seu.edu.cn (Type B). Verify with admission@seu.edu.cn.",
+  "eligibility": "Typical CSC: non-Chinese, bachelor's, under 35 for master's (unverified).",
+  "documents": [
+   "CSC application form",
+   "Degree/transcripts",
+   "Study plan",
+   "2 recommendation letters",
+   "Physical examination form",
+   "Non-criminal record",
+   "Language certificate"
+  ],
+  "english_test": "Unknown - not verified",
+  "official_url": "https://cis.seu.edu.cn/hwenglish/2026/1021/c14041a586981/page.htm",
+  "source_urls": [
+   "https://cis.seu.edu.cn/hwenglish/2026/1021/c14041a586981/page.htm"
+  ],
+  "verified": false,
+  "fit": "medium",
+  "fit_note": "Strong engineering/CS university; deadline and English-taught CS availability unverified.",
+  "pakistan_eligible": true,
+  "tags": [
+   "CSC",
+   "Type B",
+   "China",
+   "Unverified"
+  ],
+  "language": {
+   "required": "unknown",
+   "when": "unknown",
+   "tests": [],
+   "ielts": null,
+   "toefl": null,
+   "duolingo": null,
+   "moi_accepted": null,
+   "note": "Brochure PDF is image-only; not read.",
+   "source": "https://cis.seu.edu.cn/hwenglish/2026/1021/c14041a586981/page.htm"
+  },
+  "application_fee": {
+   "required": null,
+   "amount": null,
+   "waiver": null,
+   "source": "https://cis.seu.edu.cn/hwenglish/2026/1021/c14041a586981/page.htm"
+  }
+ },
+ {
+  "id": "csc-high-level-graduate-sun-yat-sen",
+  "name": "Chinese Government Scholarship - High-Level Graduate Program, Sun Yat-sen University",
+  "provider": "China Scholarship Council / Sun Yat-sen University",
+  "category": "masters",
+  "country": "China",
+  "levels": [
+   "Masters",
+   "PhD"
+  ],
+  "funding": "Full",
+  "funding_details": "Tuition, accommodation, living expenses and comprehensive medical insurance per CSC standard (2026 guide).",
+  "deadline": "2027-02-15",
+  "deadline_precision": "estimated",
+  "opens": null,
+  "deadline_note": "2027 guide not yet posted (checked 24 Dec 2026); 2026 guide posted 30 Dec 2025 with deadline 15 Feb 2026, so ~15 Feb 2027 expected.",
+  "eligibility": "2026 rules: non-Chinese, bachelor's with excellent record, generally no older than 35 for master's.",
+  "documents": [
+   "CSC application form",
+   "Passport",
+   "Degree + CHSI/CSCSE verification",
+   "Transcripts",
+   "Language proof",
+   "2 recommendation letters",
+   "Study plan ~3000 words (master's)",
+   "Physical examination form",
+   "Criminal record certificate"
+  ],
+  "english_test": "2026 guide: TOEFL iBT 79 (15 each) / IELTS 6.5 (5.5 each); English-medium certificate may waive",
+  "official_url": "https://iso.sysu.edu.cn/en/application/scholarship/index.htm",
+  "source_urls": [
+   "https://iso.sysu.edu.cn/en/application/scholarship/1420667.htm",
+   "https://iso.sysu.edu.cn/en/application/scholarship/index.htm"
+  ],
+  "verified": false,
+  "fit": "medium",
+  "fit_note": "MOI waiver and no supervisor letter for master's in 2026 rules; 2027 call not out yet and English-taught CS not confirmed.",
+  "pakistan_eligible": true,
+  "tags": [
+   "CSC",
+   "Type B",
+   "China",
+   "MOI accepted",
+   "Estimated"
+  ],
+  "language": {
+   "required": "waivable",
+   "when": "at_application",
+   "tests": [
+    "TOEFL",
+    "IELTS",
+    "MOI"
+   ],
+   "ielts": "6.5 overall (5.5 each)",
+   "toefl": "79 iBT (15 each)",
+   "duolingo": null,
+   "moi_accepted": true,
+   "note": "Based on 2026 guide: English-medium instruction certificate from school may waive tests.",
+   "source": "https://iso.sysu.edu.cn/en/application/scholarship/1420667.htm"
+  },
+  "application_fee": {
+   "required": true,
+   "amount": "RMB 400",
+   "waiver": "2026 guide; non-refundable.",
+   "source": "https://iso.sysu.edu.cn/en/application/scholarship/1420667.htm"
+  }
+ }
+]
